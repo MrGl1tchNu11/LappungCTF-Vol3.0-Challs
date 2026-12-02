@@ -1,0 +1,5 @@
+Menurut Wikipedia, Burning Man adalah acara tahunan berskala besar yang berpusat pada komunitas, seni, ekspresi diri dan kemandirian yang diadakan selama seminggu di Gurun Black Rock, Nevada, Amerika Serikat.
+
+Didalam sebuah investigasi ditemukan sebuah website yang berisikan sebuah dokumentasi burning man dari 99 sampai 2000 selain itu juga terdapat sebuah banyaknya kumpulan senjata yang kemungkinan pemilik website tersebut seorang kolektor senjata. Di website tersebut juga terdapat sebuah website lama dia yang berkaitan dengan burning man 1996. Dalam penelusuran investigasi lebih lanjut juga ditemukan sebuah leak capture dari cctv yang kemungkinan capture cctv itu berasal dari pemilik website tersebut.
+
+Terdapat 20 Pertanyaan yang harus dijawab berdasarkan investigasi untuk mendapatkan flag.

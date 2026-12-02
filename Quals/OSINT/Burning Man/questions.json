@@ -1,0 +1,105 @@
+{
+  "challenge_title": "Burning Man",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Apa nama domain tersebut? (Contoh: https://www.google.com/)",
+      "answer": "https://www.maxicon.com/"
+    },
+    {
+      "id": 2,
+      "question": "Apa nama email yang digunakan?",
+      "answer": "maxiweb1@maxicon.com"
+    },
+    {
+      "id": 3,
+      "question": "Terdapat sebuah index lama dapatkah kamu tau url index tersebut? (Contoh: https://google.com/xyz)",
+      "answer": "https://maxicon.com/oldindex.htm"
+    },
+    {
+      "id": 4,
+      "question": "Di oldindex terdapat sebuah mobil hiu. Siapa nama artis creator tersebut? (Contoh: John Doe)",
+      "answer": "Tom Kennedy"
+    },
+    {
+      "id": 5,
+      "question": "Di oldindex juga terdapat sebuah mascot gambar anjing. apa nama restoran dari maskot tersebut? dan restoran tersebut ada dari tahun kapan sampai kapan? (Contoh: John Doe, 1900-2000)",
+      "answer": "Doggie Diner, 1948-1986"
+    },
+    {
+      "id": 6,
+      "question": "Siapa nama mantan manajer umum perusahaan doggie diner? (contoh: John Doe)",
+      "answer": "Bruce Feldman"
+    },
+	{
+      "id": 7,
+      "question": "Terdapat sebuah foto bersama di sebuah museum pada tahun 1999. apa nama museum tersebut?",
+      "answer": "San Jose Museum of Art"
+    },
+	{
+      "id": 8,
+      "question": "Apa nama yang digunakan untuk reuni keluarga Maxwell? (Contoh: John Doe)",
+      "answer": "ThermoNuclear Family Reunion"
+    },
+	{
+      "id": 9,
+      "question": "Terdapat sebuah foto kaleng dr pepper dalam pot di kumpulan foto reuni keluarga. dimanakah lokasi tersebut? dan apa nama web tempat tersebut? nama sesuai dengan google maps (contoh jawaban: Lapangan Tembak, google.com)",
+      "answer": "Boothill Graveyard, discoverboothill.com"
+    },
+	{
+      "id": 10,
+      "question": "[Graveyard] Siapa yang meninggal setelah meminum air tambang yang tergenang atau beracun? (Contoh: John Doe)",
+      "answer": "Freddie Fuss"
+    },
+	{
+      "id": 11,
+      "question": "[Graveyard] Siapa yang dikenal dengan julukan 'Happy Jack'? (Contoh: John Doe)",
+      "answer": "M. McAllister"
+    },
+	{
+      "id": 12,
+      "question": "Ada seekor kucing yang tercapture di cctv. pada tanggal berapa kucing itu lewat? (Contoh: 01-02-2026)",
+      "answer": "05-08-2013"
+    },
+	{
+      "id": 13,
+      "question": "Terdapat seorang yang sedang berlari. pada tanggal berapa orang tersebut tercapture? (Contoh: 11-30-2026)",
+      "answer": "08-15-2013"
+    },
+	{
+      "id": 14,
+      "question": "Terdapat sebuah plat yang tidak digunakan. berapa plat tersebut?",
+      "answer": "5MDY218"
+    },
+	{
+      "id": 15,
+      "question": "Terdapat seorang berkacamata berdiri di depan cctv pada malam hari. pada tanggal berapa orang tersebut tercapture? (Contoh: 01-30-2026)",
+      "answer": "02-19-2014"
+    },
+	{
+      "id": 16,
+      "question": "Berapa IP Address yang digunakan Tera Term HIK?",
+      "answer": "192.168.1.109"
+    },
+	{
+      "id": 17,
+      "question": "Ada sebuah figure yang tercapture oleh cctv. figure apakah itu? namanya sesuai ada diebay (Contoh: Uzumaki Naruto)",
+      "answer": "Superman Salt & Pepper Shakers"
+    },
+	{
+      "id": 18,
+      "question": "Terdapat sebuah mobil kelihatan berwarna biru gelap gitu disebelah mobil putih atau silver. berapa nomor plat mobil biru gelap tersebut?",
+      "answer": "6KHB846"
+    },
+	{
+      "id": 19,
+      "question": "Apa nama engine manufactur dan engine model dari mobil biru tersebut? (Contoh: Honda, XYZ123)",
+      "answer": "Volvo, B5254T7"
+    },
+    {
+      "id": 20,
+      "question": "Berapa kali mobil tersebut tercatat mengalami recall dan apa saja nomor NHTSA recallnya? (Contoh: Honda:XYZ123,XYZ123)",
+      "answer": "3:08V329000,10V566000,10V591000"
+    }
+  ]
+}

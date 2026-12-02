@@ -1,0 +1,9 @@
+name: Not Gacha Flag
+author: Lychnobye
+category: Pwn
+description: |
+  Make your score equal to jackpot to get the flag!
+flag: [LEET]LappungCTF{gacha or not gacha doesnt matter if you can get the flag[TEAM_HASH]}
+value: 1000
+files:
+  - not_gacha.zip

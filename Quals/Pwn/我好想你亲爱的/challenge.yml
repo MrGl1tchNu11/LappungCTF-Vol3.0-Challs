@@ -1,0 +1,13 @@
+name: 我好想你亲爱的😔
+author: yunx1ao.
+category: pwn
+difficulty: maybe hard???
+description: |
+    udah ya bahasa mandarinnya??, aku cape tau terus terusan menulis catatan cinta untukmu, menyimpan setiap kenangan manis kita di dalam memori. tapi pada akhirnya...., kau mengabaikannya dan menghapusnya 🥀
+flag: LappungCTF{亲爱的宝贝我好想你纸短情长见字如面情书笔记字里行间都是你一日不见如隔三秋执子之手与子偕老海枯石烂天长地久念念不忘真心相爱为你写下这首情歌岁月静好浅喜深爱_[TEAM_HASH]}
+value: 1000
+files:
+  - dist.zip
+hints: [
+ 
+]

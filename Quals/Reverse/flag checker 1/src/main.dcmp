@@ -1,0 +1,612 @@
+export memory memory(initial: 1, max: 0);
+
+global g_a:int = 5888;
+
+table T_a:funcref(min: 100, max: 100);
+
+data d_flagnopecorrectpfCcGO6UtBuFU(offset: 1024) =
+  "flag> \00nope.\0a\00correct!\0a\00p\06\00\00\7f\00\00\00\f2\f3|f].C'\d4"
+  "\0e\da\e2\9b\94\ea\9d+\8fc\06\ce."\ca\eb,G]O6\ec\98)\fe\02\b5Ut\8aB\86"
+  "\a5u\19:F\8eU\b8\\88G\101mgM\97.\16\95&\bb\e9_|\0d\a1Uom\04\dc\1f\d0\00"
+  "\00\00\00\00\01\00\00\00\02\00\00\00\03\00\00\00\04\00\00\00\05\00\00\00"
+  "\06\00\00\00\07\00\00\00\08\00\00\00\09\00\00\00\0a\00\00\00\0b\00\00\00"
+  "\0c\00\00\00\0d\00\00\00\0e\00\00\00\0f\00\00\00\10\00\00\00\11\00\00\00"
+  "\12\00\00\00\13\00\00\00\14\00\00\00\15\00\00\00\16\00\00\00\17\00\00\00"
+  "\18\00\00\00\19\00\00\00\1a\00\00\00\1b\00\00\00\1c\00\00\00\1d\00\00\00"
+  "\1e\00\00\00\1f\00\00\00 \00\00\00!\00\00\00"\00\00\00#\00\00\00$\00\00"
+  "\00%\00\00\00&\00\00\00'\00\00\00(\00\00\00)\00\00\00*\00\00\00+\00\00"
+  "\00,\00\00\00-\00\00\00.\00\00\00/\00\00\000\00\00\001\00\00\002\00\00"
+  "\003\00\00\004\00\00\005\00\00\006\00\00\007\00\00\008\00\00\009\00\00"
+  "\00:\00\00\00;\00\00\00<\00\00\00=\00\00\00>\00\00\00?\00\00\00@\00\00"
+  "\00A\00\00\00B\00\00\00C\00\00\00\00\00\00\00D\00\00\00E\00\00\00F\00\00"
+  "\00G\00\00\00H\00\00\00I\00\00\00J\00\00\00K\00\00\00L\00\00\00M\00\00"
+  "\00N\00\00\00O\00\00\00P\00\00\00Q\00\00\00R\00\00\00S\00\00\00T\00\00"
+  "\00U\00\00\00V\00\00\00W\00\00\00X\00\00\00Y\00\00\00Z\00\00\00[\00\00"
+  "\00\\00\00\00]\00\00\00^\00\00\00_\00\00\00`\00\00\00a\00\00\00b\00\00"
+  "\00c\00\00\00\01\dd3\b0\00\b3w~|97\871x\0c\85\ab#_\d2\c7G\89N\8f/\f6Pp"
+  "x\f8\de\1d\b5\c0i~\e8\b0\f3\01\f0!\cbzu\c9B\09\17A\b6\7f\1e\92\e2\e0pY"
+  "\02i\c5 \d2\d2C\f0\ac+\1bo\a3l\91?=\b8H\d0\cdm\9b;\feS\8d\846\e5Q\c7\d9"
+  "kvVy\14\f4f\15";
+
+import function wasi_snapshot_preview1_fd_write(a:int, b:int, c:int, d:int):int;
+
+import function wasi_snapshot_preview1_fd_read(a:int, b:int, c:int, d:int):int;
+
+import function wasi_snapshot_preview1_proc_exit(a:int);
+
+export function start() {
+  var g:ubyte_ptr;
+  var h:int;
+  var a:int = g_a - 16;
+  g_a = a;
+  a[1]:int = 6;
+  a[0]:int = 1024;
+  wasi_snapshot_preview1_fd_write(1, a, 1, a + 12);
+  a[0]:long = d_flagnopecorrectpfCcGO6UtBuFU[3]:long;
+  a[3]:int = 0;
+  if (wasi_snapshot_preview1_fd_read(0, a, 1, a + 12)) goto B_a;
+  a = a[3]:int;
+  if (eqz(a)) goto B_b;
+  loop L_c {
+    br_table[B_d, B_e, B_e, B_d, ..B_e]((a + 1647)[0]:ubyte + -10)
+    label B_e:
+    if (a != 75) goto B_b;
+    var b:int = 322420958;
+    var c:int = -1532679435;
+    var d:int = 0;
+    a = 0;
+    var e:int = 0;
+    loop L_f {
+      var f:int = (a + 1056)[0]:ubyte;
+      b = 
+        call_indirect(
+          b,
+          (g = a + 1648)[0],
+          a,
+          ((((f ^
+              ((h = ((h = (c >> 15 ^ c) * 739982445) >> 12 ^ h) * 695872825) >> 15 ^
+               h)) &
+             255) %
+            67 <<
+            2) +
+           1136)[0]:int);
+      if (eqz(0[444]:int)) goto B_g;
+      b = 
+        call_indirect(b, g[0], a, (((0[444]:int & 31) << 2) + 1408)[0]:int);
+      label B_g:
+      if ((a & 255) % 3 != 2) goto B_i;
+      if (
+        b !=
+        (((f = 
+             ((f = ((f = e * -1640531535 + 1831565813) >> 15 ^ f) * 739982445) >>
+              12 ^
+              f) *
+             695872825) >>
+          15 ^
+          ((e << 2) + 1536)[0]:int) ^
+         f)) goto B_h;
+      e = e + 1;
+      label B_i:
+      c = c + -1640531535;
+      d = a > 73;
+      a = a + 1;
+      if (a != 75) continue L_f;
+      label B_h:
+    }
+    if (eqz(d & 1)) goto B_b;
+    f_e(1038);
+    wasi_snapshot_preview1_proc_exit(0);
+    unreachable;
+    label B_d:
+    a = a + -1;
+    if (a) continue L_c;
+  }
+  label B_b:
+  f_e(1031);
+  wasi_snapshot_preview1_proc_exit(1);
+  unreachable;
+  label B_a:
+  wasi_snapshot_preview1_proc_exit(2);
+  unreachable;
+}
+
+function f_e(a:int) {
+  var e:int;
+  var b:int_ptr = g_a - 16;
+  g_a = b;
+  var c:int = 0;
+  loop L_a {
+    var d:ubyte_ptr = a + c;
+    e = c + 1;
+    c = e;
+    if (d[0]) continue L_a;
+  }
+  b[1] = a;
+  b[2] = e + -1;
+  wasi_snapshot_preview1_fd_write(1, b + 4, 1, b + 12);
+  g_a = b + 16;
+}
+
+function f_f(a:int, b:int, c:int):int {
+  return ((((a ^ c) ^ b << 15) ^ b << 24) ^ b << 22) ^ -444118246
+}
+
+function f_g(a:int, b:int, c:int):int {
+  return c * 441267163 + b * 361048671 + (c ^ a)
+}
+
+function f_h(a:int, b:int, c:int):int {
+  return (c * 176668271 + (b ^ a) ^ 421654807) + 1163737611
+}
+
+function f_i(a:int, b:int, c:int):int {
+  return ((a << 31) * -1286404177 ^ c) + -684062197 ^ b << 20
+}
+
+function f_j(a:int, b:int, c:int):int {
+  return 
+    (((b << 5 ^ b << 16) ^ c * -34458093 + (b ^ a)) ^ -318340559) << 22
+}
+
+function f_k(a:int, b:int, c:int):int {
+  a = b * -248475301 + a;
+  return ((a >> 18 ^ b) ^ a) + b * -1231198177;
+}
+
+function f_l(a:int, b:int, c:int):int {
+  return 
+    (((a * -2009018111 ^ c) + c * 1330333609) * 1868531725 ^ b) ^ c
+}
+
+function f_m(a:int, b:int, c:int):int {
+  return (a * -2088080863 << 2) + b * 1756225237
+}
+
+function f_n(a:int, b:int, c:int):int {
+  b = (a * -198632601 ^ 1096053063) + b * -44454747;
+  return ((b ^ b >> 25) ^ -2051499181) + c * -725809127;
+}
+
+function f_o(a:int, b:int, c:int):int {
+  a = a ^ 1605780966;
+  return (a >> 20 ^ a) + b * 1222145231;
+}
+
+function f_p(a:int, b:int, c:int):int {
+  return ((b << 13 | (a = a ^ 159982575) >> 19) ^ b) ^ a
+}
+
+function f_q(a:int, b:int, c:int):int {
+  a = ((b ^ a) << 22) * -1836571321;
+  return a >> 15 ^ a;
+}
+
+function f_r(a:int, b:int, c:int):int {
+  a = c * 1009213705 + (a >> 21 ^ a) ^ b;
+  return (a >> 15 | b << 19) ^ a;
+}
+
+function f_s(a:int, b:int, c:int):int {
+  b = b * -58604795 + a;
+  return ((b >> 18 ^ b) + c * 1761091605) * -1931886251 + -1000572946;
+}
+
+function f(a:int, b:int, c:int):int {
+  return (((a >> 26 ^ a) ^ 1429030313) << 2) + b * 348764427
+}
+
+function f_u(a:int, b:int, c:int):int {
+  return (((b << 14 ^ a) ^ c) ^ b) + 2001825529
+}
+
+function f_v(a:int, b:int, c:int):int {
+  return (c * -1730621657 + a) * 681371873 + 457639360 ^ b
+}
+
+function f_w(a:int, b:int, c:int):int {
+  return ((a >> 19 ^ a) ^ -196063864) + b * -1342430951
+}
+
+function f_x(a:int, b:int, c:int):int {
+  a = c ^ a;
+  return ((a >> 21 | b << 14) ^ a) + c * -1915615498 << 15;
+}
+
+function f_y(a:int, b:int, c:int):int {
+  return ((a * -1022441131 + c * -425425425 + 143618093 ^ b) << 5) *
+         -727109711
+}
+
+function f_z(a:int, b:int, c:int):int {
+  return (b * 251454931 + a << 28) + -511690112 ^ c
+}
+
+function f_aa(a:int, b:int, c:int):int {
+  return (b * -1135747036 + (c ^ a)) * 826695297 + -637595955
+}
+
+function f_ba(a:int, b:int, c:int):int {
+  return a + -1667923818 << 20 ^ b << 4
+}
+
+function f_ca(a:int, b:int, c:int):int {
+  return (b << 11 ^ a) ^ b
+}
+
+function f_da(a:int, b:int, c:int):int {
+  a = (a + 1991159614 ^ b) ^ -1023239796;
+  return (a >> 23 ^ a) << 18 ^ b;
+}
+
+function f_ea(a:int, b:int, c:int):int {
+  return 
+    (((a ^ b) ^ 385158047) + b * 1637398417 ^ b) * 1645009895 << 25
+}
+
+function f_fa(a:int, b:int, c:int):int {
+  return (a >> 19 ^ a) * -844091825 + -492550367 ^ b
+}
+
+function f_ga(a:int, b:int, c:int):int {
+  return (a + -1790035453 ^ c) + b * -160548613
+}
+
+function f_ha(a:int, b:int, c:int):int {
+  return c * 1361503008 + (b ^ a)
+}
+
+function f_ia(a:int, b:int, c:int):int {
+  return (a + 39997590 << 11) * 1188164077 ^ b
+}
+
+function f_ja(a:int, b:int, c:int):int {
+  return (a + b * -18174921 + -2029415094 ^ b) * 1429548059 + 505392915
+}
+
+function f_ka(a:int, b:int, c:int):int {
+  return (b << 8 ^ a + -1259649277) + c * -82246483
+}
+
+function f_la(a:int, b:int, c:int):int {
+  a = (b << 16 ^ a * 583010981) + c * -149882889;
+  return a >> 9 ^ a;
+}
+
+function f_ma(a:int, b:int, c:int):int {
+  return ((a * 1946975335 ^ b) << 30) + c * -1192619787
+}
+
+function f_na(a:int, b:int, c:int):int {
+  a = (a ^ b) ^ 760931842;
+  return (a >> 27 | b << 13) ^ a;
+}
+
+function f_oa(a:int, b:int, c:int):int {
+  return c * 145770262 + b * -1336866177 + (c * 539796615 + a << 23)
+}
+
+function f_pa(a:int, b:int, c:int):int {
+  b = (b << 6 ^ a) + 1192820020;
+  return b >> 23 ^ b;
+}
+
+function f_qa(a:int, b:int, c:int):int {
+  return ((b << 15 ^ a) * 680541629 ^ b) + b * -2085872469
+}
+
+function f_ra(a:int, b:int, c:int):int {
+  return ((b * -788989609 + a ^ b) + c * -2007207289) * 768416785 << 26
+}
+
+function f_sa(a:int, b:int, c:int):int {
+  return b * 1424380981 + a + c * 1974309600
+}
+
+function f_ta(a:int, b:int, c:int):int {
+  return b * 1928646598 + a ^ -1518119382
+}
+
+function f_ua(a:int, b:int, c:int):int {
+  return (b << 3 ^ b * 136559551 + a << 26) ^ b
+}
+
+function f_va(a:int, b:int, c:int):int {
+  return (c * 662920043 + (a + -882246474 ^ 1361905105) ^ b) ^ c
+}
+
+function f_wa(a:int, b:int, c:int):int {
+  return (((b << 7 ^ a) ^ b << 19) << 11) + -644714537
+}
+
+function f_xa(a:int, b:int, c:int):int {
+  return (b << 2 ^ a) + -1802425711 << 31
+}
+
+function f_ya(a:int, b:int, c:int):int {
+  return (((a >> 6 ^ a) ^ b) * -264897797 ^ c) + -681151700 ^ b << 14
+}
+
+function f_za(a:int, b:int, c:int):int {
+  c = a + c * 1452399855 + -715102734;
+  return ((c >> 5 ^ b) ^ c) + -246441048;
+}
+
+function f_ab(a:int, b:int, c:int):int {
+  a = (a >> 19 ^ a) * 1596654455 ^ b;
+  return a >> 16 ^ a;
+}
+
+function f_bb(a:int, b:int, c:int):int {
+  return (c * -1106027135 + b * -1957029871 +
+          ((a >> 11 ^ a) * -1263794199 << 5)) *
+         -243869949
+}
+
+function f_cb(a:int, b:int, c:int):int {
+  return (((a ^ c) ^ -327258831) + b * 724130313 ^ c) + -1352586388
+}
+
+function f_db(a:int, b:int, c:int):int {
+  return ((b << 23 ^ c) ^ (a >> 22 ^ a) * 273331793) + b * -401176229
+}
+
+function f_eb(a:int, b:int, c:int):int {
+  return ((b << 17 ^ a) ^ b << 3) + c * 118971633 ^ c
+}
+
+function f_fb(a:int, b:int, c:int):int {
+  a = (a >> 26 ^ a) * 1380579953;
+  return (a >> 24 ^ b) ^ a;
+}
+
+function f_gb(a:int, b:int, c:int):int {
+  return (b << 6 ^ (c ^ a) + b * -765573189) ^ c
+}
+
+function f_hb(a:int, b:int, c:int):int {
+  return 
+    ((b * -1277072891 + a + c * -1571860637 ^ c) << 12) + b * -364461363 ^
+    -472144825
+}
+
+function f_ib(a:int, b:int, c:int):int {
+  a = (b << 21 ^ a) << 26;
+  return (a ^ b) >> 9 ^ a;
+}
+
+function f_jb(a:int, b:int, c:int):int {
+  return (b * -1631024793 + a ^ -1696149081) + b * -1273850104
+}
+
+function f_kb(a:int, b:int, c:int):int {
+  return ((c ^ a) + b * -1389836396 + c * 1424536087) * 1846483219
+}
+
+function f_lb(a:int, b:int, c:int):int {
+  return 
+    (((c ^ a) << 31 ^ b << 7) + 2130220699 ^ -1866342729) + c * 180498031
+}
+
+function f_mb(a:int, b:int, c:int):int {
+  b = (b << 9 ^ a) ^ b;
+  return b >> 19 ^ b;
+}
+
+function f_nb(a:int, b:int, c:int):int {
+  a = b * -266164169 + a * -1347225275;
+  return a >> 27 ^ a;
+}
+
+function f_ob(a:int, b:int, c:int):int {
+  return (c * -980097050 + (c ^ a) ^ b << 18) + c * 1811399935
+}
+
+function f_pb(a:int, b:int, c:int):int {
+  return 
+    c * 418657315 + b * 43756455 + (a * 311874935 + -785050780 << 31)
+}
+
+function f_qb(a:int, b:int, c:int):int {
+  return (a + 679106654 ^ c) * -371918727
+}
+
+function f_rb(a:int, b:int, c:int):int {
+  return ((a << 30) + -1427898786 ^ b) + c * -1785354549 + 1637637812
+}
+
+function f_sb(a:int, b:int, c:int):int {
+  return (b ^ a) + b * 1328579769 + c * 2113137572 + 628342243
+}
+
+function f_tb(a:int, b:int, c:int):int {
+  return ((a >> 6 ^ a) + 2098874810 ^ (a = b << 1)) << 10 ^ a
+}
+
+function f_ub(a:int, b:int, c:int):int {
+  c = c * -389510300 + a;
+  return ((c >> 8 ^ c) + b * -2002046555 ^ b << 19) << 27;
+}
+
+function f_vb(a:int, b:int, c:int):int {
+  a = 
+    ((b * 1883652153 + (a >> 18 ^ a) + 253407545 ^ -1914565107) << 21) +
+    b * 1074851395;
+  return ((a >> 27 ^ c) ^ a) * -969375467 ^ b << 12;
+}
+
+function f_wb(a:int, b:int, c:int):int {
+  return 
+    ((((b << 22 ^ b << 12) ^ (a = (b << 4 ^ a) + c * 2066836785) >> 5) ^ c) ^
+     a) <<
+    28 ^
+    b
+}
+
+function f_xb(a:int, b:int, c:int):int {
+  return 
+    (((a * 1056413691 ^ b) ^ 640786308) + -2103331336 ^ b << 21) << 23
+}
+
+function f_yb(a:int, b:int, c:int):int {
+  return 
+    (((b << 22 ^ (b << 15 | (c = (c ^ a) + c * -2088840299 << 30) >> 17)) ^
+      c) ^
+     1701889256) +
+    b * 1804404205
+}
+
+function f_zb(a:int, b:int, c:int):int {
+  c = (b * 435896737 + a + c * -2008663371) * -1748825707 << 27;
+  return c >> 17 ^ c;
+}
+
+function f_ac(a:int, b:int, c:int):int {
+  return 
+    (((b << 19 ^ (c ^ a) * -1948319771 + 304566995) ^ b) ^ c) * 336406329 ^
+    c
+}
+
+function f_bc(a:int, b:int, c:int):int {
+  return 
+    ((c * -704800169 + (a << 10) ^ b << 18) + c * -141716067 ^ 2046508182) +
+    c * -483391825 ^
+    c
+}
+
+function f_cc(a:int, b:int, c:int):int {
+  return ((b ^ a) * 2106277561 + -1665128057 << 25) + 1425807254
+}
+
+function f_dc(a:int, b:int, c:int):int {
+  return 
+    (((b ^ c) ^ ((a ^ -107855132) << 28) * -2061722657) ^ -2046868382) <<
+    23
+}
+
+function f_ec(a:int, b:int, c:int):int {
+  b = (b * -713441229 + a ^ c) + -547922634 << 16 ^ -826568820;
+  return b >> 11 ^ b;
+}
+
+function f_fc(a:int, b:int, c:int):int {
+  return (((b << 7 ^ a) + b * -12105569 << 10 ^ c) ^ 1820840141) +
+         b * 1900246249
+}
+
+function f_gc(a:int, b:int, c:int):int {
+  return (((a >> 21 | b << 19) ^ a) ^ -523894142) + c * -1776020763
+}
+
+function f_hc(a:int, b:int, c:int):int {
+  return (((a * -77135689 ^ b) ^ -1332624689) << 14) + -156843797 << 28
+}
+
+function f_ic(a:int, b:int, c:int):int {
+  return 
+    (((b << 24 ^ a) << 13 ^ b << 19) + c * 1650291181) * 1999062567 +
+    2072785970 ^
+    c
+}
+
+function f_jc(a:int, b:int, c:int):int {
+  a = ((b ^ a) + b * -2044648197 ^ 2073717250) + b * -2095861955;
+  return ((a >> 6 ^ a) + b * 2071780699 << 18) + b * 1815418803;
+}
+
+function f_kc(a:int, b:int, c:int):int {
+  return 
+    c * 1949967709 +
+    ((((b << 12 ^ (a = (a ^ b) ^ 562733712) >> 14) ^ b) ^ a) ^ c) +
+    -1147943070
+}
+
+function f_lc(a:int, b:int, c:int):int {
+  return 
+    (b * 1959357945 + a * -1094942723 ^ -1089172624) + b * 960061109 ^
+    b << 15
+}
+
+function f_mc(a:int, b:int, c:int):int {
+  return 
+    ((b * 1078346581 + a * 1737834375 ^ b) + -168245465 ^ c) << 27 ^
+    b << 11
+}
+
+function f_nc(a:int, b:int, c:int):int {
+  b = 
+    (c * 651959265 + (((b ^ a) << 21) + b * -938433283 ^ b) + 1290342966 ^
+     b) +
+    c * 2069411895;
+  return b >> 25 ^ b;
+}
+
+function f_oc(a:int, b:int, c:int):int {
+  return (((b * -1301601697 + a) * -230977343 ^ c) ^ -644478259) +
+         b * 1969276753
+}
+
+function f_pc(a:int, b:int, c:int):int {
+  return 
+    ((b << 2 ^ a + 390265157) + c * 669687823 ^ c) + b * 864575631 ^
+    292164854
+}
+
+function f_qc(a:int, b:int, c:int):int {
+  return 
+    ((b << 6 ^
+      (b = ((b = (b = b ^ a) >> 12 ^ b) >> 11 ^ b) * -1154966359) >> 15) ^
+     b) +
+    239126050
+}
+
+function f_rc(a:int, b:int, c:int):int {
+  return 
+    b * 1193790683 + ((b << 3 ^ a) + c * -1622739613 ^ c) + -249330397
+}
+
+function f_sc(a:int, b:int, c:int):int {
+  return 
+    (b * -178509607 + (((a = c ^ a) >> 6 ^ a) << 8) + -2102065363 ^ b) *
+    1123497779
+}
+
+function f_tc(a:int, b:int, c:int):int {
+  return (((b << 5 ^ a) ^ b << 20) ^ b) + c * 460803453 ^ b << 21
+}
+
+function f_uc(a:int, b:int, c:int):int {
+  return 
+    (b * 1204825799 + a * -1878230895 + c * 390308805) * 236418345 ^
+    1193385364
+}
+
+function f_vc(a:int, b:int, c:int):int {
+  c = c * -1836488541 +
+      ((c = (c * -1901843675 + a) * 1533175887 ^ b << 4) >> 23 ^ c) +
+      -1765739436 ^
+      -241586878;
+  return c >> 19 ^ c;
+}
+
+function f_wc(a:int, b:int, c:int):int {
+  return 
+    (((((b << 1 ^ a) >> 12 ^ b) ^ a) ^ c) ^ -1875641685) * -897013667 ^ c
+}
+
+function f_xc(a:int, b:int, c:int):int {
+  return 
+    ((b << 7 ^ (a << 9) * -777966723 + 433465062) ^ b) + -2081041460
+}
+
+function f_yc(a:int, b:int, c:int):int {
+  return 
+    (((b << 6 ^ b << 19) ^ c * -36955657 + a) ^ b) + b * -1440500551 << 8
+}
+
+function f_zc(a:int, b:int, c:int):int {
+  return 
+    (((b << 11 ^ a) + b * -497410513 ^ b << 12) + c * -326820751 << 4) +
+    b * -1683524989 ^
+    -1549456293
+}
+

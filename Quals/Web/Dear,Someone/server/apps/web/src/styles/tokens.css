@@ -1,0 +1,51 @@
+:root {
+  --ink: #171717;
+  --muted: #6a7282;
+  --bg: #ffffff;
+  --surface: #f3f4f6;
+  --border: #e5e7eb;
+  --blue: #1d4ed8;
+  --blue-deep: #193cb8;
+  --blue-soft-bg: #e7eefe;
+  --blue-soft-border: #c7d7fe;
+  --disabled: #cbd1da;
+  --focus-ring: 0 0 0 3px rgba(29, 78, 216, 0.15);
+
+  --font-hand: "Caveat", "Gochi Hand", cursive;
+  --font-sans: "Poppins", system-ui, sans-serif;
+
+  --fs-hero: 64px;
+  --lh-hero: 1.1;
+  --fs-title: 60px;
+  --lh-title: 1;
+  --fs-heading: 21px;
+  --lh-heading: 1.3;
+  --fs-body: 17px;
+  --lh-body: 1.6;
+  --fs-letter: 26px;
+  --lh-letter: 1.5;
+  --fs-label: 15px;
+  --lh-label: 1.4;
+  --fs-meta: 14px;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  --radius-field: 8px;
+  --radius-card: 12px;
+  --radius-pill: 9999px;
+
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-letter: 0 8px 24px rgba(0, 0, 0, 0.08);
+
+  --content-max: 960px;
+  --gutter: 16px;
+  --field-height: 48px;
+  --submit-height: 52px;
+  --textarea-min: 140px;
+
+  --space-field: 24px;
+  --space-section: 80px;
+}

@@ -1,0 +1,40 @@
+{
+  "challenge_title": "Main Root Root Aja",
+  "questions": [
+    {
+      "id": 1,
+      "question": "The attacker successfully executed a command to download the first stage of the malware. What is the URL from which the first malware stage was installed?",
+      "answer": "http://172.28.205.226:5000/gift.jpg"
+    },
+    {
+      "id": 2,
+      "question": "The attacker accessed the Gift Portal using specific login credentials. What username and password were submitted in the HTTP POST request? (example : username&password)",
+      "answer": "oblivex&V7!mQ2#zR9@kL4"
+    },
+    {
+      "id": 3,
+      "question": "By analyzing the malicious scripts, two payloads were identified: a loader and a secondary executable. What is the SHA256 of the malware executable?",
+      "answer": "1eb7b02e18f67420f42b1d94e74f3b6289d92672a0fb1786c30c03d68e81d798"
+    },
+    {
+      "id": 4,
+      "question": "What is the malware family label based on Alibaba?",
+      "answer": "asyncrat"
+    },
+    {
+      "id": 5,
+      "question": "What is the PE header compile (Creation Time) timestamp of the malware? (example : yyyy-mm-dd hh:mm)",
+      "answer": "2023-10-30 15:08"
+    },
+    {
+      "id": 6,
+      "question": "Which LOLBin is leveraged for stealthy process execution in this script? Provide the full path.",
+      "answer": "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319\\RegSvcs.exe"
+    },
+    {
+      "id": 7,
+      "question": "The script is designed to drop several files. List the names of the files dropped by the script.",
+      "answer": "Conted.vbs,Conted.ps1,Conted.bat"
+    }
+  ]
+}

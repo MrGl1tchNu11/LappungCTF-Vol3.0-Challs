@@ -1,0 +1,7 @@
+.auth { max-width: 380px; margin: 56px auto; padding: 0 24px; }
+.auth h1 { font-size: 28px; font-weight: 600; margin: 0 0 6px; }
+.auth .sub { color: var(--ink-muted); font-size: 15px; margin: 0 0 28px; }
+.auth .btn-solid { width: 100%; justify-content: center; margin-top: 8px; }
+.auth .alt { margin-top: 20px; font-size: 14px; color: var(--ink-muted); text-align: center; }
+.auth .alt a { color: var(--brand-slate); text-decoration: none; }
+.auth .alt a:hover { text-decoration: underline; }

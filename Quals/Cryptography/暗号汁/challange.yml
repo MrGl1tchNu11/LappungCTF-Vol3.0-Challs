@@ -1,0 +1,11 @@
+name: 暗号汁
+author: Mr.Gl1tchNu11
+description: |
+  ふぇぇ……えっ？？
+  日本語で書かれた暗号チャレンジだって？？
+  そんなこと、ありえるの？？
+flag: LappungCTF{暗号_チャレンジ_なのに_日本語_なの_草??_共有_素数_は_本当に_危ない!_<dynamic>}
+value: 1000
+files:
+  - dist.zip
+hints: []

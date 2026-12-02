@@ -1,0 +1,11 @@
+name: "The Last Echo"
+author: "Carv3dSoul"
+category: Steganography
+description: |
+    A photograph was discovered on a computer belonging to an unknown individual.
+    At first glance, it appears to be an ordinary image. However, a deeper investigation reveals that the file contains more than just visual information.
+    Your mission is to investigate the evidence, uncover the hidden archive, and recover the secret message.
+value: 500
+type: medium
+flags:
+  - LappungCTF{th1s_p1Ctur3_1s_n0t_Just_4ny_Picture_[HASH]}

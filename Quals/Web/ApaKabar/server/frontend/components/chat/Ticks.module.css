@@ -1,0 +1,11 @@
+.ticks {
+  display: inline-flex;
+  flex: none;
+}
+
+.ticks > svg {
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+}
+
+.read { color: var(--color-read); }

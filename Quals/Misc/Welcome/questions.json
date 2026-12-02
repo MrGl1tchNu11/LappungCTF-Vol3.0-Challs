@@ -1,0 +1,30 @@
+{
+  "challenge_title": "Welcome",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Check and read a rules for get flag",
+      "answer": "LappungCTF{Thx_for_read_rules}"
+    },
+    {
+      "id": 2,
+      "question": "Check and read a ai policy in information for get flag",
+      "answer": "LappungCTF{Thx_for_read_ai_policy}"
+    },
+    {
+      "id": 3,
+      "question": "Check and read a our root sponsor KelasHack for get flag",
+      "answer": "LappungCTF{jangan_lupa_join_kelashack!}"
+    },
+    {
+      "id": 4,
+      "question": "Check and read a our root sponsor AWS for get flag",
+      "answer": "LappungCTF{jangan_lupa_pakai_aws!}"
+    },
+    {
+      "id": 5,
+      "question": "Check and read a our root sponsor PT Central Data Technology (CDT) for get flag",
+      "answer": "LappungCTF{grow_with_cdt}"
+    }
+  ]
+}

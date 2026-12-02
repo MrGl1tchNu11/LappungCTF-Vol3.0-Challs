@@ -1,0 +1,13 @@
+name: if i could turn back the time
+author: yunx1ao.
+category: Reverse
+description: |
+  - if I could just wave a magic wand and undo the fabric of reality to go back to the exact moments where everything started to shift, I would do it in a heartbeat without even thinking twice. It is honestly so exhausting to sit here and constantly replay every single scenario in my head, thinking about all the "what-ifs" and the choices I made that brought me to where I am right now. Sometimes it genuinely drives me crazy because I catch myself staring into space, completely lost in this deep rabbit hole of nostalgia and regret, wishing more than anything that life had a rewind button. I keep thinking about specific days, specific conversations, and even just tiny, seemingly insignificant decisions where I could have chosen a completely different path. If I had just said something else, if I hadn't let my pride get in the way, or if I had just realized the value of what I had while I actually had it, maybe things would be so different today.
+  - It’s like my mind is a broken record that just won't stop playing the same old memories over and over again. You don't really understand the weight of your actions until you're forced to live with the consequences, and honestly, looking back is such a painful trap because you are looking at the past with the wisdom you only gained after making those mistakes. It feels incredibly unfair. I would give absolutely anything just to go back to those simpler times, to feel that exact vibe again, to see the people I lost, or to just fix the broken pieces before they completely shattered. I want to tell my younger self to wake up, to appreciate the moments, and to stop rushing into the future.
+  - But at the end of the day, that's the ultimate tragedy of being human, isn't it? Time only moves in one direction. No matter how loud I scream into the void, no matter how many tears I cry, and no matter how much my heart aches for a second chance, the clock just keeps ticking forward, completely indifferent to my regrets. It’s a bitter pill to swallow, knowing that I am permanently stuck in the present, forced to carry the heavy weight of a past that I can never, ever change.
+
+flag: [LEET]LappungCTF{though I cannot change the past I choose to embrace the future with a grateful heart trusting that my mistakes have only shaped me for the beautiful journey ahead [TEAM_HASH]}
+value: 1000
+files:
+  - the_truth
+hints: []

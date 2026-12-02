@@ -1,0 +1,26 @@
+#include <winver.h>
+
+1 VERSIONINFO
+FILEVERSION     3,7,14,926
+PRODUCTVERSION  3,7,14,926
+FILEOS          0x40004L
+FILETYPE        0x1L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName",      "Z4lg0ra Labs"
+            VALUE "FileDescription",  "Z4lg0ra Updater"
+            VALUE "FileVersion",      "3.7.14.926"
+            VALUE "InternalName",     "z4lg0raupdater"
+            VALUE "OriginalFilename", "Updater.exe"
+            VALUE "ProductName",      "Z4lg0ra Desktop"
+            VALUE "ProductVersion",   "3.7.14.926"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

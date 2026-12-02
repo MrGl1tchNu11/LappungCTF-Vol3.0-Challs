@@ -1,0 +1,15 @@
+{
+  "name": "waifuglimpse-reviewer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WaifuGlimpse reviewer bot (adapted from dimasma0305/CTF-XSS-BOT)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "playwright": "^1.65.0"
+  }
+}

@@ -1,0 +1,26 @@
+.dash { padding: 48px 24px 64px; }
+.dash-head {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  gap: 16px; flex-wrap: wrap; margin-bottom: 32px;
+}
+.dash-head h1 { font-size: 32px; font-weight: 600; line-height: 1.2; margin: 0 0 4px; }
+.dash-head .meta { color: var(--ink-muted); font-size: 14px; margin: 0; }
+
+.collection-list {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px;
+}
+.collection-card {
+  display: flex; flex-direction: column; gap: 6px; padding: 20px;
+  border: 1px solid var(--line); border-radius: var(--r-card);
+  text-decoration: none; color: var(--ink);
+  transition: border-color .12s ease, box-shadow .12s ease;
+}
+.collection-card:hover { border-color: var(--brand-slate); box-shadow: var(--shadow-card); }
+.cc-name { font-size: 17px; font-weight: 600; }
+.cc-badge {
+  margin-left: 8px; font-size: 11px; font-weight: 600; letter-spacing: .04em;
+  text-transform: uppercase; color: #2faa5e; border: 1px solid #bfe0cc;
+  border-radius: 3px; padding: 1px 6px; vertical-align: middle;
+}
+.cc-meta { font-size: 13px; color: var(--ink-muted); }

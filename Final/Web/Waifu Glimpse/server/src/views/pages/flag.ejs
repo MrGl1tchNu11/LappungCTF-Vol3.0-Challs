@@ -1,0 +1,21 @@
+<main class="flag-page">
+  <h1>Verification</h1>
+  <p class="sub">Exchange the reviewer's verification value for the flag.</p>
+
+  <% if (flag) { %>
+    <div class="flag-success" role="status">
+      <p class="flag-label">Flag</p>
+      <code class="flag-value"><%= flag %></code>
+    </div>
+  <% } else { %>
+    <% if (error) { %><div class="form-error" role="alert"><%= error %></div><% } %>
+    <form method="post" action="/flag" novalidate>
+      <div class="field">
+        <label for="value">Verification value</label>
+        <input id="value" name="value" type="text" value="<%= value %>"
+               autocomplete="off" spellcheck="false" required>
+      </div>
+      <button class="btn btn-solid" type="submit">Get flag</button>
+    </form>
+  <% } %>
+</main>

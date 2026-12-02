@@ -1,0 +1,5 @@
+try {
+    process.loadEnvFile();
+}
+catch {
+}

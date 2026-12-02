@@ -1,0 +1,8 @@
+**/node_modules
+server/dist
+server/database
+**/.env
+**/*.log
+**/.claude
+solver
+writeup

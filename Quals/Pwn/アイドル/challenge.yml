@@ -1,0 +1,12 @@
+name: アイドル
+author: yunx1ao.
+category: pwn
+difficulty: medium
+description: |
+  - try your luck!
+  - https://youtu.be/ZRtdQ81jPUQ?si=Nv3EVY5bMiRux61N
+flag: [LEET]LappungCTF{yeah you did it [TEAM_HASH]}
+value: 1000
+files:
+  - 
+hints: []

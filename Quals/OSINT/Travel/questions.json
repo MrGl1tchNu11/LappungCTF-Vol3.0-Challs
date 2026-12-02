@@ -1,0 +1,60 @@
+{
+  "challenge_title": "Travel",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Pada foto01 sedang duduk di dalam kapal. apa nama kapal tersebut?",
+      "answer": "KMP Eirene"
+    },
+    {
+      "id": 2,
+      "question": "Pada foto02 terdapat sebuah kamar hotel. Apa nama hotel tersebut? nama hotelnya sesuai dengan google maps",
+      "answer": "Swiss-Belinn Kemayoran"
+    },
+    {
+      "id": 3,
+      "question": "Pada foto03 Belanja ke supermarket untuk membeli jajanan cemilan ataupun minumun seharusnya lokasinya tidak jauh. apa nama market tersebut? nama sesuai dengan ada yang di google maps",
+      "answer": "Daily Foodhall Dukuh Golf Kemayoran"
+    },
+    {
+      "id": 4,
+      "question": "Pada foto04. disini mendapatkan sebuah buku gratis dari sebuah event/acara besar 'judul bukunya kelihatan menarik`. Dapat buku gratis ini di acara apa namanya? (Contoh: Konoha Card Show 2026)",
+      "answer": "Indonesia International Book Fair 2026"
+    },
+    {
+      "id": 5,
+      "question": "Pada foto05. foto ini diambil dari gedung apa? nama sesuai dengan google maps (Contoh: Nation League)",
+      "answer": "National Library of the Republic of Indonesia"
+    },
+    {
+      "id": 6,
+      "question": "Pada foto06. di foto ini terdapat sebuah patung didalam sebuah hotel. apa nama hotel tersebut? nama hotelnya sesuai dengan google maps",
+      "answer": "Hotel Bidakara Jakarta"
+    },
+	{
+      "id": 7,
+      "question": "Pada foto07 wajahnya cukup familiar sekali dan ini ada disebuah cafe. apa nama cafe tersebut? nama cafenya lengkap sesuai dengan google maps",
+      "answer": "Milou Farm House - Grand Indonesia"
+    },
+	{
+      "id": 8,
+      "question": "Pada foto08 lagi sarapan di resto/cafe disebuah hotel dan ini hotelnya berbeda dari sebelumnya. apa nama resto/cafe hotel tersebut? namanya lengkap sesuai dengan google maps",
+      "answer": "Kapoelaga Dining by BW Express"
+    },
+	{
+      "id": 9,
+      "question": "Pada video01 sedang berada dijalan pulang dan di video ini masih berada dijalan tol. dimanakah titik kordinat lokasi tersebut? (Format: -x.xxx,xxx.xxx)",
+      "answer": "-6.130,106.832"
+    },
+	{
+      "id": 10,
+      "question": "Pada video02 disini bertemu seorang tiktoker asal lampung saat ini followernya 11K an dan aktif dalam membuat sebuah konten. nama usernamenya sangat unik ada angkanya yang sangat khas sehingga mengingatkanku dengan cerita fiksi yang sangat terkenal dan tiktoker ini kemungkinan dijuluki dengan nama cerita fiksi itu. apa nama username tiktoker tersebut? (Contoh: @MrBeast)",
+      "answer": "@jamesbond007_lampung"
+    },
+	{
+      "id": 11,
+      "question": "Siapa nama panggilan supir yang sedang mengendarai tersebut? (Contoh: Anton)",
+      "answer": "Ali"
+    }
+  ]
+}

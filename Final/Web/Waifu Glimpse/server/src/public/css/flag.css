@@ -1,0 +1,17 @@
+.flag-page { max-width: 480px; margin: 56px auto; padding: 0 24px; }
+.flag-page h1 { font-size: 28px; font-weight: 600; margin: 0 0 6px; }
+.flag-page .sub { color: var(--ink-muted); font-size: 15px; margin: 0 0 28px; }
+.flag-page .btn-solid { width: 100%; justify-content: center; margin-top: 8px; }
+
+.flag-success {
+  border: 1px solid #bfe0cc; background: #e9f5ee;
+  border-radius: var(--r-card); padding: 20px;
+}
+.flag-label {
+  font-size: 12px; text-transform: uppercase; letter-spacing: .08em;
+  color: #246b43; margin: 0 0 8px;
+}
+.flag-value {
+  font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 16px;
+  color: var(--ink); word-break: break-all;
+}

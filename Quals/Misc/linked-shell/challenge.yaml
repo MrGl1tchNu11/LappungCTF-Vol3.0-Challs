@@ -1,0 +1,12 @@
+name: linked-shell
+author: Lychnobyte
+category: Misc
+description: |-
+  Mysterious PHP webshell running on a Kubernetes pod. Get the flag at `/root/flag.txt` on the node.
+
+  `https://linked-shell.lappungctf.id/`
+flag: LappungCTF{l1nk3d_f1l3s_1n_l0gd1r_c4n_l34k_4ny7h1n9_27f09866cf}
+value: 1000
+files:
+  - none
+hints: []

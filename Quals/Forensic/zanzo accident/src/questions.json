@@ -1,0 +1,205 @@
+{
+  "challenge_title": "Zanzo Accident",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which domain did the victim download the malware from? (format: xxxx.xx)",
+      "answer": "4lly0un33d.com"
+    },
+    {
+      "id": 2,
+      "question": "At what time did the browsing session start in the capture? (format: HH:MM:SS)",
+      "answer": "12:18:40"
+    },
+    {
+      "id": 3,
+      "question": "What is the full URL of the downloaded executable? (format: http://xxxx/xx/x/x)",
+      "answer": "http://cdn.4lly0un33d.com/files/upd/Updater.exe"
+    },
+    {
+      "id": 4,
+      "question": "What is the filename of the downloaded executable? (format: xxxx.exe)",
+      "answer": "Updater.exe"
+    },
+    {
+      "id": 5,
+      "question": "At what time did the victim download Updater.exe? (format: HH:MM:SS)",
+      "answer": "12:22:04"
+    },
+    {
+      "id": 6,
+      "question": "Which username was used to log in to the site? (format: username)",
+      "answer": "z4nz0G4nt3nG"
+    },
+    {
+      "id": 7,
+      "question": "What password was submitted to the login endpoint? (format: plain text)",
+      "answer": "th1s1v3rys3cretpwbtw"
+    },
+    {
+      "id": 8,
+      "question": "Which session cookie was sent along with the download request? (format: name=value)",
+      "answer": "sess=z4nz0G4nt3nG9f2c7a1e"
+    },
+    {
+      "id": 9,
+      "question": "Which endpoint redirects the victim to the CDN? (format: /xxx.xxx?id=x)",
+      "answer": "/download.php?id=7"
+    },
+    {
+      "id": 10,
+      "question": "What is the IP address of the CDN server? (format: x.x.x.x)",
+      "answer": "203.0.113.81"
+    },
+    {
+      "id": 11,
+      "question": "What is the SHA256 hash of the downloaded executable? (format: 64 hex chars)",
+      "answer": "d59c4cd50d9d46f99ce80f11102fd9316a5b1e238abbeb6ffd5067714b6989eb"
+    },
+    {
+      "id": 12,
+      "question": "Which threat label is assigned to this sample? (format: xxxxx/xxxx)",
+      "answer": "snatch/rdml"
+    },
+    {
+      "id": 13,
+      "question": "What brand name appears in the executable's version information? (format: name)",
+      "answer": "Z4lg0ra"
+    },
+    {
+      "id": 14,
+      "question": "Which company name is written in the executable version information? (format: name)",
+      "answer": "Z4lg0ra Labs"
+    },
+    {
+      "id": 15,
+      "question": "From which full path was the malware executed? (format: C:\\path\\to\\file)",
+      "answer": "C:\\Windows\\Updater.exe"
+    },
+    {
+      "id": 16,
+      "question": "Which script was executed to move the malware into C:\\Windows? (format: xxxx.ext)",
+      "answer": "fix.ps1"
+    },
+    {
+      "id": 17,
+      "question": "Which PowerShell cmdlet in the command history was used to download fix.ps1? (format: alias)",
+      "answer": "iwr"
+    },
+    {
+      "id": 18,
+      "question": "What is the full command stored in the user PowerShell history that executes fix.ps1? (format: full command)",
+      "answer": "powershell -ExecutionPolicy Bypass -File $env:TEMP\\fix.ps1"
+    },
+    {
+      "id": 19,
+      "question": "Which resource ID stores the encrypted payload inside the dropper? (format: number)",
+      "answer": "100"
+    },
+    {
+      "id": 20,
+      "question": "Which cipher is used to wrap the embedded payload inside the dropper? (format: name)",
+      "answer": "ChaCha20"
+    },
+    {
+      "id": 21,
+      "question": "What is the ChaCha20 nonce value used by the dropper? (format: plain text)",
+      "answer": "dnt0uchth3ma"
+    },
+    {
+      "id": 22,
+      "question": "What is the single-instance mutex name used by the payload? (format: path\\name)",
+      "answer": "Local\\Zanzo_SingleInstance_7F2C"
+    },
+    {
+      "id": 23,
+      "question": "Which folders inside the user's home directory does the payload target by default, in the order it checks them? (format: a,b,c,d,e,f,g)",
+      "answer": "Desktop,Downloads,Documents,Pictures,Music,Videos,OneDrive"
+    },
+    {
+      "id": 24,
+      "question": "Besides the home folders, the payload also targets one more directory, obtained through a Go standard-library call. Which call is it? (format: package.Func)",
+      "answer": "os.Getwd"
+    },
+    {
+      "id": 25,
+      "question": "One of the protected (skipped) directories lives inside the user profile. What is its folder name? (format: name)",
+      "answer": "AppData"
+    },
+    {
+      "id": 26,
+      "question": "How many file extensions does the payload target? (format: number)",
+      "answer": "47"
+    },
+    {
+      "id": 27,
+      "question": "Which password-manager database extension is on the payload's target list? (format: .ext)",
+      "answer": ".kdbx"
+    },
+    {
+      "id": 28,
+      "question": "How many explicit skip rules does the file-walk callback apply to non-directory entries before it checks the extension? (format: number)",
+      "answer": "3"
+    },
+    {
+      "id": 29,
+      "question": "After each successfully encrypted file the payload sleeps for a random duration. What is the range in milliseconds, inclusive? (format: min-max)",
+      "answer": "30-119"
+    },
+    {
+      "id": 30,
+      "question": "Which machine value is used to derive the AES key? (format: name)",
+      "answer": "MachineGuid"
+    },
+    {
+      "id": 31,
+      "question": "If the payload cannot read that machine value from the registry, which fallback value does it use? (format: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx)",
+      "answer": "00000000-0000-0000-0000-000000000000"
+    },
+    {
+      "id": 32,
+      "question": "Which cipher encrypts the victim's files? (format: CIPHER-KEYSIZE-MODE)",
+      "answer": "AES-128-CBC"
+    },
+    {
+      "id": 33,
+      "question": "What is the hardcoded secret string (the ransomware password) used to derive the key? (format: plain text)",
+      "answer": "thisissafepasswordbronocapongod"
+    },
+    {
+      "id": 34,
+      "question": "Which single-byte XOR key is used to de-obfuscate the hardcoded secret? (format: 0xNN, uppercase hex)",
+      "answer": "0x5B"
+    },
+    {
+      "id": 35,
+      "question": "What file extension is appended to encrypted files? (format: .ext)",
+      "answer": ".h3h3d34d"
+    },
+    {
+      "id": 36,
+      "question": "Which Go function deletes the original file after it has been encrypted? (format: package.Func)",
+      "answer": "os.Remove"
+    },
+    {
+      "id": 37,
+      "question": "What is the filename of the ransom note? (format: xxxx.ext)",
+      "answer": "README_DECRYPT.txt"
+    },
+    {
+      "id": 38,
+      "question": "One of the encrypted files is a PDF document that holds a message. You have to decrypt it to read the text. What does it say? (format: plain text)",
+      "answer": "pls_j4ngan_run_m4lwar3nya"
+    },
+    {
+      "id": 39,
+      "question": "The encrypted screenshot has a watermark in its filename. What does the watermark say? (format: text)",
+      "answer": "d0ntrun_th3_m4lware_yh"
+    },
+    {
+      "id": 40,
+      "question": "Another encrypted file is an image with a marker inside it. Decrypt it and read the marker. What is written there? (format: plain text)",
+      "answer": "S0rry_if_th1s_ch4ll_1s4nnoy1ng_th1s_1s_my_first_f0rensic_w1th_C4rv3d_3ns3i"
+    }
+  ]
+}

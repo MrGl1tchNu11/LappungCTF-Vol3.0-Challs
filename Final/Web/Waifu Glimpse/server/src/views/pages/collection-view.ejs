@@ -1,0 +1,76 @@
+<main class="collection-view wrap">
+  <div class="cv-head">
+    <div>
+      <h1><%= collection.name %></h1>
+      <p class="meta"><%= characters.length %> character<%= characters.length === 1 ? "" : "s" %></p>
+    </div>
+    <div class="cv-actions">
+      <a class="btn btn-outline" href="/collections/<%= collection.id %>/preview" target="_blank" rel="noopener">Preview</a>
+      <a class="btn btn-outline" href="/collections/<%= collection.id %>/appearance">Appearance</a>
+      <a class="btn btn-outline" href="/collections/<%= collection.id %>/edit">Edit</a>
+      <form method="post" action="/collections/<%= collection.id %>/delete"
+            onsubmit="return confirm('Delete this collection? This cannot be undone.')">
+        <button class="btn btn-outline danger" type="submit">Delete</button>
+      </form>
+    </div>
+  </div>
+
+  <% if (review === "sent") { %>
+    <div class="form-ok" role="status">Submitted for review. The reviewer has visited your profile.</div>
+  <% } else if (review === "error") { %>
+    <div class="form-error" role="alert">Couldn’t reach the reviewer just now. Please try again shortly.</div>
+  <% } %>
+
+  <div class="publish-row">
+    <% if (collection.published) { %>
+      <div class="pub-info">
+        <span class="pub-dot pub-on" aria-hidden="true"></span>
+        <span>Published at <a class="pub-link" href="/u/<%= ownerName %>" target="_blank" rel="noopener">/u/<%= ownerName %></a></span>
+      </div>
+      <div class="pub-actions">
+        <form method="post" action="/collections/<%= collection.id %>/submit-review">
+          <button class="btn btn-solid" type="submit">Submit for review</button>
+        </form>
+        <form method="post" action="/collections/<%= collection.id %>/unpublish">
+          <button class="btn btn-outline" type="submit">Unpublish</button>
+        </form>
+      </div>
+    <% } else { %>
+      <div class="pub-info">
+        <span class="pub-dot" aria-hidden="true"></span>
+        <span>This collection isn’t published.</span>
+      </div>
+      <form method="post" action="/collections/<%= collection.id %>/publish">
+        <button class="btn btn-solid" type="submit">Publish</button>
+      </form>
+    <% } %>
+  </div>
+
+  <% if (characters.length === 0) { %>
+    <div class="empty">
+      <p>No characters in this collection yet.</p>
+      <a class="btn btn-outline" href="/collections/<%= collection.id %>/edit">Add characters</a>
+    </div>
+  <% } else { %>
+    <div class="grid">
+      <% characters.forEach(function (c) { %>
+        <%- include("../partials/character-card", { character: c }) %>
+      <% }); %>
+    </div>
+  <% } %>
+</main>
+
+<script>
+(function () {
+    var form = document.querySelector('form[action$="/submit-review"]');
+    if (!form)
+        return;
+    form.addEventListener("submit", function () {
+        var btn = form.querySelector('button[type="submit"]');
+        if (btn) {
+            btn.disabled = true;
+            btn.textContent = "Submitting…";
+        }
+    });
+})();
+</script>

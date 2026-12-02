@@ -1,0 +1,9 @@
+name: SOC2 Compliant
+author: Mr.Gl1tchNu11
+description: |
+  An 'impenetrable' portal? Sounds like a whole lot of 'portal-bullshit' to me.
+flag: LappungCTF{DYNAMICALLY_GENERATED_FLAG}
+value: 1000
+files:
+  - dist.zip
+hints: []

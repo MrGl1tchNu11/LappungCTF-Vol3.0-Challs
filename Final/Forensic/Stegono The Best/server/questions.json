@@ -1,0 +1,30 @@
+{
+  "challenge_title": "Stegono The Best",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the response message obtained from the PCAP file?",
+      "answer": "use your secret password"
+    },
+    {
+      "id": 2,
+      "question": "what is the user request?",
+      "answer": "kyanui"
+    },
+    {
+      "id": 3,
+      "question": "What is the password of the ZIP file?",
+      "answer": "Zoegarden123456789"
+    },
+    {
+      "id": 4,
+      "question": "what is the password of the image?",
+      "answer": "tati17563393"
+    },
+    {
+      "id": 5,
+      "question": "What is the secret message inside?",
+      "answer": "kamukerenudahmaukerjainchallini"
+    }
+  ]
+}

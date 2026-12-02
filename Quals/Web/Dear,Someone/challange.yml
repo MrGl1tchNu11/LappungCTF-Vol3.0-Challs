@@ -1,0 +1,11 @@
+name: Dear,Someone
+author: Mr.Gl1tchNu11
+description: |
+  Hello dear, I hope you will be able to see this message I wrote for you here
+
+  This challenge was made to parody SendTheSong (https://sendthesong.xyz/)
+flag: LappungCTF{D34r,_70_m3,_y0u_4r3_7h3_m0s7_b34u7iful_w0m4n_in_7h3_w0rld}
+value: 1000
+files:
+  - dist.zip
+hints: []

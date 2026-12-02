@@ -1,0 +1,20 @@
+services:
+  app:
+    build: .
+    image: apaakabaar
+    environment:
+      GZCTF_FLAG: ${GZCTF_FLAG:-LAPPUNGCTF{local_test_flag}}
+    ports:
+      - "8080:8080"
+    mem_limit: 512m
+
+  db:
+    image: mysql:8.4
+    profiles: [dev]
+    environment:
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+      MYSQL_DATABASE: apaakabaar
+      MYSQL_USER: apaakabaar
+      MYSQL_PASSWORD: apaakabaar
+    ports:
+      - "127.0.0.1:3307:3306"

@@ -1,0 +1,12 @@
+name: baby pwn
+author: yunx1ao.
+category: Pwn
+description: |
+  - easy right??
+flag: [LEET]LappungCTF{just pivoting the stack its simple right [TEAM_HASH]}
+value: 1000
+files:
+  - dist.zip
+hints: [
+
+]

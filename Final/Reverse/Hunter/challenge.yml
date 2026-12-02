@@ -1,0 +1,12 @@
+name: Hunter
+author: yunx1ao.
+category: Reverse
+description: |
+  - i make a simple adventure game, but there is a bug in that game huh, i was so lazy to fix it huh, can you find it???
+flag: [LEET]LappungCTF{idh any idea to make a fun rev challenge sorry UwU [TEAM_HASH}
+value: 1000
+files:
+  - hunter.jar
+hints: [
+  because too easy to solve, so no hint for you (menyesuaikan kondisi aja)
+]

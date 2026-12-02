@@ -1,0 +1,259 @@
+# Create Namespace
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: lappungctf
+  labels:
+    app: linked-shell
+---
+# Create service account
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: linked-shell
+  namespace: lappungctf
+  labels:
+    app: linked-shell
+---
+# Create role pods
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: linked-shell-pods
+  namespace: lappungctf
+  labels:
+    app: linked-shell
+rules:
+  - apiGroups: [""]
+    resources: ["pods"]
+    verbs: ["get", "list", "watch"]
+  - apiGroups: [""]
+    resources: ["pods/log"]
+    verbs: ["get", "list", "watch"]
+  - apiGroups: [""]
+    resources: ["pods/exec"]
+    verbs: ["create"]
+---
+# Create rolebinding serviceaccount role
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: linked-shell-pods
+  namespace: lappungctf
+  labels:
+    app: linked-shell
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: linked-shell-pods
+subjects:
+  - kind: ServiceAccount
+    name: linked-shell
+    namespace: lappungctf
+---
+# Create deployment webshell
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: linked-shell
+  namespace: lappungctf
+  labels:
+    app: linked-shell
+spec:
+  replicas: 5
+  selector:
+    matchLabels:
+      app: linked-shell
+  template:
+    metadata:
+      labels:
+        app: linked-shell
+    spec:
+      serviceAccountName: linked-shell
+      automountServiceAccountToken: false
+      containers:
+        - name: php
+          image: linked-shell:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8000
+              protocol: TCP
+          volumeMounts:
+            - name: host-log
+              mountPath: /var/log
+              readOnly: false
+            - name: sa-token
+              mountPath: /var/run/secrets/kubernetes.io/serviceaccount
+              readOnly: true
+          readinessProbe:
+            httpGet:
+              path: /
+              port: http
+            initialDelaySeconds: 2
+            periodSeconds: 10
+            timeoutSeconds: 2
+          livenessProbe:
+            httpGet:
+              path: /
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 20
+            timeoutSeconds: 2
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 1000m
+              memory: 1024Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+      volumes:
+        - name: host-log
+          hostPath:
+            path: /var/log
+            type: Directory
+        - name: sa-token
+          projected:
+            defaultMode: 0444
+            sources:
+              - serviceAccountToken:
+                  path: token
+                  expirationSeconds: 600
+              - configMap:
+                  name: kube-root-ca.crt
+                  items:
+                    - key: ca.crt
+                      path: ca.crt
+              - downwardAPI:
+                  items:
+                    - path: namespace
+                      fieldRef:
+                        fieldPath: metadata.namespace
+---
+# Service to expose pod port
+apiVersion: v1
+kind: Service
+metadata:
+  name: linked-shell
+  namespace: lappungctf
+  labels:
+    app: linked-shell
+spec:
+  type: ClusterIP
+  selector:
+    app: linked-shell
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+      protocol: TCP
+---
+# Expose service port 80
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: linked-shell
+  namespace: lappungctf
+  labels:
+    app: linked-shell
+spec:
+  ingressClassName: traefik
+  rules:
+    - http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: linked-shell
+                port:
+                  number: 80
+---
+# Create flag secret
+apiVersion: v1
+kind: Secret
+metadata:
+  name: linked-shell-flag
+  namespace: lappungctf
+  labels:
+    app: linked-shell
+type: Opaque
+stringData:
+  flag.txt: LappungCTF{l1nk3d_f1l3s_1n_l0gd1r_c4n_l34k_4ny7h1n9_27f09866cf}
+---
+# Create cronjob cleanup
+# Also restores /root/flag.txt on the node from the linked-shell-flag Secret
+# if kubelet log writes (appended through a planted symlink) corrupted it.
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: linked-shell-log-cleanup
+  namespace: lappungctf
+  labels:
+    app: linked-shell-log-cleanup
+spec:
+  schedule: "*/5 * * * *"
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 1
+  failedJobsHistoryLimit: 1
+  jobTemplate:
+    spec:
+      backoffLimit: 1
+      ttlSecondsAfterFinished: 120
+      template:
+        metadata:
+          labels:
+            app: linked-shell-log-cleanup
+        spec:
+          restartPolicy: Never
+          automountServiceAccountToken: false
+          containers:
+            - name: cleanup
+              image: linked-shell:latest
+              imagePullPolicy: IfNotPresent
+              command: ["/bin/sh", "-c"]
+              args:
+                - |
+                  find /hostlog -xdev -type l | while IFS= read -r l; do
+                    t=$(readlink -m -- "$l" 2>/dev/null) || { rm -f -- "$l"; continue; }
+                    case "$t" in
+                      /hostlog/*|/var/log/*) ;;
+                      *) rm -f -- "$l" ;;
+                    esac
+                  done
+                  # Restore the flag if kubelet log writes (appended through a
+                  # planted symlink) corrupted it. Always rewrite via a fresh
+                  # inode so an already-open append fd cannot keep polluting
+                  # the new file.
+                  if [ "$(cat /hostroot/flag.txt 2>/dev/null)" != "$(cat /flagsrc/flag.txt)" ]; then
+                    rm -f /hostroot/flag.txt
+                    cp /flagsrc/flag.txt /hostroot/flag.txt
+                    chmod 600 /hostroot/flag.txt
+                  fi
+              securityContext:
+                allowPrivilegeEscalation: false
+              volumeMounts:
+                - name: hostlog
+                  mountPath: /hostlog
+                  readOnly: false
+                - name: hostroot
+                  mountPath: /hostroot
+
+                  readOnly: false
+                - name: flagsrc
+                  mountPath: /flagsrc
+                  readOnly: true
+          volumes:
+            - name: hostlog
+              hostPath:
+                path: /var/log
+                type: Directory
+            - name: hostroot
+              hostPath:
+                path: /root
+                type: Directory
+            - name: flagsrc
+              secret:
+                secretName: linked-shell-flag

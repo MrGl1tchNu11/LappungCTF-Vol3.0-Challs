@@ -1,0 +1,11 @@
+<article class="card">
+  <div class="art">
+    <% if (character.image) { %>
+      <img class="portrait" src="<%= character.image %>" alt="" loading="lazy" decoding="async">
+    <% } else { %>
+      <span class="monogram" aria-hidden="true"><%= character.name.charAt(0).toUpperCase() %></span>
+    <% } %>
+    <div class="stamp">WG</div>
+  </div>
+  <div class="namebar"><%= character.name %></div>
+</article>

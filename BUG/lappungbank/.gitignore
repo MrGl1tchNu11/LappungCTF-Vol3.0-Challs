@@ -1,0 +1,12 @@
+data/lappung.db
+data/evidence.json
+data/uploads/
+infra/teams/
+infra/envs/*.env
+!infra/envs/*.env.example
+infra/nginx/certs/
+evidence_master.csv
+**/__pycache__/
+*.pyc
+
+.claude

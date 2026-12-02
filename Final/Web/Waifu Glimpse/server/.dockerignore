@@ -1,0 +1,12 @@
+node_modules
+dist
+database
+.env
+.git
+*.log
+bot
+solver
+writeup
+design-system
+.claude
+scripts/*.output

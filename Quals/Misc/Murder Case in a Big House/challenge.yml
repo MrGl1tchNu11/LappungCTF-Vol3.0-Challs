@@ -1,0 +1,14 @@
+name: murder case in a big house
+author: neuvilete
+category: Misc
+description: |
+  -One night, a wealthy palm oil executive was murdered in his luxury home. The detective discovered two files on the victim's computer:
+  One was an image file containing codes within boxes plotted on a Cartesian coordinate system, and the other was a mysterious file that requires identification. Help the detective track down the perpetrator using the evidence left behind.
+  - In this case, the detective knows that the murder is a mathematics expert with a high level of proficiency in data forensics.
+flag: [LEET]LappungCTF{hello detective you found me i am lupin a main who kill him [TEAM_HASH]}
+value: 1000
+files:
+  - detective.zip
+hints: [
+  forensic -> crypto -> simple math -> cartesian -> net cat
+]

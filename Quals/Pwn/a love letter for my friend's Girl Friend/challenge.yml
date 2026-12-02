@@ -1,0 +1,13 @@
+name: a love letter for my friend's Girl Friend
+author: neuvilete
+category: Pwn
+description: |
+  -Suatu hari seorang ahli slop menemukan program buatan temannya yang npd nan haus ketenaran, dia menemukan bahwa temannya menyukai pacarnya.
+  Agar pacarnya tidak direbut, ahli slop mencoba menghancurkan programnnya. bantulah ahli slop menyelamatkan kekasihnya.
+flag: LappungCTF{.*}
+value: 1000
+files:
+  - challenge.zip
+hints: [
+  banyak jalan menuju roma, teman si ahli slop takut dengan jarum suntik, isi suntikannya bensin shell,
+]

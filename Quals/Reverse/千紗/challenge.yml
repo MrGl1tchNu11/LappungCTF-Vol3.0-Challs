@@ -1,0 +1,14 @@
+name: 千紗
+author: yunx1ao.
+category: Reverse
+description: |
+  - chisa want me to make a program for her. so i just vibe code a program for my waifu 🥰 (just kidding). can you recover something hidden from that?
+  - Sebagian besar kode pada challenge ini ditulis menggunakan AI
+  - https://youtu.be/w5wNu69O2KA?si=VuJSzfdD0v1eQySu
+flag: LappungCTF{In_4ll_th3_w0rld_th3re_1s_n0_h3art_for_m3_l1ke_your5}
+value: 1000
+files:
+  - Appimage [https://drive.google.com/file/d/1cxjtgBL5cYJe4lcGpEjbUHSAsxrgn7-n/view?usp=sharing]
+hints: [
+  because too easy to solve, so no hint for you (menyesuaikan kondisi aja)
+]

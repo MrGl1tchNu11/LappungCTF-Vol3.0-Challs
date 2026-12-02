@@ -1,0 +1,36 @@
+.btn {
+  font-family: var(--font-sans);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-label);
+  border-radius: var(--radius-field);
+  padding: 12px 20px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+}
+
+.primary {
+  background: var(--ink);
+  color: #fff;
+}
+
+.secondary {
+  background: var(--bg);
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+.full {
+  width: 100%;
+  height: var(--submit-height);
+}
+
+.btn:disabled {
+  background: var(--disabled);
+  color: var(--muted);
+  border-color: transparent;
+  cursor: default;
+}

@@ -1,0 +1,258 @@
+Return-Path: <vd10s35e@jsontoexcel.net>
+Received: from mail.jsontoexcel.net (mail.jsontoexcel.net [192.168.10.15])
+	by mx.recipient-domain.example (Postfix) with ESMTPS id 4Xk9Q2b71z
+	for <analyst@recipient-domain.example>; Fri, 20 Nov 2026 03:14:52 +0700 (WIB)
+Received: from localhost (localhost [127.0.0.1])
+	by mail.jsontoexcel.net (Postfix) with ESMTP id A7C1F90E2
+	for <analyst@recipient-domain.example>; Thu, 19 Nov 2026 21:44:17 +0000
+Authentication-Results: mx.recipient-domain.example;
+	spf=fail (sender IP is 10.12.4.21) smtp.mailfrom=vd10s35e@jsontoexcel.net;
+	dkim=none (no signature found);
+	dmarc=fail action=none header.from=jsontoexcel.net
+X-Originating-IP: [10.12.4.21]
+X-Mailer: PHP/7.4.33
+X-Sample-Notice: training artifact / analysis only / do not send
+List-Unsubscribe: <https://jsontoexcel.net.unsubscribe.invalid/u/8842317>
+MIME-Version: 1.0
+From: "JSON to Excel Billing" <vd10s35e@jsontoexcel.net>
+Reply-To: "Billing Team" <billing@jsontoexcel-support.com>
+To: <analyst@recipient-domain.example>
+Subject: Re: Action required: your subscription payment method could not be verified (Ref #JTE-8842317)
+Date: Thu, 19 Nov 2026 22:44:10 +0100
+Message-ID: <20261119214410.7f3c1a9b@mail-relay.example.net>
+X-Priority: 1
+X-MSMail-Priority: High
+Content-Type: multipart/mixed; boundary="----=_Part_11842_3390271.1668914650"
+
+------=_Part_11842_3390271.1668914650
+Content-Type: multipart/alternative; boundary="----=_Part_11842_3390271.1668914651"
+
+------=_Part_11842_3390271.1668914651
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Customer,
+
+We could not verify the payment method on file for your JSON to Excel
+subscription (Reference #JTE-8842317).
+
+  Plan............ Business Annual
+  Amount due...... IDR 4,780,000
+  Status.......... Payment method unverified
+  Action by....... 20 Nov 2026, 23:59 UTC
+
+Access to your workspace will be suspended until the billing details are
+confirmed.
+
+Confirm billing details:
+https://jsontoexcel.net.account-verify.invalid/session/reconfirm?ref=3DJTE-=
+8842317
+
+If you believe this notice was sent in error, reply to this message and quo=
+te
+the reference above.
+
+Billing Operations
+JSON to Excel Ltd
+1 Sample Street, London EC1A 1AA, United Kingdom
+
+------=_Part_11842_3390271.1668914651
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+<meta charset=3D"utf-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1">
+<title>Action required: verify your billing details</title>
+<style>
+@media only screen and (max-width:620px){
+.wrap{width:100%!important}
+.pad{padding:20px!important}
+.h1{font-size:20px!important}
+.btn{display:block!important;text-align:center!important}
+}
+</style>
+</head>
+<body style=3D"margin:0;padding:0;background:#eef2f7;">
+<div style=3D"display:none;max-height:0;overflow:hidden;opacity:0;color:tra=
+nsparent;">
+Reference #JTE-8842317 &middot; payment method could not be verified &middo=
+t; action required before 20 Nov 2026 23:59 UTC
+</div>
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0" style=3D"background:#eef2f7;padding:28px 12px;">
+<tr><td align=3D"center">
+<table role=3D"presentation" class=3D"wrap" width=3D"600" cellpadding=3D"0"=
+ cellspacing=3D"0" border=3D"0" style=3D"width:600px;max-width:600px;backgr=
+ound:#ffffff;border:1px solid #dfe6ef;border-radius:12px;overflow:hidden;fo=
+nt-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+
+  <tr><td style=3D"background:#0b1f3a;padding:22px 30px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspaci=
+ng=3D"0" border=3D"0"><tr>
+      <td style=3D"font-size:18px;font-weight:700;color:#ffffff;letter-spac=
+ing:.3px;">JSON&nbsp;to&nbsp;Excel</td>
+      <td align=3D"right" style=3D"font-size:11px;color:#8fa6c4;letter-spac=
+ing:1.4px;text-transform:uppercase;">Account&nbsp;Services</td>
+    </tr></table>
+  </td></tr>
+
+  <tr><td style=3D"background:#fff8ec;border-bottom:1px solid #f3e2c7;paddi=
+ng:13px 30px;">
+    <span style=3D"display:inline-block;width:7px;height:7px;border-radius:=
+50%;background:#e8930c;margin-right:9px;vertical-align:middle;"></span>
+    <span style=3D"font-size:12.5px;font-weight:600;color:#8a5a00;letter-sp=
+acing:.4px;text-transform:uppercase;vertical-align:middle;">Payment verific=
+ation required</span>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:32px 30px 8px;">
+    <h1 class=3D"h1" style=3D"margin:0 0 14px;font-size:23px;line-height:1.=
+35;font-weight:700;color:#0b1f3a;">Your payment method could not be verifie=
+d</h1>
+    <p style=3D"margin:0 0 12px;font-size:15px;line-height:1.7;color:#3a455=
+7;">Hello,</p>
+    <p style=3D"margin:0 0 22px;font-size:15px;line-height:1.7;color:#3a455=
+7;">Your subscription is active, but the card ending <b style=3D"color:#0b1=
+f3a;">4417</b> was declined by the issuing bank during our scheduled re-aut=
+horisation. Reference <b style=3D"color:#0b1f3a;">#JTE-8842317</b> will clo=
+se automatically once the details are re-confirmed.</p>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:0 30px;">
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspaci=
+ng=3D"0" border=3D"0" style=3D"border:1px solid #e3e9f2;border-radius:10px;=
+overflow:hidden;">
+      <tr style=3D"background:#f7f9fc;">
+        <td style=3D"padding:10px 16px;font-size:11px;letter-spacing:1.1px;=
+text-transform:uppercase;color:#6b7a90;font-weight:600;">Invoice summary</t=
+d>
+        <td align=3D"right" style=3D"padding:10px 16px;font-size:11px;lette=
+r-spacing:1.1px;text-transform:uppercase;color:#6b7a90;font-weight:600;">#J=
+TE-8842317</td>
+      </tr>
+      <tr>
+        <td style=3D"padding:12px 16px;font-size:13.5px;color:#6b7a90;borde=
+r-top:1px solid #eef2f7;">Plan</td>
+        <td align=3D"right" style=3D"padding:12px 16px;font-size:13.5px;col=
+or:#0b1f3a;font-weight:600;border-top:1px solid #eef2f7;">Business Annual</=
+td>
+      </tr>
+      <tr style=3D"background:#fafbfd;">
+        <td style=3D"padding:12px 16px;font-size:13.5px;color:#6b7a90;borde=
+r-top:1px solid #eef2f7;">Amount due</td>
+        <td align=3D"right" style=3D"padding:12px 16px;font-size:13.5px;col=
+or:#0b1f3a;font-weight:600;border-top:1px solid #eef2f7;">IDR 4,780,000</td>
+      </tr>
+      <tr>
+        <td style=3D"padding:12px 16px;font-size:13.5px;color:#6b7a90;borde=
+r-top:1px solid #eef2f7;">Payment status</td>
+        <td align=3D"right" style=3D"padding:12px 16px;font-size:13.5px;col=
+or:#b3261e;font-weight:600;border-top:1px solid #eef2f7;">Unverified</td>
+      </tr>
+      <tr style=3D"background:#fafbfd;">
+        <td style=3D"padding:12px 16px;font-size:13.5px;color:#6b7a90;borde=
+r-top:1px solid #eef2f7;">Action required by</td>
+        <td align=3D"right" style=3D"padding:12px 16px;font-size:13.5px;col=
+or:#0b1f3a;font-weight:600;border-top:1px solid #eef2f7;">20 Nov 2026, 23:5=
+9 UTC</td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:26px 30px 4px;" align=3D"center">
+    <a class=3D"btn" href=3D"https://jsontoexcel.net.account-verify.invalid=
+/session/reconfirm?ref=3DJTE-8842317" style=3D"display:inline-block;backgro=
+und:#1f6feb;color:#ffffff;text-decoration:none;font-size:15px;font-weight:6=
+00;padding:14px 30px;border-radius:8px;">Confirm billing details</a>
+    <p style=3D"margin:14px 0 0;font-size:12px;line-height:1.6;color:#8a97a=
+8;">Verification takes about 40 seconds. Workspace access continues until t=
+he deadline above.</p>
+  </td></tr>
+
+  <tr><td class=3D"pad" style=3D"padding:24px 30px 0;">
+    <div style=3D"border-top:1px solid #eef2f7;padding-top:16px;font-size:1=
+2px;color:#98a4b3;text-align:center;">
+      Secured connection &nbsp;&middot;&nbsp; PCI-DSS compliant billing &nb=
+sp;&middot;&nbsp; Support 24/7
+    </div>
+  </td></tr>
+
+  <tr><td style=3D"padding:22px 30px 26px;">
+    <p style=3D"margin:0 0 8px;font-size:12px;line-height:1.7;color:#98a4b3=
+;">If the button does not open, copy this address into your browser:<br>
+    <span style=3D"color:#6b7a90;word-break:break-all;">https://jsontoexcel=
+.net.account-verify.invalid/session/reconfirm?ref=3DJTE-8842317</span></p>
+    <p style=3D"margin:0;font-size:11.5px;line-height:1.7;color:#a8b3c1;">J=
+SON to Excel Ltd &middot; 1 Sample Street, London EC1A 1AA, United Kingdom<=
+br>
+    You are receiving this because you hold an active subscription. <a href=
+=3D"https://jsontoexcel.net.unsubscribe.invalid/u/8842317" style=3D"color:#=
+98a4b3;">Notification settings</a></p>
+  </td></tr>
+
+</table>
+</td></tr>
+</table>
+<img src=3D"https://track.jsontoexcel-cdn.invalid/o.gif?rid=3D8842317" widt=
+h=3D"1" height=3D"1" alt=3D"" style=3D"display:block;border:0;">
+</body>
+</html>
+
+------=_Part_11842_3390271.1668914651--
+
+------=_Part_11842_3390271.1668914650
+Content-Type: text/html; name="Invoice_JTE-8842317.html"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_JTE-8842317.html"
+
+PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+PG1ldGEgY2hhcnNldD0idXRm
+LTgiPjx0aXRsZT5JbnZvaWNlIEpURS04ODQyMzE3PC90aXRsZT48L2hlYWQ+Cjxib2R5IHN0eWxl
+PSJtYXJnaW46MDtwYWRkaW5nOjMycHg7YmFja2dyb3VuZDojZWVmMmY3O2ZvbnQtZmFtaWx5Oi1h
+cHBsZS1zeXN0ZW0sJ1NlZ29lIFVJJyxSb2JvdG8sSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWY7
+Ij4KPHRhYmxlIHJvbGU9InByZXNlbnRhdGlvbiIgd2lkdGg9IjY0MCIgY2VsbHBhZGRpbmc9IjAi
+IGNlbGxzcGFjaW5nPSIwIiBib3JkZXI9IjAiIHN0eWxlPSJtYXJnaW46MCBhdXRvO2JhY2tncm91
+bmQ6I2ZmZmZmZjtib3JkZXI6MXB4IHNvbGlkICNkZmU2ZWY7Ym9yZGVyLXJhZGl1czoxMHB4OyI+
+Cjx0cj48dGQgc3R5bGU9InBhZGRpbmc6MjZweCAzMnB4O2JvcmRlci1ib3R0b206MXB4IHNvbGlk
+ICNlZWYyZjc7Ij4KICA8c3BhbiBzdHlsZT0iZm9udC1zaXplOjE2cHg7Zm9udC13ZWlnaHQ6NzAw
+O2NvbG9yOiMwYjFmM2E7Ij5KU09OIHRvIEV4Y2VsPC9zcGFuPgogIDxzcGFuIHN0eWxlPSJmbG9h
+dDpyaWdodDtmb250LXNpemU6MTJweDtjb2xvcjojOGE5N2E4OyI+SW52b2ljZSAjSlRFLTg4NDIz
+MTc8L3NwYW4+CjwvdGQ+PC90cj4KPHRyPjx0ZCBzdHlsZT0icGFkZGluZzoyNnB4IDMycHg7Ij4K
+ICA8aDIgc3R5bGU9Im1hcmdpbjowIDAgNnB4O2ZvbnQtc2l6ZToxOXB4O2NvbG9yOiMwYjFmM2E7
+Ij5UYXggaW52b2ljZTwvaDI+CiAgPHAgc3R5bGU9Im1hcmdpbjowIDAgMjBweDtmb250LXNpemU6
+MTNweDtjb2xvcjojNmI3YTkwOyI+SXNzdWVkIDE5IE5vdiAyMDI2ICZtaWRkb3Q7IER1ZSBvbiBy
+ZWNlaXB0PC9wPgogIDx0YWJsZSByb2xlPSJwcmVzZW50YXRpb24iIHdpZHRoPSIxMDAlIiBjZWxs
+cGFkZGluZz0iMCIgY2VsbHNwYWNpbmc9IjAiIGJvcmRlcj0iMCIgc3R5bGU9ImZvbnQtc2l6ZTox
+My41cHg7Ij4KICAgIDx0ciBzdHlsZT0iYmFja2dyb3VuZDojZjdmOWZjOyI+PHRkIHN0eWxlPSJw
+YWRkaW5nOjEwcHggMTJweDtjb2xvcjojNmI3YTkwOyI+RGVzY3JpcHRpb248L3RkPjx0ZCBhbGln
+bj0icmlnaHQiIHN0eWxlPSJwYWRkaW5nOjEwcHggMTJweDtjb2xvcjojNmI3YTkwOyI+QW1vdW50
+PC90ZD48L3RyPgogICAgPHRyPjx0ZCBzdHlsZT0icGFkZGluZzoxMXB4IDEycHg7Y29sb3I6IzNh
+NDU1Nztib3JkZXItdG9wOjFweCBzb2xpZCAjZWVmMmY3OyI+QnVzaW5lc3MgQW5udWFsICZtZGFz
+aDsgMTIgbW9udGhzPC90ZD48dGQgYWxpZ249InJpZ2h0IiBzdHlsZT0icGFkZGluZzoxMXB4IDEy
+cHg7Y29sb3I6IzBiMWYzYTtib3JkZXItdG9wOjFweCBzb2xpZCAjZWVmMmY3OyI+SURSIDQsNzgw
+LDAwMDwvdGQ+PC90cj4KICAgIDx0ciBzdHlsZT0iYmFja2dyb3VuZDojZmFmYmZkOyI+PHRkIHN0
+eWxlPSJwYWRkaW5nOjExcHggMTJweDtjb2xvcjojNmI3YTkwO2JvcmRlci10b3A6MXB4IHNvbGlk
+ICNlZWYyZjc7Ij5WQVQgKDAlKTwvdGQ+PHRkIGFsaWduPSJyaWdodCIgc3R5bGU9InBhZGRpbmc6
+MTFweCAxMnB4O2NvbG9yOiM2YjdhOTA7Ym9yZGVyLXRvcDoxcHggc29saWQgI2VlZjJmNzsiPklE
+UiAwPC90ZD48L3RyPgogICAgPHRyPjx0ZCBzdHlsZT0icGFkZGluZzoxM3B4IDEycHg7Y29sb3I6
+IzBiMWYzYTtmb250LXdlaWdodDo3MDA7Ym9yZGVyLXRvcDoxcHggc29saWQgI2RmZTZlZjsiPlRv
+dGFsIGR1ZTwvdGQ+PHRkIGFsaWduPSJyaWdodCIgc3R5bGU9InBhZGRpbmc6MTNweCAxMnB4O2Nv
+bG9yOiMwYjFmM2E7Zm9udC13ZWlnaHQ6NzAwO2JvcmRlci10b3A6MXB4IHNvbGlkICNkZmU2ZWY7
+Ij5JRFIgNCw3ODAsMDAwPC90ZD48L3RyPgogIDwvdGFibGU+CiAgPHAgc3R5bGU9Im1hcmdpbjoy
+MnB4IDAgMDtmb250LXNpemU6MTNweDtjb2xvcjojM2E0NTU3O2xpbmUtaGVpZ2h0OjEuNjU7Ij5U
+aGUgcGF5bWVudCBtZXRob2Qgb24gZmlsZSBjb3VsZCBub3QgYmUgdmVyaWZpZWQgYnkgdGhlIGlz
+c3VpbmcgYmFuay4gVG8gYXZvaWQgc3VzcGVuc2lvbiwgcmUtY29uZmlybSB5b3VyIGJpbGxpbmcg
+ZGV0YWlscyBpbiB0aGUgc2VjdXJlIHBvcnRhbC48L3A+CiAgPHAgc3R5bGU9Im1hcmdpbjoxOHB4
+IDAgMDsiPjxhIGhyZWY9Imh0dHBzOi8vanNvbnRvZXhjZWwubmV0LmFjY291bnQtdmVyaWZ5Lmlu
+dmFsaWQvc2Vzc2lvbi9yZWNvbmZpcm0/cmVmPUpURS04ODQyMzE3IiBzdHlsZT0iZGlzcGxheTpp
+bmxpbmUtYmxvY2s7YmFja2dyb3VuZDojMWY2ZmViO2NvbG9yOiNmZmZmZmY7dGV4dC1kZWNvcmF0
+aW9uOm5vbmU7Zm9udC1zaXplOjE0cHg7Zm9udC13ZWlnaHQ6NjAwO3BhZGRpbmc6MTJweCAyNHB4
+O2JvcmRlci1yYWRpdXM6N3B4OyI+UmUtY29uZmlybSBiaWxsaW5nIGRldGFpbHM8L2E+PC9wPgog
+IDxwIHN0eWxlPSJtYXJnaW46MjJweCAwIDA7Zm9udC1zaXplOjExLjVweDtjb2xvcjojYThiM2Mx
+O2xpbmUtaGVpZ2h0OjEuNzsiPkpTT04gdG8gRXhjZWwgTHRkICZtaWRkb3Q7IDEgU2FtcGxlIFN0
+cmVldCwgTG9uZG9uIEVDMUEgMUFBLCBVbml0ZWQgS2luZ2RvbSAmbWlkZG90OyBDb21wYW55IG5v
+LiAwOTg4NDIzMTwvcD4KPC90ZD48L3RyPgo8L3RhYmxlPgo8L2JvZHk+CjwvaHRtbD4K
+
+------=_Part_11842_3390271.1668914650--

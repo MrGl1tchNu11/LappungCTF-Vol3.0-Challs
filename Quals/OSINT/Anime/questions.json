@@ -1,0 +1,55 @@
+{
+  "challenge_title": "Anime",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Pada video anime01, kalau berada di real life Hina sekarang bersepeda di jalan apa namanya? (Contoh: Uzumaki Naruto Xyz xxx)",
+      "answer": "Kumamoto Prefectural Rte 56"
+    },
+    {
+      "id": 2,
+      "question": "Pada video anime02 bus tersebut berhenti di lampu merah kalau di dunia nyata bus itu sedang berhenti di daerah mana? jawabanya berupa lat dan long (contoh: 11.000,111.000)",
+      "answer": "31.910,131.422"
+    },
+    {
+      "id": 3,
+      "question": "Disekitar lampu merah tersebut ada sebuah restoran lobster dapatkah kalian tau nama restoran tersebut? nama sesuai dengan ada yang di google maps",
+      "answer": "いせえび料理 よしき"
+    },
+    {
+      "id": 4,
+      "question": "Berapa batas kapasitas orang buat menggunakan ruang tatami? (Contoh: 1 Orang)",
+      "answer": "60 Orang"
+    },
+    {
+      "id": 5,
+      "question": "Pada video anime03. lokasi tersebut berada ada dimana kalau di dunia nyata? nama sesuai dengan google maps (Contoh: Hall Dome)",
+      "answer": "Shirogane Park"
+    },
+    {
+      "id": 6,
+      "question": "Pada tanggal berapa taman tersebut resmi dibuka? (contoh: 30-01-2026)",
+      "answer": "28-04-1943"
+    },
+	{
+      "id": 7,
+      "question": "Pada video anime04 dia akan pergi kemana kalau di dunia nyata? nama sesuai dengan google maps",
+      "answer": "Hyogo Prefectural Museum of Art"
+    },
+	{
+      "id": 8,
+      "question": "Dulu di museum tersebut terdapat sebuah pameran yokai yaitu Yokai: Shigeru Mizuki's. Pada tanggal berapa pameran tersebut menyambut pengunjung yang ke-50.000? (Contoh: 20-01-2026)",
+      "answer": "17-08-2010"
+    },
+	{
+      "id": 9,
+      "question": "Pada video anime05 terdapat sebuah scene pantai dimanakah titik kordinat tempat pantai tersebut? (Format: xx.xxx,xxx.xxx)",
+      "answer": "24.831,121.824"
+    },
+	{
+      "id": 10,
+      "question": "Pada video anime06 dimanakah titik kordinat tempat tersebut? (Contoh: xx.xxx,xxx.xxx)",
+      "answer": "39.073,139.868"
+    }
+  ]
+}

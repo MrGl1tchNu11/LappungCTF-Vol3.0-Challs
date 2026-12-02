@@ -1,0 +1,19 @@
+.wrap {
+  padding: 48px var(--gutter) var(--space-section);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.note {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--fs-body);
+}
+
+.back {
+  font-size: var(--fs-label);
+  font-weight: var(--fw-medium);
+}

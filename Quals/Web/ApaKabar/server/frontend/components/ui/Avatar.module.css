@@ -1,0 +1,15 @@
+.avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-full);
+  background: var(--color-avatar-bg);
+  color: var(--color-avatar-fg);
+}
+
+.avatar > svg { width: 55%; height: 55%; }
+
+.xs { width: 28px; height: 28px; }
+.sm { width: var(--avatar-sm); height: var(--avatar-sm); }
+.md { width: var(--avatar-md); height: var(--avatar-md); }
+.lg { width: var(--avatar-lg); height: var(--avatar-lg); }

@@ -1,0 +1,38 @@
+<main class="appearance wrap">
+  <div class="appearance-head">
+    <h1>Appearance</h1>
+    <p class="meta"><%= collection.name %></p>
+  </div>
+
+  <% if (saved) { %>
+    <div class="form-ok" role="status">
+      Saved. <a href="/collections/<%= collection.id %>/preview" target="_blank" rel="noopener">Open the preview</a> to see it.
+    </div>
+  <% } %>
+
+  <form method="post" action="/collections/<%= collection.id %>/appearance">
+    <div class="appearance-controls">
+      <div class="field">
+        <label for="accent_color">Accent color</label>
+        <input id="accent_color" name="accent_color" type="color" value="<%= collection.accent_color %>">
+      </div>
+      <div class="field">
+        <label for="bg_color">Background color</label>
+        <input id="bg_color" name="bg_color" type="color" value="<%= collection.bg_color %>">
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="custom_css">Custom CSS</label>
+      <textarea id="custom_css" name="custom_css" rows="14" spellcheck="false"
+                placeholder=".profile-title { letter-spacing: .04em; }"><%= collection.custom_css %></textarea>
+      <p class="hint">Loaded as a stylesheet on your public profile. Style the title, the grid, the cards, whatever you like.</p>
+    </div>
+
+    <div class="form-actions">
+      <button class="btn btn-solid" type="submit">Save appearance</button>
+      <a class="btn btn-outline" href="/collections/<%= collection.id %>/preview" target="_blank" rel="noopener">Preview</a>
+      <a class="btn btn-outline" href="/collections/<%= collection.id %>">Back</a>
+    </div>
+  </form>
+</main>

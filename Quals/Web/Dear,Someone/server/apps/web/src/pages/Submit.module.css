@@ -1,0 +1,58 @@
+.wrap {
+  padding: 48px var(--gutter) var(--space-section);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-weight: var(--fw-bold);
+  font-size: 40px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-field);
+}
+
+.count {
+  margin: 6px 0 0;
+  text-align: right;
+  color: var(--muted);
+  font-size: var(--fs-meta);
+}
+
+.selectField {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.selectField label {
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-label);
+}
+
+.select {
+  height: var(--field-height);
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-field);
+  padding: 0 14px;
+}
+.select:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: var(--focus-ring);
+}
+
+.error {
+  margin: 0;
+  color: #b42318;
+  font-size: var(--fs-label);
+}

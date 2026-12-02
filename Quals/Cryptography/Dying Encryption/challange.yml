@@ -1,0 +1,9 @@
+name: Dying Encryption
+author: Mr.Gl1tchNu11
+description: |
+  Falling in love made me create an encryption symbolizing her.
+flag: LappungCTF{DYNAMICALLY_GENERATED_FLAG}
+value: 1000
+files:
+  - dist.zip
+hints: []

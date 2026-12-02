@@ -1,0 +1,6 @@
+.addError {
+  margin: 0 16px 12px;
+  color: var(--color-danger);
+  font-size: var(--text-sm);
+  line-height: 18px;
+}

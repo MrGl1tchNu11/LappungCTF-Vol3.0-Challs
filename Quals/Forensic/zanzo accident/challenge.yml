@@ -1,0 +1,13 @@
+name: zanzo accident
+author: yunx1ao., Carv3dSoul
+category: Forensic
+description: |
+  - One day, quite unintentionally, Zanzo did something that shouldn't have happened but it was already done, and there was no way out.
+  - *mind the malware pls*, untuk menghindari hal hal yang tidak diinginkan seperti *zanzo*, pls kali ini beneran.
+flag: [LEET]LappungCTF{how cool you do that gg fr i hope your undergraduate thesis didnt encrypted by malware [TEAM_HASH]}
+value: 1000
+files:
+  - evidence.zip [https://drive.google.com/file/d/1Wj8RKEkmx8z25tObjVnAd6CV4sS_eTJv/view?usp=sharing]
+hints: [
+
+]

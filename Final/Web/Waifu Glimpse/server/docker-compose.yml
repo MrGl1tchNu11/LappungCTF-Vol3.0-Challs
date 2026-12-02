@@ -1,0 +1,38 @@
+services:
+  app:
+    build: .
+    environment:
+      PORT: "3000"
+      DATABASE_PATH: /app/database/waifuglimpse.db
+      CHALLENGE_ORIGIN: http://app:3000
+      BOT_URL: http://bot:3001
+      REVIEWER_USERNAME: ${REVIEWER_USERNAME:-reviewer}
+      REVIEWER_PASSWORD: ${REVIEWER_PASSWORD:?set REVIEWER_PASSWORD in .env}
+      REVIEW_SECRET: ${REVIEW_SECRET:?set REVIEW_SECRET in .env}
+      FLAG: ${FLAG:?set FLAG in .env}
+    ports:
+      - "3000:3000"
+    volumes:
+      - db:/app/database
+    networks: [waifu]
+    depends_on: [bot]
+    restart: unless-stopped
+
+  bot:
+    build: ./bot
+    environment:
+      BOT_PORT: "3001"
+      CHALLENGE_ORIGIN: http://app:3000
+      REVIEWER_USERNAME: ${REVIEWER_USERNAME:-reviewer}
+      REVIEWER_PASSWORD: ${REVIEWER_PASSWORD:?set REVIEWER_PASSWORD in .env}
+      REVIEW_URL_REGEX: "^http://app:3000/u/[A-Za-z0-9_]+$$"
+      REVIEW_NAV_TIMEOUT_MS: "10000"
+      REVIEW_WAIT_MS: "6000"
+    networks: [waifu]
+    restart: unless-stopped
+
+networks:
+  waifu:
+
+volumes:
+  db:

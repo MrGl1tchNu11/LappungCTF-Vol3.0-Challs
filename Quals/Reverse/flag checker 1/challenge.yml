@@ -1,0 +1,12 @@
+name: flag checker....
+author: yunx1ao.
+category: Reverse
+description: |
+  - reverse kalau ga ada flag checker kaya kurang aja gituu...
+flag: LappungCTF{1_4m_alw4ys_th3r3_f0r_y0u_bu7_y0u_4re_7h3_0n3_wh0_n3v3r_s33s_m3}
+value: 1000
+files:
+  - chall.wasm
+hints: [
+  because too easy to solve, so no hint for you (menyesuaikan kondisi aja)
+]

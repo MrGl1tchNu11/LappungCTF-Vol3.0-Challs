@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= collection.name %> · WaifuGlimpse</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/profile.css">
+  <link rel="stylesheet" href="/collections/<%= collection.id %>/style.css">
+</head>
+<body class="profile">
+  <header class="profile-bar">
+    <a class="logo" href="/">Waifu<svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 5 2.4 6.8 7.4 7.4-5 .6-6.8 2.4-7.4 7.4-.6-5-2.4-6.8-7.4-7.4C9.6 6.8 11.4 5 12 0z"/></svg>Glimpse</a>
+    <% if (isPreview) { %>
+      <span class="profile-flag">Preview · <a href="/collections/<%= collection.id %>">back to editor</a></span>
+    <% } %>
+  </header>
+
+  <main class="profile-main">
+    <% if (reviewerSecret) { %>
+      <div class="review-panel" role="note">
+        <span class="review-label">Reviewer verification</span>
+        <span id="review-token" class="review-token"><% for (const ch of reviewerSecret) { %><span><%= ch %></span><% } %></span>
+      </div>
+    <% } %>
+
+    <h1 class="profile-title"><%= collection.name %></h1>
+    <p class="profile-owner">by <%= ownerName %></p>
+
+    <% if (characters.length === 0) { %>
+      <p class="profile-empty">This collection has no characters yet.</p>
+    <% } else { %>
+      <div class="grid">
+        <% characters.forEach(function (c) { %>
+          <%- include("../partials/character-card", { character: c }) %>
+        <% }); %>
+      </div>
+    <% } %>
+  </main>
+</body>
+</html>

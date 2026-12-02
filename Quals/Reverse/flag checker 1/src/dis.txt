@@ -1,0 +1,2018 @@
+
+chall.wasm:	file format wasm 0x1
+
+Code Disassembly:
+
+00018d func[3] <_start>:
+ 00018e: 08 7f                      | local[0..7] type=i32
+ 000190: 23 80 80 80 80 00          | global.get 0
+ 000196: 41 10                      | i32.const 16
+ 000198: 6b                         | i32.sub
+ 000199: 22 00                      | local.tee 0
+ 00019b: 24 80 80 80 80 00          | global.set 0
+ 0001a1: 20 00                      | local.get 0
+ 0001a3: 41 06                      | i32.const 6
+ 0001a5: 36 02 04                   | i32.store 2 4
+ 0001a8: 20 00                      | local.get 0
+ 0001aa: 41 80 88 80 80 00          | i32.const 1024
+ 0001b0: 36 02 00                   | i32.store 2 0
+ 0001b3: 41 01                      | i32.const 1
+ 0001b5: 20 00                      | local.get 0
+ 0001b7: 41 01                      | i32.const 1
+ 0001b9: 20 00                      | local.get 0
+ 0001bb: 41 0c                      | i32.const 12
+ 0001bd: 6a                         | i32.add
+ 0001be: 10 80 80 80 80 00          | call 0 <wasi_snapshot_preview1.fd_write>
+ 0001c4: 1a                         | drop
+ 0001c5: 20 00                      | local.get 0
+ 0001c7: 41 00                      | i32.const 0
+ 0001c9: 29 03 98 88 80 80 00       | i64.load 3 1048
+ 0001d0: 37 03 00                   | i64.store 3 0
+ 0001d3: 20 00                      | local.get 0
+ 0001d5: 41 00                      | i32.const 0
+ 0001d7: 36 02 0c                   | i32.store 2 12
+ 0001da: 02 40                      | block
+ 0001dc: 41 00                      |   i32.const 0
+ 0001de: 20 00                      |   local.get 0
+ 0001e0: 41 01                      |   i32.const 1
+ 0001e2: 20 00                      |   local.get 0
+ 0001e4: 41 0c                      |   i32.const 12
+ 0001e6: 6a                         |   i32.add
+ 0001e7: 10 81 80 80 80 00          |   call 1 <wasi_snapshot_preview1.fd_read>
+ 0001ed: 0d 00                      |   br_if 0
+ 0001ef: 02 40                      |   block
+ 0001f1: 20 00                      |     local.get 0
+ 0001f3: 28 02 0c                   |     i32.load 2 12
+ 0001f6: 22 00                      |     local.tee 0
+ 0001f8: 45                         |     i32.eqz
+ 0001f9: 0d 00                      |     br_if 0
+ 0001fb: 03 40                      |     loop
+ 0001fd: 02 40                      |       block
+ 0001ff: 02 40                      |         block
+ 000201: 20 00                      |           local.get 0
+ 000203: 41 ef 8c 80 80 00          |           i32.const 1647
+ 000209: 6a                         |           i32.add
+ 00020a: 2d 00 00                   |           i32.load8_u 0 0
+ 00020d: 41 76                      |           i32.const 4294967286
+ 00020f: 6a                         |           i32.add
+ 000210: 0e 04 01 00 00 01 00       |           br_table 1 0 0 1 0
+ 000217: 0b                         |         end
+ 000218: 20 00                      |         local.get 0
+ 00021a: 41 cb 00                   |         i32.const 75
+ 00021d: 47                         |         i32.ne
+ 00021e: 0d 02                      |         br_if 2
+ 000220: 41 de 81 df 99 01          |         i32.const 322420958
+ 000226: 21 01                      |         local.set 1
+ 000228: 41 f5 d5 94 a5 7a          |         i32.const 2762287861
+ 00022e: 21 02                      |         local.set 2
+ 000230: 41 00                      |         i32.const 0
+ 000232: 21 03                      |         local.set 3
+ 000234: 41 00                      |         i32.const 0
+ 000236: 21 00                      |         local.set 0
+ 000238: 41 00                      |         i32.const 0
+ 00023a: 21 04                      |         local.set 4
+ 00023c: 03 40                      |         loop
+ 00023e: 20 00                      |           local.get 0
+ 000240: 41 a0 88 80 80 00          |           i32.const 1056
+ 000246: 6a                         |           i32.add
+ 000247: 2d 00 00                   |           i32.load8_u 0 0
+ 00024a: 21 05                      |           local.set 5
+ 00024c: 20 01                      |           local.get 1
+ 00024e: 20 00                      |           local.get 0
+ 000250: 41 f0 8c 80 80 00          |           i32.const 1648
+ 000256: 6a                         |           i32.add
+ 000257: 22 06                      |           local.tee 6
+ 000259: 2d 00 00                   |           i32.load8_u 0 0
+ 00025c: 20 00                      |           local.get 0
+ 00025e: 20 05                      |           local.get 5
+ 000260: 20 02                      |           local.get 2
+ 000262: 41 0f                      |           i32.const 15
+ 000264: 76                         |           i32.shr_u
+ 000265: 20 02                      |           local.get 2
+ 000267: 73                         |           i32.xor
+ 000268: 41 ed f8 ec e0 02          |           i32.const 739982445
+ 00026e: 6c                         |           i32.mul
+ 00026f: 22 07                      |           local.tee 7
+ 000271: 41 0c                      |           i32.const 12
+ 000273: 76                         |           i32.shr_u
+ 000274: 20 07                      |           local.get 7
+ 000276: 73                         |           i32.xor
+ 000277: 41 b9 da e8 cb 02          |           i32.const 695872825
+ 00027d: 6c                         |           i32.mul
+ 00027e: 22 07                      |           local.tee 7
+ 000280: 41 0f                      |           i32.const 15
+ 000282: 76                         |           i32.shr_u
+ 000283: 20 07                      |           local.get 7
+ 000285: 73                         |           i32.xor
+ 000286: 73                         |           i32.xor
+ 000287: 41 ff 01                   |           i32.const 255
+ 00028a: 71                         |           i32.and
+ 00028b: 41 c3 00                   |           i32.const 67
+ 00028e: 70                         |           i32.rem_u
+ 00028f: 41 02                      |           i32.const 2
+ 000291: 74                         |           i32.shl
+ 000292: 41 f0 88 80 80 00          |           i32.const 1136
+ 000298: 6a                         |           i32.add
+ 000299: 28 02 00                   |           i32.load 2 0
+ 00029c: 11 80 80 80 80 00 00       |           call_indirect 0 (type 0)
+ 0002a3: 21 01                      |           local.set 1
+ 0002a5: 02 40                      |           block
+ 0002a7: 41 00                      |             i32.const 0
+ 0002a9: 28 02 f0 8d 80 80 00       |             i32.load 2 1776
+ 0002b0: 45                         |             i32.eqz
+ 0002b1: 0d 00                      |             br_if 0
+ 0002b3: 20 01                      |             local.get 1
+ 0002b5: 20 06                      |             local.get 6
+ 0002b7: 2d 00 00                   |             i32.load8_u 0 0
+ 0002ba: 20 00                      |             local.get 0
+ 0002bc: 41 00                      |             i32.const 0
+ 0002be: 28 02 f0 8d 80 80 00       |             i32.load 2 1776
+ 0002c5: 41 1f                      |             i32.const 31
+ 0002c7: 71                         |             i32.and
+ 0002c8: 41 02                      |             i32.const 2
+ 0002ca: 74                         |             i32.shl
+ 0002cb: 41 80 8b 80 80 00          |             i32.const 1408
+ 0002d1: 6a                         |             i32.add
+ 0002d2: 28 02 00                   |             i32.load 2 0
+ 0002d5: 11 80 80 80 80 00 00       |             call_indirect 0 (type 0)
+ 0002dc: 21 01                      |             local.set 1
+ 0002de: 0b                         |           end
+ 0002df: 02 40                      |           block
+ 0002e1: 02 40                      |             block
+ 0002e3: 20 00                      |               local.get 0
+ 0002e5: 41 ff 01                   |               i32.const 255
+ 0002e8: 71                         |               i32.and
+ 0002e9: 41 03                      |               i32.const 3
+ 0002eb: 70                         |               i32.rem_u
+ 0002ec: 41 02                      |               i32.const 2
+ 0002ee: 47                         |               i32.ne
+ 0002ef: 0d 00                      |               br_if 0
+ 0002f1: 20 01                      |               local.get 1
+ 0002f3: 20 04                      |               local.get 4
+ 0002f5: 41 b1 f3 dd f1 79          |               i32.const 2654435761
+ 0002fb: 6c                         |               i32.mul
+ 0002fc: 41 f5 f3 ad e9 06          |               i32.const 1831565813
+ 000302: 6a                         |               i32.add
+ 000303: 22 05                      |               local.tee 5
+ 000305: 41 0f                      |               i32.const 15
+ 000307: 76                         |               i32.shr_u
+ 000308: 20 05                      |               local.get 5
+ 00030a: 73                         |               i32.xor
+ 00030b: 41 ed f8 ec e0 02          |               i32.const 739982445
+ 000311: 6c                         |               i32.mul
+ 000312: 22 05                      |               local.tee 5
+ 000314: 41 0c                      |               i32.const 12
+ 000316: 76                         |               i32.shr_u
+ 000317: 20 05                      |               local.get 5
+ 000319: 73                         |               i32.xor
+ 00031a: 41 b9 da e8 cb 02          |               i32.const 695872825
+ 000320: 6c                         |               i32.mul
+ 000321: 22 05                      |               local.tee 5
+ 000323: 41 0f                      |               i32.const 15
+ 000325: 76                         |               i32.shr_u
+ 000326: 20 04                      |               local.get 4
+ 000328: 41 02                      |               i32.const 2
+ 00032a: 74                         |               i32.shl
+ 00032b: 41 80 8c 80 80 00          |               i32.const 1536
+ 000331: 6a                         |               i32.add
+ 000332: 28 02 00                   |               i32.load 2 0
+ 000335: 73                         |               i32.xor
+ 000336: 20 05                      |               local.get 5
+ 000338: 73                         |               i32.xor
+ 000339: 47                         |               i32.ne
+ 00033a: 0d 01                      |               br_if 1
+ 00033c: 20 04                      |               local.get 4
+ 00033e: 41 01                      |               i32.const 1
+ 000340: 6a                         |               i32.add
+ 000341: 21 04                      |               local.set 4
+ 000343: 0b                         |             end
+ 000344: 20 02                      |             local.get 2
+ 000346: 41 b1 f3 dd f1 79          |             i32.const 2654435761
+ 00034c: 6a                         |             i32.add
+ 00034d: 21 02                      |             local.set 2
+ 00034f: 20 00                      |             local.get 0
+ 000351: 41 c9 00                   |             i32.const 73
+ 000354: 4b                         |             i32.gt_u
+ 000355: 21 03                      |             local.set 3
+ 000357: 20 00                      |             local.get 0
+ 000359: 41 01                      |             i32.const 1
+ 00035b: 6a                         |             i32.add
+ 00035c: 22 00                      |             local.tee 0
+ 00035e: 41 cb 00                   |             i32.const 75
+ 000361: 47                         |             i32.ne
+ 000362: 0d 01                      |             br_if 1
+ 000364: 0b                         |           end
+ 000365: 0b                         |         end
+ 000366: 20 03                      |         local.get 3
+ 000368: 41 01                      |         i32.const 1
+ 00036a: 71                         |         i32.and
+ 00036b: 45                         |         i32.eqz
+ 00036c: 0d 02                      |         br_if 2
+ 00036e: 41 8e 88 80 80 00          |         i32.const 1038
+ 000374: 10 84 80 80 80 00          |         call 4
+ 00037a: 41 00                      |         i32.const 0
+ 00037c: 10 82 80 80 80 00          |         call 2 <wasi_snapshot_preview1.proc_exit>
+ 000382: 00                         |         unreachable
+ 000383: 0b                         |       end
+ 000384: 20 00                      |       local.get 0
+ 000386: 41 7f                      |       i32.const 4294967295
+ 000388: 6a                         |       i32.add
+ 000389: 22 00                      |       local.tee 0
+ 00038b: 0d 00                      |       br_if 0
+ 00038d: 0b                         |     end
+ 00038e: 0b                         |   end
+ 00038f: 41 87 88 80 80 00          |   i32.const 1031
+ 000395: 10 84 80 80 80 00          |   call 4
+ 00039b: 41 01                      |   i32.const 1
+ 00039d: 10 82 80 80 80 00          |   call 2 <wasi_snapshot_preview1.proc_exit>
+ 0003a3: 00                         |   unreachable
+ 0003a4: 0b                         | end
+ 0003a5: 41 02                      | i32.const 2
+ 0003a7: 10 82 80 80 80 00          | call 2 <wasi_snapshot_preview1.proc_exit>
+ 0003ad: 00                         | unreachable
+ 0003ae: 0b                         | end
+0003b0 func[4]:
+ 0003b1: 04 7f                      | local[1..4] type=i32
+ 0003b3: 23 80 80 80 80 00          | global.get 0
+ 0003b9: 41 10                      | i32.const 16
+ 0003bb: 6b                         | i32.sub
+ 0003bc: 22 01                      | local.tee 1
+ 0003be: 24 80 80 80 80 00          | global.set 0
+ 0003c4: 41 00                      | i32.const 0
+ 0003c6: 21 02                      | local.set 2
+ 0003c8: 03 40                      | loop
+ 0003ca: 20 00                      |   local.get 0
+ 0003cc: 20 02                      |   local.get 2
+ 0003ce: 6a                         |   i32.add
+ 0003cf: 21 03                      |   local.set 3
+ 0003d1: 20 02                      |   local.get 2
+ 0003d3: 41 01                      |   i32.const 1
+ 0003d5: 6a                         |   i32.add
+ 0003d6: 22 04                      |   local.tee 4
+ 0003d8: 21 02                      |   local.set 2
+ 0003da: 20 03                      |   local.get 3
+ 0003dc: 2d 00 00                   |   i32.load8_u 0 0
+ 0003df: 0d 00                      |   br_if 0
+ 0003e1: 0b                         | end
+ 0003e2: 20 01                      | local.get 1
+ 0003e4: 20 00                      | local.get 0
+ 0003e6: 36 02 04                   | i32.store 2 4
+ 0003e9: 20 01                      | local.get 1
+ 0003eb: 20 04                      | local.get 4
+ 0003ed: 41 7f                      | i32.const 4294967295
+ 0003ef: 6a                         | i32.add
+ 0003f0: 36 02 08                   | i32.store 2 8
+ 0003f3: 41 01                      | i32.const 1
+ 0003f5: 20 01                      | local.get 1
+ 0003f7: 41 04                      | i32.const 4
+ 0003f9: 6a                         | i32.add
+ 0003fa: 41 01                      | i32.const 1
+ 0003fc: 20 01                      | local.get 1
+ 0003fe: 41 0c                      | i32.const 12
+ 000400: 6a                         | i32.add
+ 000401: 10 80 80 80 80 00          | call 0 <wasi_snapshot_preview1.fd_write>
+ 000407: 1a                         | drop
+ 000408: 20 01                      | local.get 1
+ 00040a: 41 10                      | i32.const 16
+ 00040c: 6a                         | i32.add
+ 00040d: 24 80 80 80 80 00          | global.set 0
+ 000413: 0b                         | end
+000415 func[5]:
+ 000416: 20 00                      | local.get 0
+ 000418: 20 02                      | local.get 2
+ 00041a: 73                         | i32.xor
+ 00041b: 20 01                      | local.get 1
+ 00041d: 41 0f                      | i32.const 15
+ 00041f: 74                         | i32.shl
+ 000420: 73                         | i32.xor
+ 000421: 20 01                      | local.get 1
+ 000423: 41 18                      | i32.const 24
+ 000425: 74                         | i32.shl
+ 000426: 73                         | i32.xor
+ 000427: 20 01                      | local.get 1
+ 000429: 41 16                      | i32.const 22
+ 00042b: 74                         | i32.shl
+ 00042c: 73                         | i32.xor
+ 00042d: 41 9a 96 9d ac 7e          | i32.const 3850849050
+ 000433: 73                         | i32.xor
+ 000434: 0b                         | end
+000436 func[6]:
+ 000437: 20 02                      | local.get 2
+ 000439: 41 db e7 b4 d2 01          | i32.const 441267163
+ 00043f: 6c                         | i32.mul
+ 000440: 20 01                      | local.get 1
+ 000442: 41 df d4 94 ac 01          | i32.const 361048671
+ 000448: 6c                         | i32.mul
+ 000449: 6a                         | i32.add
+ 00044a: 20 02                      | local.get 2
+ 00044c: 20 00                      | local.get 0
+ 00044e: 73                         | i32.xor
+ 00044f: 6a                         | i32.add
+ 000450: 0b                         | end
+000452 func[7]:
+ 000453: 20 02                      | local.get 2
+ 000455: 41 ef fc 9e d4 00          | i32.const 176668271
+ 00045b: 6c                         | i32.mul
+ 00045c: 20 01                      | local.get 1
+ 00045e: 20 00                      | local.get 0
+ 000460: 73                         | i32.xor
+ 000461: 6a                         | i32.add
+ 000462: 41 97 e2 87 c9 01          | i32.const 421654807
+ 000468: 73                         | i32.xor
+ 000469: 41 8b f4 f4 aa 04          | i32.const 1163737611
+ 00046f: 6a                         | i32.add
+ 000470: 0b                         | end
+000472 func[8]:
+ 000473: 20 00                      | local.get 0
+ 000475: 41 1f                      | i32.const 31
+ 000477: 77                         | i32.rotl
+ 000478: 41 af 8f cc 9a 7b          | i32.const 3008563119
+ 00047e: 6c                         | i32.mul
+ 00047f: 20 02                      | local.get 2
+ 000481: 73                         | i32.xor
+ 000482: 41 8b 94 e8 b9 7d          | i32.const 3610905099
+ 000488: 6a                         | i32.add
+ 000489: 20 01                      | local.get 1
+ 00048b: 41 14                      | i32.const 20
+ 00048d: 74                         | i32.shl
+ 00048e: 73                         | i32.xor
+ 00048f: 0b                         | end
+000491 func[9]:
+ 000492: 20 01                      | local.get 1
+ 000494: 41 05                      | i32.const 5
+ 000496: 74                         | i32.shl
+ 000497: 20 01                      | local.get 1
+ 000499: 41 10                      | i32.const 16
+ 00049b: 74                         | i32.shl
+ 00049c: 73                         | i32.xor
+ 00049d: 20 02                      | local.get 2
+ 00049f: 41 93 ec c8 6f             | i32.const 4260509203
+ 0004a4: 6c                         | i32.mul
+ 0004a5: 20 01                      | local.get 1
+ 0004a7: 20 00                      | local.get 0
+ 0004a9: 73                         | i32.xor
+ 0004aa: 6a                         | i32.add
+ 0004ab: 73                         | i32.xor
+ 0004ac: 41 b1 84 9a e8 7e          | i32.const 3976626737
+ 0004b2: 73                         | i32.xor
+ 0004b3: 41 16                      | i32.const 22
+ 0004b5: 77                         | i32.rotl
+ 0004b6: 0b                         | end
+0004b8 func[10]:
+ 0004b9: 20 01                      | local.get 1
+ 0004bb: 41 db a2 c2 89 7f          | i32.const 4046491995
+ 0004c1: 6c                         | i32.mul
+ 0004c2: 20 00                      | local.get 0
+ 0004c4: 6a                         | i32.add
+ 0004c5: 22 00                      | local.tee 0
+ 0004c7: 41 12                      | i32.const 18
+ 0004c9: 76                         | i32.shr_u
+ 0004ca: 20 01                      | local.get 1
+ 0004cc: 73                         | i32.xor
+ 0004cd: 20 00                      | local.get 0
+ 0004cf: 73                         | i32.xor
+ 0004d0: 20 01                      | local.get 1
+ 0004d2: 41 9f d0 f5 b4 7b          | i32.const 3063769119
+ 0004d8: 6c                         | i32.mul
+ 0004d9: 6a                         | i32.add
+ 0004da: 0b                         | end
+0004dc func[11]:
+ 0004dd: 20 00                      | local.get 0
+ 0004df: 41 81 a2 83 c2 78          | i32.const 2285949185
+ 0004e5: 6c                         | i32.mul
+ 0004e6: 20 02                      | local.get 2
+ 0004e8: 73                         | i32.xor
+ 0004e9: 20 02                      | local.get 2
+ 0004eb: 41 a9 8f ad fa 04          | i32.const 1330333609
+ 0004f1: 6c                         | i32.mul
+ 0004f2: 6a                         | i32.add
+ 0004f3: 41 8d 90 fe fa 06          | i32.const 1868531725
+ 0004f9: 6c                         | i32.mul
+ 0004fa: 20 01                      | local.get 1
+ 0004fc: 73                         | i32.xor
+ 0004fd: 20 02                      | local.get 2
+ 0004ff: 73                         | i32.xor
+ 000500: 0b                         | end
+000502 func[12]:
+ 000503: 20 00                      | local.get 0
+ 000505: 41 a1 d4 a9 9c 78          | i32.const 2206886433
+ 00050b: 6c                         | i32.mul
+ 00050c: 41 02                      | i32.const 2
+ 00050e: 77                         | i32.rotl
+ 00050f: 20 01                      | local.get 1
+ 000511: 41 d5 bd b7 c5 06          | i32.const 1756225237
+ 000517: 6c                         | i32.mul
+ 000518: 6a                         | i32.add
+ 000519: 0b                         | end
+00051b func[13]:
+ 00051c: 20 00                      | local.get 0
+ 00051e: 41 e7 b6 a4 a1 7f          | i32.const 4096334695
+ 000524: 6c                         | i32.mul
+ 000525: 41 c7 e2 d1 8a 04          | i32.const 1096053063
+ 00052b: 73                         | i32.xor
+ 00052c: 20 01                      | local.get 1
+ 00052e: 41 a5 d9 e6 6a             | i32.const 4250512549
+ 000533: 6c                         | i32.mul
+ 000534: 6a                         | i32.add
+ 000535: 22 01                      | local.tee 1
+ 000537: 20 01                      | local.get 1
+ 000539: 41 19                      | i32.const 25
+ 00053b: 76                         | i32.shr_u
+ 00053c: 73                         | i32.xor
+ 00053d: 41 d3 b6 e2 ad 78          | i32.const 2243468115
+ 000543: 73                         | i32.xor
+ 000544: 20 02                      | local.get 2
+ 000546: 41 99 90 f4 a5 7d          | i32.const 3569158169
+ 00054c: 6c                         | i32.mul
+ 00054d: 6a                         | i32.add
+ 00054e: 0b                         | end
+000550 func[14]:
+ 000551: 20 00                      | local.get 0
+ 000553: 41 e6 8b d9 fd 05          | i32.const 1605780966
+ 000559: 73                         | i32.xor
+ 00055a: 22 00                      | local.tee 0
+ 00055c: 41 14                      | i32.const 20
+ 00055e: 76                         | i32.shr_u
+ 00055f: 20 00                      | local.get 0
+ 000561: 73                         | i32.xor
+ 000562: 20 01                      | local.get 1
+ 000564: 41 cf e9 e1 c6 04          | i32.const 1222145231
+ 00056a: 6c                         | i32.mul
+ 00056b: 6a                         | i32.add
+ 00056c: 0b                         | end
+00056e func[15]:
+ 00056f: 20 01                      | local.get 1
+ 000571: 41 0d                      | i32.const 13
+ 000573: 74                         | i32.shl
+ 000574: 20 00                      | local.get 0
+ 000576: 41 ef c7 a4 cc 00          | i32.const 159982575
+ 00057c: 73                         | i32.xor
+ 00057d: 22 00                      | local.tee 0
+ 00057f: 41 13                      | i32.const 19
+ 000581: 76                         | i32.shr_u
+ 000582: 72                         | i32.or
+ 000583: 20 01                      | local.get 1
+ 000585: 73                         | i32.xor
+ 000586: 20 00                      | local.get 0
+ 000588: 73                         | i32.xor
+ 000589: 0b                         | end
+00058b func[16]:
+ 00058c: 20 01                      | local.get 1
+ 00058e: 20 00                      | local.get 0
+ 000590: 73                         | i32.xor
+ 000591: 41 16                      | i32.const 22
+ 000593: 77                         | i32.rotl
+ 000594: 41 c7 ca a0 94 79          | i32.const 2458395975
+ 00059a: 6c                         | i32.mul
+ 00059b: 22 00                      | local.tee 0
+ 00059d: 41 0f                      | i32.const 15
+ 00059f: 76                         | i32.shr_u
+ 0005a0: 20 00                      | local.get 0
+ 0005a2: 73                         | i32.xor
+ 0005a3: 0b                         | end
+0005a5 func[17]:
+ 0005a6: 20 02                      | local.get 2
+ 0005a8: 41 89 c2 9d e1 03          | i32.const 1009213705
+ 0005ae: 6c                         | i32.mul
+ 0005af: 20 00                      | local.get 0
+ 0005b1: 41 15                      | i32.const 21
+ 0005b3: 76                         | i32.shr_u
+ 0005b4: 20 00                      | local.get 0
+ 0005b6: 73                         | i32.xor
+ 0005b7: 6a                         | i32.add
+ 0005b8: 20 01                      | local.get 1
+ 0005ba: 73                         | i32.xor
+ 0005bb: 22 00                      | local.tee 0
+ 0005bd: 41 0f                      | i32.const 15
+ 0005bf: 76                         | i32.shr_u
+ 0005c0: 20 01                      | local.get 1
+ 0005c2: 41 13                      | i32.const 19
+ 0005c4: 74                         | i32.shl
+ 0005c5: 72                         | i32.or
+ 0005c6: 20 00                      | local.get 0
+ 0005c8: 73                         | i32.xor
+ 0005c9: 0b                         | end
+0005cb func[18]:
+ 0005cc: 20 01                      | local.get 1
+ 0005ce: 41 85 86 87 64             | i32.const 4236362501
+ 0005d3: 6c                         | i32.mul
+ 0005d4: 20 00                      | local.get 0
+ 0005d6: 6a                         | i32.add
+ 0005d7: 22 01                      | local.tee 1
+ 0005d9: 41 12                      | i32.const 18
+ 0005db: 76                         | i32.shr_u
+ 0005dc: 20 01                      | local.get 1
+ 0005de: 73                         | i32.xor
+ 0005df: 20 02                      | local.get 2
+ 0005e1: 41 95 c0 e0 c7 06          | i32.const 1761091605
+ 0005e7: 6c                         | i32.mul
+ 0005e8: 6a                         | i32.add
+ 0005e9: 41 d5 82 e7 e6 78          | i32.const 2363081045
+ 0005ef: 6c                         | i32.mul
+ 0005f0: 41 ee ef f1 a2 7c          | i32.const 3294394350
+ 0005f6: 6a                         | i32.add
+ 0005f7: 0b                         | end
+0005f9 func[19]:
+ 0005fa: 20 00                      | local.get 0
+ 0005fc: 41 1a                      | i32.const 26
+ 0005fe: 76                         | i32.shr_u
+ 0005ff: 20 00                      | local.get 0
+ 000601: 73                         | i32.xor
+ 000602: 41 a9 8b b5 a9 05          | i32.const 1429030313
+ 000608: 73                         | i32.xor
+ 000609: 41 02                      | i32.const 2
+ 00060b: 77                         | i32.rotl
+ 00060c: 20 01                      | local.get 1
+ 00060e: 41 8b f2 a6 a6 01          | i32.const 348764427
+ 000614: 6c                         | i32.mul
+ 000615: 6a                         | i32.add
+ 000616: 0b                         | end
+000618 func[20]:
+ 000619: 20 01                      | local.get 1
+ 00061b: 41 0e                      | i32.const 14
+ 00061d: 74                         | i32.shl
+ 00061e: 20 00                      | local.get 0
+ 000620: 73                         | i32.xor
+ 000621: 20 02                      | local.get 2
+ 000623: 73                         | i32.xor
+ 000624: 20 01                      | local.get 1
+ 000626: 73                         | i32.xor
+ 000627: 41 f9 dd c5 ba 07          | i32.const 2001825529
+ 00062d: 6a                         | i32.add
+ 00062e: 0b                         | end
+000630 func[21]:
+ 000631: 20 02                      | local.get 2
+ 000633: 41 a7 9e e3 c6 79          | i32.const 2564345639
+ 000639: 6c                         | i32.mul
+ 00063a: 20 00                      | local.get 0
+ 00063c: 6a                         | i32.add
+ 00063d: 41 e1 d1 f3 c4 02          | i32.const 681371873
+ 000643: 6c                         | i32.mul
+ 000644: 41 c0 8b 9c da 01          | i32.const 457639360
+ 00064a: 6a                         | i32.add
+ 00064b: 20 01                      | local.get 1
+ 00064d: 73                         | i32.xor
+ 00064e: 0b                         | end
+000650 func[22]:
+ 000651: 20 00                      | local.get 0
+ 000653: 41 13                      | i32.const 19
+ 000655: 76                         | i32.shr_u
+ 000656: 20 00                      | local.get 0
+ 000658: 73                         | i32.xor
+ 000659: 41 88 9b c1 a2 7f          | i32.const 4098903432
+ 00065f: 73                         | i32.xor
+ 000660: 20 01                      | local.get 1
+ 000662: 41 99 c2 f0 ff 7a          | i32.const 2952536345
+ 000668: 6c                         | i32.mul
+ 000669: 6a                         | i32.add
+ 00066a: 0b                         | end
+00066c func[23]:
+ 00066d: 20 02                      | local.get 2
+ 00066f: 20 00                      | local.get 0
+ 000671: 73                         | i32.xor
+ 000672: 22 00                      | local.tee 0
+ 000674: 41 15                      | i32.const 21
+ 000676: 76                         | i32.shr_u
+ 000677: 20 01                      | local.get 1
+ 000679: 41 0e                      | i32.const 14
+ 00067b: 74                         | i32.shl
+ 00067c: 72                         | i32.or
+ 00067d: 20 00                      | local.get 0
+ 00067f: 73                         | i32.xor
+ 000680: 20 02                      | local.get 2
+ 000682: 41 f6 8d c8 ee 78          | i32.const 2379351798
+ 000688: 6c                         | i32.mul
+ 000689: 6a                         | i32.add
+ 00068a: 41 0f                      | i32.const 15
+ 00068c: 77                         | i32.rotl
+ 00068d: 0b                         | end
+00068f func[24]:
+ 000690: 20 00                      | local.get 0
+ 000692: 41 d5 92 bb 98 7c          | i32.const 3272526165
+ 000698: 6c                         | i32.mul
+ 000699: 20 02                      | local.get 2
+ 00069b: 41 ef 8b 92 b5 7e          | i32.const 3869541871
+ 0006a1: 6c                         | i32.mul
+ 0006a2: 6a                         | i32.add
+ 0006a3: 41 ad e0 bd c4 00          | i32.const 143618093
+ 0006a9: 6a                         | i32.add
+ 0006aa: 20 01                      | local.get 1
+ 0006ac: 73                         | i32.xor
+ 0006ad: 41 05                      | i32.const 5
+ 0006af: 77                         | i32.rotl
+ 0006b0: 41 b1 df a4 a5 7d          | i32.const 3567857585
+ 0006b6: 6c                         | i32.mul
+ 0006b7: 0b                         | end
+0006b9 func[25]:
+ 0006ba: 20 01                      | local.get 1
+ 0006bc: 41 d3 cb f3 f7 00          | i32.const 251454931
+ 0006c2: 6c                         | i32.mul
+ 0006c3: 20 00                      | local.get 0
+ 0006c5: 6a                         | i32.add
+ 0006c6: 41 1c                      | i32.const 28
+ 0006c8: 77                         | i32.rotl
+ 0006c9: 41 80 f5 80 8c 7e          | i32.const 3783277184
+ 0006cf: 6a                         | i32.add
+ 0006d0: 20 02                      | local.get 2
+ 0006d2: 73                         | i32.xor
+ 0006d3: 0b                         | end
+0006d5 func[26]:
+ 0006d6: 20 01                      | local.get 1
+ 0006d8: 41 a4 c0 b7 e2 7b          | i32.const 3159220260
+ 0006de: 6c                         | i32.mul
+ 0006df: 20 02                      | local.get 2
+ 0006e1: 20 00                      | local.get 0
+ 0006e3: 73                         | i32.xor
+ 0006e4: 6a                         | i32.add
+ 0006e5: 41 81 bd 99 8a 03          | i32.const 826695297
+ 0006eb: 6c                         | i32.mul
+ 0006ec: 41 cd 9d fc cf 7d          | i32.const 3657371341
+ 0006f2: 6a                         | i32.add
+ 0006f3: 0b                         | end
+0006f5 func[27]:
+ 0006f6: 20 00                      | local.get 0
+ 0006f8: 41 96 81 d6 e4 79          | i32.const 2627043478
+ 0006fe: 6a                         | i32.add
+ 0006ff: 41 14                      | i32.const 20
+ 000701: 77                         | i32.rotl
+ 000702: 20 01                      | local.get 1
+ 000704: 41 04                      | i32.const 4
+ 000706: 74                         | i32.shl
+ 000707: 73                         | i32.xor
+ 000708: 0b                         | end
+00070a func[28]:
+ 00070b: 20 01                      | local.get 1
+ 00070d: 41 0b                      | i32.const 11
+ 00070f: 74                         | i32.shl
+ 000710: 20 00                      | local.get 0
+ 000712: 73                         | i32.xor
+ 000713: 20 01                      | local.get 1
+ 000715: 73                         | i32.xor
+ 000716: 0b                         | end
+000718 func[29]:
+ 000719: 20 00                      | local.get 0
+ 00071b: 41 be de ba b5 07          | i32.const 1991159614
+ 000721: 6a                         | i32.add
+ 000722: 20 01                      | local.get 1
+ 000724: 73                         | i32.xor
+ 000725: 41 8c b3 8a 98 7c          | i32.const 3271727500
+ 00072b: 73                         | i32.xor
+ 00072c: 22 00                      | local.tee 0
+ 00072e: 41 17                      | i32.const 23
+ 000730: 76                         | i32.shr_u
+ 000731: 20 00                      | local.get 0
+ 000733: 73                         | i32.xor
+ 000734: 41 12                      | i32.const 18
+ 000736: 77                         | i32.rotl
+ 000737: 20 01                      | local.get 1
+ 000739: 73                         | i32.xor
+ 00073a: 0b                         | end
+00073c func[30]:
+ 00073d: 20 00                      | local.get 0
+ 00073f: 20 01                      | local.get 1
+ 000741: 73                         | i32.xor
+ 000742: 41 9f 97 d4 b7 01          | i32.const 385158047
+ 000748: 73                         | i32.xor
+ 000749: 20 01                      | local.get 1
+ 00074b: 41 91 ef e2 8c 06          | i32.const 1637398417
+ 000751: 6c                         | i32.mul
+ 000752: 6a                         | i32.add
+ 000753: 20 01                      | local.get 1
+ 000755: 73                         | i32.xor
+ 000756: 41 e7 b7 b3 90 06          | i32.const 1645009895
+ 00075c: 6c                         | i32.mul
+ 00075d: 41 19                      | i32.const 25
+ 00075f: 77                         | i32.rotl
+ 000760: 0b                         | end
+000762 func[31]:
+ 000763: 20 00                      | local.get 0
+ 000765: 41 13                      | i32.const 19
+ 000767: 76                         | i32.shr_u
+ 000768: 20 00                      | local.get 0
+ 00076a: 73                         | i32.xor
+ 00076b: 41 cf dc c0 ed 7c          | i32.const 3450875471
+ 000771: 6c                         | i32.mul
+ 000772: 41 a1 8e 91 95 7e          | i32.const 3802416929
+ 000778: 6a                         | i32.add
+ 000779: 20 01                      | local.get 1
+ 00077b: 73                         | i32.xor
+ 00077c: 0b                         | end
+00077e func[32]:
+ 00077f: 20 00                      | local.get 0
+ 000781: 41 83 f4 b8 aa 79          | i32.const 2504931843
+ 000787: 6a                         | i32.add
+ 000788: 20 02                      | local.get 2
+ 00078a: 73                         | i32.xor
+ 00078b: 20 01                      | local.get 1
+ 00078d: 41 fb f1 b8 b3 7f          | i32.const 4134418683
+ 000793: 6c                         | i32.mul
+ 000794: 6a                         | i32.add
+ 000795: 0b                         | end
+000797 func[33]:
+ 000798: 20 02                      | local.get 2
+ 00079a: 41 a0 c6 9b 89 05          | i32.const 1361503008
+ 0007a0: 6c                         | i32.mul
+ 0007a1: 20 01                      | local.get 1
+ 0007a3: 20 00                      | local.get 0
+ 0007a5: 73                         | i32.xor
+ 0007a6: 6a                         | i32.add
+ 0007a7: 0b                         | end
+0007a9 func[34]:
+ 0007aa: 20 00                      | local.get 0
+ 0007ac: 41 96 a1 89 13             | i32.const 39997590
+ 0007b1: 6a                         | i32.add
+ 0007b2: 41 0b                      | i32.const 11
+ 0007b4: 77                         | i32.rotl
+ 0007b5: 41 ed e3 c7 b6 04          | i32.const 1188164077
+ 0007bb: 6c                         | i32.mul
+ 0007bc: 20 01                      | local.get 1
+ 0007be: 73                         | i32.xor
+ 0007bf: 0b                         | end
+0007c1 func[35]:
+ 0007c2: 20 00                      | local.get 0
+ 0007c4: 20 01                      | local.get 1
+ 0007c6: 41 b7 d8 aa 77             | i32.const 4276792375
+ 0007cb: 6c                         | i32.mul
+ 0007cc: 6a                         | i32.add
+ 0007cd: 41 ca aa a6 b8 78          | i32.const 2265552202
+ 0007d3: 6a                         | i32.add
+ 0007d4: 20 01                      | local.get 1
+ 0007d6: 73                         | i32.xor
+ 0007d7: 41 9b d8 d4 a9 05          | i32.const 1429548059
+ 0007dd: 6c                         | i32.mul
+ 0007de: 41 93 de fe f0 01          | i32.const 505392915
+ 0007e4: 6a                         | i32.add
+ 0007e5: 0b                         | end
+0007e7 func[36]:
+ 0007e8: 20 01                      | local.get 1
+ 0007ea: 41 08                      | i32.const 8
+ 0007ec: 74                         | i32.shl
+ 0007ed: 20 00                      | local.get 0
+ 0007ef: 41 83 8e ad a7 7b          | i32.const 3035318019
+ 0007f5: 6a                         | i32.add
+ 0007f6: 73                         | i32.xor
+ 0007f7: 20 02                      | local.get 2
+ 0007f9: 41 ad 89 e4 58             | i32.const 4212720813
+ 0007fe: 6c                         | i32.mul
+ 0007ff: 6a                         | i32.add
+ 000800: 0b                         | end
+000802 func[37]:
+ 000803: 20 01                      | local.get 1
+ 000805: 41 10                      | i32.const 16
+ 000807: 74                         | i32.shl
+ 000808: 20 00                      | local.get 0
+ 00080a: 41 a5 95 80 96 02          | i32.const 583010981
+ 000810: 6c                         | i32.mul
+ 000811: 73                         | i32.xor
+ 000812: 20 02                      | local.get 2
+ 000814: 41 f7 ef c3 b8 7f          | i32.const 4145084407
+ 00081a: 6c                         | i32.mul
+ 00081b: 6a                         | i32.add
+ 00081c: 22 00                      | local.tee 0
+ 00081e: 41 09                      | i32.const 9
+ 000820: 76                         | i32.shr_u
+ 000821: 20 00                      | local.get 0
+ 000823: 73                         | i32.xor
+ 000824: 0b                         | end
+000826 func[38]:
+ 000827: 20 00                      | local.get 0
+ 000829: 41 e7 f8 b1 a0 07          | i32.const 1946975335
+ 00082f: 6c                         | i32.mul
+ 000830: 20 01                      | local.get 1
+ 000832: 73                         | i32.xor
+ 000833: 41 1e                      | i32.const 30
+ 000835: 77                         | i32.rotl
+ 000836: 20 02                      | local.get 2
+ 000838: 41 f5 a1 a8 c7 7b          | i32.const 3102347509
+ 00083e: 6c                         | i32.mul
+ 00083f: 6a                         | i32.add
+ 000840: 0b                         | end
+000842 func[39]:
+ 000843: 20 00                      | local.get 0
+ 000845: 20 01                      | local.get 1
+ 000847: 73                         | i32.xor
+ 000848: 41 82 cc eb ea 02          | i32.const 760931842
+ 00084e: 73                         | i32.xor
+ 00084f: 22 00                      | local.tee 0
+ 000851: 41 1b                      | i32.const 27
+ 000853: 76                         | i32.shr_u
+ 000854: 20 01                      | local.get 1
+ 000856: 41 0d                      | i32.const 13
+ 000858: 74                         | i32.shl
+ 000859: 72                         | i32.or
+ 00085a: 20 00                      | local.get 0
+ 00085c: 73                         | i32.xor
+ 00085d: 0b                         | end
+00085f func[40]:
+ 000860: 20 02                      | local.get 2
+ 000862: 41 96 8e c1 c5 00          | i32.const 145770262
+ 000868: 6c                         | i32.mul
+ 000869: 20 01                      | local.get 1
+ 00086b: 41 ff 94 c4 82 7b          | i32.const 2958101119
+ 000871: 6c                         | i32.mul
+ 000872: 6a                         | i32.add
+ 000873: 20 02                      | local.get 2
+ 000875: 41 87 c9 b2 81 02          | i32.const 539796615
+ 00087b: 6c                         | i32.mul
+ 00087c: 20 00                      | local.get 0
+ 00087e: 6a                         | i32.add
+ 00087f: 41 17                      | i32.const 23
+ 000881: 77                         | i32.rotl
+ 000882: 6a                         | i32.add
+ 000883: 0b                         | end
+000885 func[41]:
+ 000886: 20 01                      | local.get 1
+ 000888: 41 06                      | i32.const 6
+ 00088a: 74                         | i32.shl
+ 00088b: 20 00                      | local.get 0
+ 00088d: 73                         | i32.xor
+ 00088e: 41 b4 fa e3 b8 04          | i32.const 1192820020
+ 000894: 6a                         | i32.add
+ 000895: 22 01                      | local.tee 1
+ 000897: 41 17                      | i32.const 23
+ 000899: 76                         | i32.shr_u
+ 00089a: 20 01                      | local.get 1
+ 00089c: 73                         | i32.xor
+ 00089d: 0b                         | end
+00089f func[42]:
+ 0008a0: 20 01                      | local.get 1
+ 0008a2: 41 0f                      | i32.const 15
+ 0008a4: 74                         | i32.shl
+ 0008a5: 20 00                      | local.get 0
+ 0008a7: 73                         | i32.xor
+ 0008a8: 41 bd fb c0 c4 02          | i32.const 680541629
+ 0008ae: 6c                         | i32.mul
+ 0008af: 20 01                      | local.get 1
+ 0008b1: 73                         | i32.xor
+ 0008b2: 20 01                      | local.get 1
+ 0008b4: 41 ab b9 b0 9d 78          | i32.const 2209094827
+ 0008ba: 6c                         | i32.mul
+ 0008bb: 6a                         | i32.add
+ 0008bc: 0b                         | end
+0008be func[43]:
+ 0008bf: 20 01                      | local.get 1
+ 0008c1: 41 d7 f2 e3 87 7d          | i32.const 3505977687
+ 0008c7: 6c                         | i32.mul
+ 0008c8: 20 00                      | local.get 0
+ 0008ca: 6a                         | i32.add
+ 0008cb: 20 01                      | local.get 1
+ 0008cd: 73                         | i32.xor
+ 0008ce: 20 02                      | local.get 2
+ 0008d0: 41 87 e5 f1 c2 78          | i32.const 2287760007
+ 0008d6: 6c                         | i32.mul
+ 0008d7: 6a                         | i32.add
+ 0008d8: 41 91 b8 b4 ee 02          | i32.const 768416785
+ 0008de: 6c                         | i32.mul
+ 0008df: 41 1a                      | i32.const 26
+ 0008e1: 77                         | i32.rotl
+ 0008e2: 0b                         | end
+0008e4 func[44]:
+ 0008e5: 20 01                      | local.get 1
+ 0008e7: 41 b5 a8 99 a7 05          | i32.const 1424380981
+ 0008ed: 6c                         | i32.mul
+ 0008ee: 20 00                      | local.get 0
+ 0008f0: 6a                         | i32.add
+ 0008f1: 20 02                      | local.get 2
+ 0008f3: 41 e0 a5 b6 ad 07          | i32.const 1974309600
+ 0008f9: 6c                         | i32.mul
+ 0008fa: 6a                         | i32.add
+ 0008fb: 0b                         | end
+0008fd func[45]:
+ 0008fe: 20 01                      | local.get 1
+ 000900: 41 c6 9f d3 97 07          | i32.const 1928646598
+ 000906: 6c                         | i32.mul
+ 000907: 20 00                      | local.get 0
+ 000909: 6a                         | i32.add
+ 00090a: 41 aa ac 8d ac 7a          | i32.const 2776847914
+ 000910: 73                         | i32.xor
+ 000911: 0b                         | end
+000913 func[46]:
+ 000914: 20 01                      | local.get 1
+ 000916: 41 03                      | i32.const 3
+ 000918: 74                         | i32.shl
+ 000919: 20 01                      | local.get 1
+ 00091b: 41 bf f7 8e c1 00          | i32.const 136559551
+ 000921: 6c                         | i32.mul
+ 000922: 20 00                      | local.get 0
+ 000924: 6a                         | i32.add
+ 000925: 41 1a                      | i32.const 26
+ 000927: 77                         | i32.rotl
+ 000928: 73                         | i32.xor
+ 000929: 20 01                      | local.get 1
+ 00092b: 73                         | i32.xor
+ 00092c: 0b                         | end
+00092e func[47]:
+ 00092f: 20 02                      | local.get 2
+ 000931: 41 eb b6 8d bc 02          | i32.const 662920043
+ 000937: 6c                         | i32.mul
+ 000938: 20 00                      | local.get 0
+ 00093a: 41 b6 f9 a7 db 7c          | i32.const 3412720822
+ 000940: 6a                         | i32.add
+ 000941: 41 d1 8b b4 89 05          | i32.const 1361905105
+ 000947: 73                         | i32.xor
+ 000948: 6a                         | i32.add
+ 000949: 20 01                      | local.get 1
+ 00094b: 73                         | i32.xor
+ 00094c: 20 02                      | local.get 2
+ 00094e: 73                         | i32.xor
+ 00094f: 0b                         | end
+000951 func[48]:
+ 000952: 20 01                      | local.get 1
+ 000954: 41 07                      | i32.const 7
+ 000956: 74                         | i32.shl
+ 000957: 20 00                      | local.get 0
+ 000959: 73                         | i32.xor
+ 00095a: 20 01                      | local.get 1
+ 00095c: 41 13                      | i32.const 19
+ 00095e: 74                         | i32.shl
+ 00095f: 73                         | i32.xor
+ 000960: 41 0b                      | i32.const 11
+ 000962: 77                         | i32.rotl
+ 000963: 41 d7 df c9 cc 7d          | i32.const 3650252759
+ 000969: 6a                         | i32.add
+ 00096a: 0b                         | end
+00096c func[49]:
+ 00096d: 20 01                      | local.get 1
+ 00096f: 41 02                      | i32.const 2
+ 000971: 74                         | i32.shl
+ 000972: 20 00                      | local.get 0
+ 000974: 73                         | i32.xor
+ 000975: 41 91 d5 c4 a4 79          | i32.const 2492541585
+ 00097b: 6a                         | i32.add
+ 00097c: 41 1f                      | i32.const 31
+ 00097e: 77                         | i32.rotl
+ 00097f: 0b                         | end
+000981 func[50]:
+ 000982: 20 00                      | local.get 0
+ 000984: 41 06                      | i32.const 6
+ 000986: 76                         | i32.shr_u
+ 000987: 20 00                      | local.get 0
+ 000989: 73                         | i32.xor
+ 00098a: 20 01                      | local.get 1
+ 00098c: 73                         | i32.xor
+ 00098d: 41 fb f5 d7 81 7f          | i32.const 4030069499
+ 000993: 6c                         | i32.mul
+ 000994: 20 02                      | local.get 2
+ 000996: 73                         | i32.xor
+ 000997: 41 ac e6 99 bb 7d          | i32.const 3613815596
+ 00099d: 6a                         | i32.add
+ 00099e: 20 01                      | local.get 1
+ 0009a0: 41 0e                      | i32.const 14
+ 0009a2: 74                         | i32.shl
+ 0009a3: 73                         | i32.xor
+ 0009a4: 0b                         | end
+0009a6 func[51]:
+ 0009a7: 20 00                      | local.get 0
+ 0009a9: 20 02                      | local.get 2
+ 0009ab: 41 ef b9 c7 b4 05          | i32.const 1452399855
+ 0009b1: 6c                         | i32.mul
+ 0009b2: 6a                         | i32.add
+ 0009b3: 41 f2 cb 81 ab 7d          | i32.const 3579864562
+ 0009b9: 6a                         | i32.add
+ 0009ba: 22 02                      | local.tee 2
+ 0009bc: 41 05                      | i32.const 5
+ 0009be: 76                         | i32.shr_u
+ 0009bf: 20 01                      | local.get 1
+ 0009c1: 73                         | i32.xor
+ 0009c2: 20 02                      | local.get 2
+ 0009c4: 73                         | i32.xor
+ 0009c5: 41 a8 b7 be 8a 7f          | i32.const 4048526248
+ 0009cb: 6a                         | i32.add
+ 0009cc: 0b                         | end
+0009ce func[52]:
+ 0009cf: 20 00                      | local.get 0
+ 0009d1: 41 13                      | i32.const 19
+ 0009d3: 76                         | i32.shr_u
+ 0009d4: 20 00                      | local.get 0
+ 0009d6: 73                         | i32.xor
+ 0009d7: 41 f7 86 ac f9 05          | i32.const 1596654455
+ 0009dd: 6c                         | i32.mul
+ 0009de: 20 01                      | local.get 1
+ 0009e0: 73                         | i32.xor
+ 0009e1: 22 00                      | local.tee 0
+ 0009e3: 41 10                      | i32.const 16
+ 0009e5: 76                         | i32.shr_u
+ 0009e6: 20 00                      | local.get 0
+ 0009e8: 73                         | i32.xor
+ 0009e9: 0b                         | end
+0009eb func[53]:
+ 0009ec: 20 02                      | local.get 2
+ 0009ee: 41 81 bb cd f0 7b          | i32.const 3188940161
+ 0009f4: 6c                         | i32.mul
+ 0009f5: 20 01                      | local.get 1
+ 0009f7: 41 91 b0 e8 da 78          | i32.const 2337937425
+ 0009fd: 6c                         | i32.mul
+ 0009fe: 6a                         | i32.add
+ 0009ff: 20 00                      | local.get 0
+ 000a01: 41 0b                      | i32.const 11
+ 000a03: 76                         | i32.shr_u
+ 000a04: 20 00                      | local.get 0
+ 000a06: 73                         | i32.xor
+ 000a07: 41 e9 8f b0 a5 7b          | i32.const 3031173097
+ 000a0d: 6c                         | i32.mul
+ 000a0e: 41 05                      | i32.const 5
+ 000a10: 77                         | i32.rotl
+ 000a11: 6a                         | i32.add
+ 000a12: 41 83 ae db 8b 7f          | i32.const 4051097347
+ 000a18: 6c                         | i32.mul
+ 000a19: 0b                         | end
+000a1b func[54]:
+ 000a1c: 20 00                      | local.get 0
+ 000a1e: 20 02                      | local.get 2
+ 000a20: 73                         | i32.xor
+ 000a21: 41 b1 da f9 e3 7e          | i32.const 3967708465
+ 000a27: 73                         | i32.xor
+ 000a28: 20 01                      | local.get 1
+ 000a2a: 41 89 b4 a5 d9 02          | i32.const 724130313
+ 000a30: 6c                         | i32.mul
+ 000a31: 6a                         | i32.add
+ 000a32: 20 02                      | local.get 2
+ 000a34: 73                         | i32.xor
+ 000a35: 41 ec d6 84 fb 7a          | i32.const 2942380908
+ 000a3b: 6a                         | i32.add
+ 000a3c: 0b                         | end
+000a3e func[55]:
+ 000a3f: 20 01                      | local.get 1
+ 000a41: 41 17                      | i32.const 23
+ 000a43: 74                         | i32.shl
+ 000a44: 20 02                      | local.get 2
+ 000a46: 73                         | i32.xor
+ 000a47: 20 00                      | local.get 0
+ 000a49: 41 16                      | i32.const 22
+ 000a4b: 76                         | i32.shr_u
+ 000a4c: 20 00                      | local.get 0
+ 000a4e: 73                         | i32.xor
+ 000a4f: 41 d1 ec aa 82 01          | i32.const 273331793
+ 000a55: 6c                         | i32.mul
+ 000a56: 73                         | i32.xor
+ 000a57: 20 01                      | local.get 1
+ 000a59: 41 db 92 da c0 7e          | i32.const 3893791067
+ 000a5f: 6c                         | i32.mul
+ 000a60: 6a                         | i32.add
+ 000a61: 0b                         | end
+000a63 func[56]:
+ 000a64: 20 01                      | local.get 1
+ 000a66: 41 11                      | i32.const 17
+ 000a68: 74                         | i32.shl
+ 000a69: 20 00                      | local.get 0
+ 000a6b: 73                         | i32.xor
+ 000a6c: 20 01                      | local.get 1
+ 000a6e: 41 03                      | i32.const 3
+ 000a70: 74                         | i32.shl
+ 000a71: 73                         | i32.xor
+ 000a72: 20 02                      | local.get 2
+ 000a74: 41 f1 b9 dd 38             | i32.const 118971633
+ 000a79: 6c                         | i32.mul
+ 000a7a: 6a                         | i32.add
+ 000a7b: 20 02                      | local.get 2
+ 000a7d: 73                         | i32.xor
+ 000a7e: 0b                         | end
+000a80 func[57]:
+ 000a81: 20 00                      | local.get 0
+ 000a83: 41 1a                      | i32.const 26
+ 000a85: 76                         | i32.shr_u
+ 000a86: 20 00                      | local.get 0
+ 000a88: 73                         | i32.xor
+ 000a89: 41 f1 f4 a7 92 05          | i32.const 1380579953
+ 000a8f: 6c                         | i32.mul
+ 000a90: 22 00                      | local.tee 0
+ 000a92: 41 18                      | i32.const 24
+ 000a94: 76                         | i32.shr_u
+ 000a95: 20 01                      | local.get 1
+ 000a97: 73                         | i32.xor
+ 000a98: 20 00                      | local.get 0
+ 000a9a: 73                         | i32.xor
+ 000a9b: 0b                         | end
+000a9d func[58]:
+ 000a9e: 20 01                      | local.get 1
+ 000aa0: 41 06                      | i32.const 6
+ 000aa2: 74                         | i32.shl
+ 000aa3: 20 02                      | local.get 2
+ 000aa5: 20 00                      | local.get 0
+ 000aa7: 73                         | i32.xor
+ 000aa8: 20 01                      | local.get 1
+ 000aaa: 41 bb 8f f9 92 7d          | i32.const 3529394107
+ 000ab0: 6c                         | i32.mul
+ 000ab1: 6a                         | i32.add
+ 000ab2: 73                         | i32.xor
+ 000ab3: 20 02                      | local.get 2
+ 000ab5: 73                         | i32.xor
+ 000ab6: 0b                         | end
+000ab8 func[59]:
+ 000ab9: 20 01                      | local.get 1
+ 000abb: 41 85 d4 85 9f 7b          | i32.const 3017894405
+ 000ac1: 6c                         | i32.mul
+ 000ac2: 20 00                      | local.get 0
+ 000ac4: 6a                         | i32.add
+ 000ac5: 20 02                      | local.get 2
+ 000ac7: 41 e3 9e bd 92 7a          | i32.const 2723106659
+ 000acd: 6c                         | i32.mul
+ 000ace: 6a                         | i32.add
+ 000acf: 20 02                      | local.get 2
+ 000ad1: 73                         | i32.xor
+ 000ad2: 41 0c                      | i32.const 12
+ 000ad4: 77                         | i32.rotl
+ 000ad5: 20 01                      | local.get 1
+ 000ad7: 41 cd 85 9b d2 7e          | i32.const 3930505933
+ 000add: 6c                         | i32.mul
+ 000ade: 6a                         | i32.add
+ 000adf: 41 c7 c8 ee 9e 7e          | i32.const 3822822471
+ 000ae5: 73                         | i32.xor
+ 000ae6: 0b                         | end
+000ae8 func[60]:
+ 000ae9: 20 01                      | local.get 1
+ 000aeb: 41 15                      | i32.const 21
+ 000aed: 74                         | i32.shl
+ 000aee: 20 00                      | local.get 0
+ 000af0: 73                         | i32.xor
+ 000af1: 41 1a                      | i32.const 26
+ 000af3: 77                         | i32.rotl
+ 000af4: 22 00                      | local.tee 0
+ 000af6: 20 01                      | local.get 1
+ 000af8: 73                         | i32.xor
+ 000af9: 41 09                      | i32.const 9
+ 000afb: 76                         | i32.shr_u
+ 000afc: 20 00                      | local.get 0
+ 000afe: 73                         | i32.xor
+ 000aff: 0b                         | end
+000b01 func[61]:
+ 000b02: 20 01                      | local.get 1
+ 000b04: 41 e7 92 a2 f6 79          | i32.const 2663942503
+ 000b0a: 6c                         | i32.mul
+ 000b0b: 20 00                      | local.get 0
+ 000b0d: 6a                         | i32.add
+ 000b0e: 41 a7 a3 9b d7 79          | i32.const 2598818215
+ 000b14: 73                         | i32.xor
+ 000b15: 20 01                      | local.get 1
+ 000b17: 41 88 ae ca a0 7b          | i32.const 3021117192
+ 000b1d: 6c                         | i32.mul
+ 000b1e: 6a                         | i32.add
+ 000b1f: 0b                         | end
+000b21 func[62]:
+ 000b22: 20 02                      | local.get 2
+ 000b24: 20 00                      | local.get 0
+ 000b26: 73                         | i32.xor
+ 000b27: 20 01                      | local.get 1
+ 000b29: 41 94 8f a3 e9 7a          | i32.const 2905130900
+ 000b2f: 6c                         | i32.mul
+ 000b30: 6a                         | i32.add
+ 000b31: 20 02                      | local.get 2
+ 000b33: 41 97 e4 a2 a7 05          | i32.const 1424536087
+ 000b39: 6c                         | i32.mul
+ 000b3a: 6a                         | i32.add
+ 000b3b: 41 93 b2 bc f0 06          | i32.const 1846483219
+ 000b41: 6c                         | i32.mul
+ 000b42: 0b                         | end
+000b44 func[63]:
+ 000b45: 20 02                      | local.get 2
+ 000b47: 20 00                      | local.get 0
+ 000b49: 73                         | i32.xor
+ 000b4a: 41 1f                      | i32.const 31
+ 000b4c: 77                         | i32.rotl
+ 000b4d: 20 01                      | local.get 1
+ 000b4f: 41 07                      | i32.const 7
+ 000b51: 74                         | i32.shl
+ 000b52: 73                         | i32.xor
+ 000b53: 41 9b ad e2 f7 07          | i32.const 2130220699
+ 000b59: 6a                         | i32.add
+ 000b5a: 41 b7 bd 87 86 79          | i32.const 2428624567
+ 000b60: 73                         | i32.xor
+ 000b61: 20 02                      | local.get 2
+ 000b63: 41 ef dc 88 d6 00          | i32.const 180498031
+ 000b69: 6c                         | i32.mul
+ 000b6a: 6a                         | i32.add
+ 000b6b: 0b                         | end
+000b6d func[64]:
+ 000b6e: 20 01                      | local.get 1
+ 000b70: 41 09                      | i32.const 9
+ 000b72: 74                         | i32.shl
+ 000b73: 20 00                      | local.get 0
+ 000b75: 73                         | i32.xor
+ 000b76: 20 01                      | local.get 1
+ 000b78: 73                         | i32.xor
+ 000b79: 22 01                      | local.tee 1
+ 000b7b: 41 13                      | i32.const 19
+ 000b7d: 76                         | i32.shr_u
+ 000b7e: 20 01                      | local.get 1
+ 000b80: 73                         | i32.xor
+ 000b81: 0b                         | end
+000b83 func[65]:
+ 000b84: 20 01                      | local.get 1
+ 000b86: 41 b7 d0 8a 81 7f          | i32.const 4028803127
+ 000b8c: 6c                         | i32.mul
+ 000b8d: 20 00                      | local.get 0
+ 000b8f: 41 c5 f2 cb fd 7a          | i32.const 2947742021
+ 000b95: 6c                         | i32.mul
+ 000b96: 6a                         | i32.add
+ 000b97: 22 00                      | local.tee 0
+ 000b99: 41 1b                      | i32.const 27
+ 000b9b: 76                         | i32.shr_u
+ 000b9c: 20 00                      | local.get 0
+ 000b9e: 73                         | i32.xor
+ 000b9f: 0b                         | end
+000ba1 func[66]:
+ 000ba2: 20 02                      | local.get 2
+ 000ba4: 41 e6 cf d3 ac 7c          | i32.const 3314870246
+ 000baa: 6c                         | i32.mul
+ 000bab: 20 02                      | local.get 2
+ 000bad: 20 00                      | local.get 0
+ 000baf: 73                         | i32.xor
+ 000bb0: 6a                         | i32.add
+ 000bb1: 20 01                      | local.get 1
+ 000bb3: 41 12                      | i32.const 18
+ 000bb5: 74                         | i32.shl
+ 000bb6: 73                         | i32.xor
+ 000bb7: 20 02                      | local.get 2
+ 000bb9: 41 ff 89 df df 06          | i32.const 1811399935
+ 000bbf: 6c                         | i32.mul
+ 000bc0: 6a                         | i32.add
+ 000bc1: 0b                         | end
+000bc3 func[67]:
+ 000bc4: 20 02                      | local.get 2
+ 000bc6: 41 a3 e8 d0 c7 01          | i32.const 418657315
+ 000bcc: 6c                         | i32.mul
+ 000bcd: 20 01                      | local.get 1
+ 000bcf: 41 a7 d7 ee 14             | i32.const 43756455
+ 000bd4: 6c                         | i32.mul
+ 000bd5: 6a                         | i32.add
+ 000bd6: 20 00                      | local.get 0
+ 000bd8: 41 f7 aa db 94 01          | i32.const 311874935
+ 000bde: 6c                         | i32.mul
+ 000bdf: 41 e4 a6 d4 89 7d          | i32.const 3509916516
+ 000be5: 6a                         | i32.add
+ 000be6: 41 1f                      | i32.const 31
+ 000be8: 77                         | i32.rotl
+ 000be9: 6a                         | i32.add
+ 000bea: 0b                         | end
+000bec func[68]:
+ 000bed: 20 00                      | local.get 0
+ 000bef: 41 de b0 e9 c3 02          | i32.const 679106654
+ 000bf5: 6a                         | i32.add
+ 000bf6: 20 02                      | local.get 2
+ 000bf8: 73                         | i32.xor
+ 000bf9: 41 f9 f0 d3 ce 7e          | i32.const 3923048569
+ 000bff: 6c                         | i32.mul
+ 000c00: 0b                         | end
+000c02 func[69]:
+ 000c03: 20 00                      | local.get 0
+ 000c05: 41 1e                      | i32.const 30
+ 000c07: 77                         | i32.rotl
+ 000c08: 41 de fc 8f d7 7a          | i32.const 2867068510
+ 000c0e: 6a                         | i32.add
+ 000c0f: 20 01                      | local.get 1
+ 000c11: 73                         | i32.xor
+ 000c12: 20 02                      | local.get 2
+ 000c14: 41 cb cd d6 ac 79          | i32.const 2509612747
+ 000c1a: 6c                         | i32.mul
+ 000c1b: 6a                         | i32.add
+ 000c1c: 41 b4 bd f1 8c 06          | i32.const 1637637812
+ 000c22: 6a                         | i32.add
+ 000c23: 0b                         | end
+000c25 func[70]:
+ 000c26: 20 01                      | local.get 1
+ 000c28: 20 00                      | local.get 0
+ 000c2a: 73                         | i32.xor
+ 000c2b: 20 01                      | local.get 1
+ 000c2d: 41 b9 89 c2 f9 04          | i32.const 1328579769
+ 000c33: 6c                         | i32.mul
+ 000c34: 6a                         | i32.add
+ 000c35: 20 02                      | local.get 2
+ 000c37: 41 a4 d7 cf ef 07          | i32.const 2113137572
+ 000c3d: 6c                         | i32.mul
+ 000c3e: 6a                         | i32.add
+ 000c3f: 41 e3 fb ce ab 02          | i32.const 628342243
+ 000c45: 6a                         | i32.add
+ 000c46: 0b                         | end
+000c48 func[71]:
+ 000c49: 20 00                      | local.get 0
+ 000c4b: 41 06                      | i32.const 6
+ 000c4d: 76                         | i32.shr_u
+ 000c4e: 20 00                      | local.get 0
+ 000c50: 73                         | i32.xor
+ 000c51: 41 ba 93 e9 e8 07          | i32.const 2098874810
+ 000c57: 6a                         | i32.add
+ 000c58: 20 01                      | local.get 1
+ 000c5a: 41 01                      | i32.const 1
+ 000c5c: 74                         | i32.shl
+ 000c5d: 22 00                      | local.tee 0
+ 000c5f: 73                         | i32.xor
+ 000c60: 41 0a                      | i32.const 10
+ 000c62: 77                         | i32.rotl
+ 000c63: 20 00                      | local.get 0
+ 000c65: 73                         | i32.xor
+ 000c66: 0b                         | end
+000c68 func[72]:
+ 000c69: 20 02                      | local.get 2
+ 000c6b: 41 e4 96 a2 c6 7e          | i32.const 3905456996
+ 000c71: 6c                         | i32.mul
+ 000c72: 20 00                      | local.get 0
+ 000c74: 6a                         | i32.add
+ 000c75: 22 02                      | local.tee 2
+ 000c77: 41 08                      | i32.const 8
+ 000c79: 76                         | i32.shr_u
+ 000c7a: 20 02                      | local.get 2
+ 000c7c: 73                         | i32.xor
+ 000c7d: 20 01                      | local.get 1
+ 000c7f: 41 a5 e3 ac c5 78          | i32.const 2292920741
+ 000c85: 6c                         | i32.mul
+ 000c86: 6a                         | i32.add
+ 000c87: 20 01                      | local.get 1
+ 000c89: 41 13                      | i32.const 19
+ 000c8b: 74                         | i32.shl
+ 000c8c: 73                         | i32.xor
+ 000c8d: 41 1b                      | i32.const 27
+ 000c8f: 77                         | i32.rotl
+ 000c90: 0b                         | end
+000c92 func[73]:
+ 000c93: 20 01                      | local.get 1
+ 000c95: 41 b9 80 99 82 07          | i32.const 1883652153
+ 000c9b: 6c                         | i32.mul
+ 000c9c: 20 00                      | local.get 0
+ 000c9e: 41 12                      | i32.const 18
+ 000ca0: 76                         | i32.shr_u
+ 000ca1: 20 00                      | local.get 0
+ 000ca3: 73                         | i32.xor
+ 000ca4: 6a                         | i32.add
+ 000ca5: 41 b9 e2 ea f8 00          | i32.const 253407545
+ 000cab: 6a                         | i32.add
+ 000cac: 41 8d 9c 88 ef 78          | i32.const 2380402189
+ 000cb2: 73                         | i32.xor
+ 000cb3: 41 15                      | i32.const 21
+ 000cb5: 77                         | i32.rotl
+ 000cb6: 20 01                      | local.get 1
+ 000cb8: 41 c3 dc c3 80 04          | i32.const 1074851395
+ 000cbe: 6c                         | i32.mul
+ 000cbf: 6a                         | i32.add
+ 000cc0: 22 00                      | local.tee 0
+ 000cc2: 41 1b                      | i32.const 27
+ 000cc4: 76                         | i32.shr_u
+ 000cc5: 20 02                      | local.get 2
+ 000cc7: 73                         | i32.xor
+ 000cc8: 20 00                      | local.get 0
+ 000cca: 73                         | i32.xor
+ 000ccb: 41 95 82 e2 b1 7c          | i32.const 3325591829
+ 000cd1: 6c                         | i32.mul
+ 000cd2: 20 01                      | local.get 1
+ 000cd4: 41 0c                      | i32.const 12
+ 000cd6: 74                         | i32.shl
+ 000cd7: 73                         | i32.xor
+ 000cd8: 0b                         | end
+000cda func[74]:
+ 000cdb: 20 01                      | local.get 1
+ 000cdd: 41 16                      | i32.const 22
+ 000cdf: 74                         | i32.shl
+ 000ce0: 20 01                      | local.get 1
+ 000ce2: 41 0c                      | i32.const 12
+ 000ce4: 74                         | i32.shl
+ 000ce5: 73                         | i32.xor
+ 000ce6: 20 01                      | local.get 1
+ 000ce8: 41 04                      | i32.const 4
+ 000cea: 74                         | i32.shl
+ 000ceb: 20 00                      | local.get 0
+ 000ced: 73                         | i32.xor
+ 000cee: 20 02                      | local.get 2
+ 000cf0: 41 b1 da c5 d9 07          | i32.const 2066836785
+ 000cf6: 6c                         | i32.mul
+ 000cf7: 6a                         | i32.add
+ 000cf8: 22 00                      | local.tee 0
+ 000cfa: 41 05                      | i32.const 5
+ 000cfc: 76                         | i32.shr_u
+ 000cfd: 73                         | i32.xor
+ 000cfe: 20 02                      | local.get 2
+ 000d00: 73                         | i32.xor
+ 000d01: 20 00                      | local.get 0
+ 000d03: 73                         | i32.xor
+ 000d04: 41 1c                      | i32.const 28
+ 000d06: 77                         | i32.rotl
+ 000d07: 20 01                      | local.get 1
+ 000d09: 73                         | i32.xor
+ 000d0a: 0b                         | end
+000d0c func[75]:
+ 000d0d: 20 00                      | local.get 0
+ 000d0f: 41 fb af de f7 03          | i32.const 1056413691
+ 000d15: 6c                         | i32.mul
+ 000d16: 20 01                      | local.get 1
+ 000d18: 73                         | i32.xor
+ 000d19: 41 84 bf c6 b1 02          | i32.const 640786308
+ 000d1f: 73                         | i32.xor
+ 000d20: 41 f8 eb 86 95 78          | i32.const 2191635960
+ 000d26: 6a                         | i32.add
+ 000d27: 20 01                      | local.get 1
+ 000d29: 41 15                      | i32.const 21
+ 000d2b: 74                         | i32.shl
+ 000d2c: 73                         | i32.xor
+ 000d2d: 41 17                      | i32.const 23
+ 000d2f: 77                         | i32.rotl
+ 000d30: 0b                         | end
+000d32 func[76]:
+ 000d33: 20 01                      | local.get 1
+ 000d35: 41 16                      | i32.const 22
+ 000d37: 74                         | i32.shl
+ 000d38: 20 01                      | local.get 1
+ 000d3a: 41 0f                      | i32.const 15
+ 000d3c: 74                         | i32.shl
+ 000d3d: 20 02                      | local.get 2
+ 000d3f: 20 00                      | local.get 0
+ 000d41: 73                         | i32.xor
+ 000d42: 20 02                      | local.get 2
+ 000d44: 41 95 a7 fb 9b 78          | i32.const 2206126997
+ 000d4a: 6c                         | i32.mul
+ 000d4b: 6a                         | i32.add
+ 000d4c: 41 1e                      | i32.const 30
+ 000d4e: 77                         | i32.rotl
+ 000d4f: 22 02                      | local.tee 2
+ 000d51: 41 11                      | i32.const 17
+ 000d53: 76                         | i32.shr_u
+ 000d54: 72                         | i32.or
+ 000d55: 73                         | i32.xor
+ 000d56: 20 02                      | local.get 2
+ 000d58: 73                         | i32.xor
+ 000d59: 41 e8 89 c3 ab 06          | i32.const 1701889256
+ 000d5f: 73                         | i32.xor
+ 000d60: 20 01                      | local.get 1
+ 000d62: 41 ed 8b b4 dc 06          | i32.const 1804404205
+ 000d68: 6c                         | i32.mul
+ 000d69: 6a                         | i32.add
+ 000d6a: 0b                         | end
+000d6c func[77]:
+ 000d6d: 20 01                      | local.get 1
+ 000d6f: 41 a1 83 ed cf 01          | i32.const 435896737
+ 000d75: 6c                         | i32.mul
+ 000d76: 20 00                      | local.get 0
+ 000d78: 6a                         | i32.add
+ 000d79: 20 02                      | local.get 2
+ 000d7b: 41 b5 f5 98 c2 78          | i32.const 2286303925
+ 000d81: 6c                         | i32.mul
+ 000d82: 6a                         | i32.add
+ 000d83: 41 95 93 8c be 79          | i32.const 2546141589
+ 000d89: 6c                         | i32.mul
+ 000d8a: 41 1b                      | i32.const 27
+ 000d8c: 77                         | i32.rotl
+ 000d8d: 22 02                      | local.tee 2
+ 000d8f: 41 11                      | i32.const 17
+ 000d91: 76                         | i32.shr_u
+ 000d92: 20 02                      | local.get 2
+ 000d94: 73                         | i32.xor
+ 000d95: 0b                         | end
+000d97 func[78]:
+ 000d98: 20 01                      | local.get 1
+ 000d9a: 41 13                      | i32.const 19
+ 000d9c: 74                         | i32.shl
+ 000d9d: 20 02                      | local.get 2
+ 000d9f: 20 00                      | local.get 0
+ 000da1: 73                         | i32.xor
+ 000da2: 41 e5 ff fb de 78          | i32.const 2346647525
+ 000da8: 6c                         | i32.mul
+ 000da9: 41 d3 a5 9d 91 01          | i32.const 304566995
+ 000daf: 6a                         | i32.add
+ 000db0: 73                         | i32.xor
+ 000db1: 20 01                      | local.get 1
+ 000db3: 73                         | i32.xor
+ 000db4: 20 02                      | local.get 2
+ 000db6: 73                         | i32.xor
+ 000db7: 41 b9 ce b4 a0 01          | i32.const 336406329
+ 000dbd: 6c                         | i32.mul
+ 000dbe: 20 02                      | local.get 2
+ 000dc0: 73                         | i32.xor
+ 000dc1: 0b                         | end
+000dc3 func[79]:
+ 000dc4: 20 02                      | local.get 2
+ 000dc6: 41 d7 b4 f6 af 7d          | i32.const 3590167127
+ 000dcc: 6c                         | i32.mul
+ 000dcd: 20 00                      | local.get 0
+ 000dcf: 41 0a                      | i32.const 10
+ 000dd1: 77                         | i32.rotl
+ 000dd2: 6a                         | i32.add
+ 000dd3: 20 01                      | local.get 1
+ 000dd5: 41 12                      | i32.const 18
+ 000dd7: 74                         | i32.shl
+ 000dd8: 73                         | i32.xor
+ 000dd9: 20 02                      | local.get 2
+ 000ddb: 41 9d ab b6 bc 7f          | i32.const 4153251229
+ 000de1: 6c                         | i32.mul
+ 000de2: 6a                         | i32.add
+ 000de3: 41 96 f9 ec cf 07          | i32.const 2046508182
+ 000de9: 73                         | i32.xor
+ 000dea: 20 02                      | local.get 2
+ 000dec: 41 af 8d c0 99 7e          | i32.const 3811575471
+ 000df2: 6c                         | i32.mul
+ 000df3: 6a                         | i32.add
+ 000df4: 20 02                      | local.get 2
+ 000df6: 73                         | i32.xor
+ 000df7: 0b                         | end
+000df9 func[80]:
+ 000dfa: 20 01                      | local.get 1
+ 000dfc: 20 00                      | local.get 0
+ 000dfe: 73                         | i32.xor
+ 000dff: 41 b9 fd ac ec 07          | i32.const 2106277561
+ 000e05: 6c                         | i32.mul
+ 000e06: 41 87 d3 80 e6 79          | i32.const 2629839239
+ 000e0c: 6a                         | i32.add
+ 000e0d: 41 19                      | i32.const 25
+ 000e0f: 77                         | i32.rotl
+ 000e10: 41 96 af f0 a7 05          | i32.const 1425807254
+ 000e16: 6a                         | i32.add
+ 000e17: 0b                         | end
+000e19 func[81]:
+ 000e1a: 20 01                      | local.get 1
+ 000e1c: 20 02                      | local.get 2
+ 000e1e: 73                         | i32.xor
+ 000e1f: 20 00                      | local.get 0
+ 000e21: 41 e4 85 c9 4c             | i32.const 4187112164
+ 000e26: 73                         | i32.xor
+ 000e27: 41 1c                      | i32.const 28
+ 000e29: 77                         | i32.rotl
+ 000e2a: 41 df b7 f2 a8 78          | i32.const 2233244639
+ 000e30: 6c                         | i32.mul
+ 000e31: 73                         | i32.xor
+ 000e32: 41 e2 88 fd af 78          | i32.const 2248098914
+ 000e38: 73                         | i32.xor
+ 000e39: 41 17                      | i32.const 23
+ 000e3b: 77                         | i32.rotl
+ 000e3c: 0b                         | end
+000e3e func[82]:
+ 000e3f: 20 01                      | local.get 1
+ 000e41: 41 b3 80 e7 ab 7d          | i32.const 3581526067
+ 000e47: 6c                         | i32.mul
+ 000e48: 20 00                      | local.get 0
+ 000e4a: 6a                         | i32.add
+ 000e4b: 20 02                      | local.get 2
+ 000e4d: 73                         | i32.xor
+ 000e4e: 41 b6 ba dd fa 7d          | i32.const 3747044662
+ 000e54: 6a                         | i32.add
+ 000e55: 41 10                      | i32.const 16
+ 000e57: 77                         | i32.rotl
+ 000e58: 41 8c 9f ee f5 7c          | i32.const 3468398476
+ 000e5e: 73                         | i32.xor
+ 000e5f: 22 01                      | local.tee 1
+ 000e61: 41 0b                      | i32.const 11
+ 000e63: 76                         | i32.shr_u
+ 000e64: 20 01                      | local.get 1
+ 000e66: 73                         | i32.xor
+ 000e67: 0b                         | end
+000e69 func[83]:
+ 000e6a: 20 01                      | local.get 1
+ 000e6c: 41 07                      | i32.const 7
+ 000e6e: 74                         | i32.shl
+ 000e6f: 20 00                      | local.get 0
+ 000e71: 73                         | i32.xor
+ 000e72: 20 01                      | local.get 1
+ 000e74: 41 9f 91 9d 7a             | i32.const 4282861727
+ 000e79: 6c                         | i32.mul
+ 000e7a: 6a                         | i32.add
+ 000e7b: 41 0a                      | i32.const 10
+ 000e7d: 77                         | i32.rotl
+ 000e7e: 20 02                      | local.get 2
+ 000e80: 73                         | i32.xor
+ 000e81: 41 cd a1 9f e4 06          | i32.const 1820840141
+ 000e87: 73                         | i32.xor
+ 000e88: 20 01                      | local.get 1
+ 000e8a: 41 e9 e9 8d 8a 07          | i32.const 1900246249
+ 000e90: 6c                         | i32.mul
+ 000e91: 6a                         | i32.add
+ 000e92: 0b                         | end
+000e94 func[84]:
+ 000e95: 20 00                      | local.get 0
+ 000e97: 41 15                      | i32.const 21
+ 000e99: 76                         | i32.shr_u
+ 000e9a: 20 01                      | local.get 1
+ 000e9c: 41 13                      | i32.const 19
+ 000e9e: 74                         | i32.shl
+ 000e9f: 72                         | i32.or
+ 000ea0: 20 00                      | local.get 0
+ 000ea2: 73                         | i32.xor
+ 000ea3: 41 82 85 98 86 7e          | i32.const 3771073154
+ 000ea9: 73                         | i32.xor
+ 000eaa: 20 02                      | local.get 2
+ 000eac: 41 e5 a5 90 b1 79          | i32.const 2518946533
+ 000eb2: 6c                         | i32.mul
+ 000eb3: 6a                         | i32.add
+ 000eb4: 0b                         | end
+000eb6 func[85]:
+ 000eb7: 20 00                      | local.get 0
+ 000eb9: 41 b7 81 9c 5b             | i32.const 4217831607
+ 000ebe: 6c                         | i32.mul
+ 000ebf: 20 01                      | local.get 1
+ 000ec1: 73                         | i32.xor
+ 000ec2: 41 cf 85 c7 84 7b          | i32.const 2962342607
+ 000ec8: 73                         | i32.xor
+ 000ec9: 41 0e                      | i32.const 14
+ 000ecb: 77                         | i32.rotl
+ 000ecc: 41 eb 81 9b b5 7f          | i32.const 4138123499
+ 000ed2: 6a                         | i32.add
+ 000ed3: 41 1c                      | i32.const 28
+ 000ed5: 77                         | i32.rotl
+ 000ed6: 0b                         | end
+000ed8 func[86]:
+ 000ed9: 20 01                      | local.get 1
+ 000edb: 41 18                      | i32.const 24
+ 000edd: 74                         | i32.shl
+ 000ede: 20 00                      | local.get 0
+ 000ee0: 73                         | i32.xor
+ 000ee1: 41 0d                      | i32.const 13
+ 000ee3: 77                         | i32.rotl
+ 000ee4: 20 01                      | local.get 1
+ 000ee6: 41 13                      | i32.const 19
+ 000ee8: 74                         | i32.shl
+ 000ee9: 73                         | i32.xor
+ 000eea: 20 02                      | local.get 2
+ 000eec: 41 ed e3 f5 92 06          | i32.const 1650291181
+ 000ef2: 6c                         | i32.mul
+ 000ef3: 6a                         | i32.add
+ 000ef4: 41 a7 8c 9d b9 07          | i32.const 1999062567
+ 000efa: 6c                         | i32.mul
+ 000efb: 41 b2 e8 b0 dc 07          | i32.const 2072785970
+ 000f01: 6a                         | i32.add
+ 000f02: 20 02                      | local.get 2
+ 000f04: 73                         | i32.xor
+ 000f05: 0b                         | end
+000f07 func[87]:
+ 000f08: 20 01                      | local.get 1
+ 000f0a: 20 00                      | local.get 0
+ 000f0c: 73                         | i32.xor
+ 000f0d: 20 01                      | local.get 1
+ 000f0f: 41 fb c9 84 b1 78          | i32.const 2250319099
+ 000f15: 6c                         | i32.mul
+ 000f16: 6a                         | i32.add
+ 000f17: 41 82 d4 e9 dc 07          | i32.const 2073717250
+ 000f1d: 73                         | i32.xor
+ 000f1e: 20 01                      | local.get 1
+ 000f20: 41 bd de ce 98 78          | i32.const 2199105341
+ 000f26: 6c                         | i32.mul
+ 000f27: 6a                         | i32.add
+ 000f28: 22 00                      | local.tee 0
+ 000f2a: 41 06                      | i32.const 6
+ 000f2c: 76                         | i32.shr_u
+ 000f2d: 20 00                      | local.get 0
+ 000f2f: 73                         | i32.xor
+ 000f30: 20 01                      | local.get 1
+ 000f32: 41 db ba f3 db 07          | i32.const 2071780699
+ 000f38: 6c                         | i32.mul
+ 000f39: 6a                         | i32.add
+ 000f3a: 41 12                      | i32.const 18
+ 000f3c: 77                         | i32.rotl
+ 000f3d: 20 01                      | local.get 1
+ 000f3f: 41 b3 af d4 e1 06          | i32.const 1815418803
+ 000f45: 6c                         | i32.mul
+ 000f46: 6a                         | i32.add
+ 000f47: 0b                         | end
+000f49 func[88]:
+ 000f4a: 20 02                      | local.get 2
+ 000f4c: 41 dd ca e8 a1 07          | i32.const 1949967709
+ 000f52: 6c                         | i32.mul
+ 000f53: 20 01                      | local.get 1
+ 000f55: 41 0c                      | i32.const 12
+ 000f57: 74                         | i32.shl
+ 000f58: 20 00                      | local.get 0
+ 000f5a: 20 01                      | local.get 1
+ 000f5c: 73                         | i32.xor
+ 000f5d: 41 90 c5 aa 8c 02          | i32.const 562733712
+ 000f63: 73                         | i32.xor
+ 000f64: 22 00                      | local.tee 0
+ 000f66: 41 0e                      | i32.const 14
+ 000f68: 76                         | i32.shr_u
+ 000f69: 73                         | i32.xor
+ 000f6a: 20 01                      | local.get 1
+ 000f6c: 73                         | i32.xor
+ 000f6d: 20 00                      | local.get 0
+ 000f6f: 73                         | i32.xor
+ 000f70: 20 02                      | local.get 2
+ 000f72: 73                         | i32.xor
+ 000f73: 6a                         | i32.add
+ 000f74: 41 e2 8e cf dc 7b          | i32.const 3147024226
+ 000f7a: 6a                         | i32.add
+ 000f7b: 0b                         | end
+000f7d func[89]:
+ 000f7e: 20 01                      | local.get 1
+ 000f80: 41 f9 db a5 a6 07          | i32.const 1959357945
+ 000f86: 6c                         | i32.mul
+ 000f87: 20 00                      | local.get 0
+ 000f89: 41 fd ff f1 f5 7b          | i32.const 3200024573
+ 000f8f: 6c                         | i32.mul
+ 000f90: 6a                         | i32.add
+ 000f91: 41 f0 96 d2 f8 7b          | i32.const 3205794672
+ 000f97: 73                         | i32.xor
+ 000f98: 20 01                      | local.get 1
+ 000f9a: 41 b5 bd e5 c9 03          | i32.const 960061109
+ 000fa0: 6c                         | i32.mul
+ 000fa1: 6a                         | i32.add
+ 000fa2: 20 01                      | local.get 1
+ 000fa4: 41 0f                      | i32.const 15
+ 000fa6: 74                         | i32.shl
+ 000fa7: 73                         | i32.xor
+ 000fa8: 0b                         | end
+000faa func[90]:
+ 000fab: 20 01                      | local.get 1
+ 000fad: 41 d5 86 99 82 04          | i32.const 1078346581
+ 000fb3: 6c                         | i32.mul
+ 000fb4: 20 00                      | local.get 0
+ 000fb6: 41 87 ff d4 bc 06          | i32.const 1737834375
+ 000fbc: 6c                         | i32.mul
+ 000fbd: 6a                         | i32.add
+ 000fbe: 20 01                      | local.get 1
+ 000fc0: 73                         | i32.xor
+ 000fc1: 41 a7 8e e3 af 7f          | i32.const 4126721831
+ 000fc7: 6a                         | i32.add
+ 000fc8: 20 02                      | local.get 2
+ 000fca: 73                         | i32.xor
+ 000fcb: 41 1b                      | i32.const 27
+ 000fcd: 77                         | i32.rotl
+ 000fce: 20 01                      | local.get 1
+ 000fd0: 41 0b                      | i32.const 11
+ 000fd2: 74                         | i32.shl
+ 000fd3: 73                         | i32.xor
+ 000fd4: 0b                         | end
+000fd6 func[91]:
+ 000fd7: 20 02                      | local.get 2
+ 000fd9: 41 e1 b7 f0 b6 02          | i32.const 651959265
+ 000fdf: 6c                         | i32.mul
+ 000fe0: 20 01                      | local.get 1
+ 000fe2: 20 00                      | local.get 0
+ 000fe4: 73                         | i32.xor
+ 000fe5: 41 15                      | i32.const 21
+ 000fe7: 77                         | i32.rotl
+ 000fe8: 20 01                      | local.get 1
+ 000fea: 41 fd c9 c2 c0 7c          | i32.const 3356534013
+ 000ff0: 6c                         | i32.mul
+ 000ff1: 6a                         | i32.add
+ 000ff2: 20 01                      | local.get 1
+ 000ff4: 73                         | i32.xor
+ 000ff5: 6a                         | i32.add
+ 000ff6: 41 b6 a4 a4 e7 04          | i32.const 1290342966
+ 000ffc: 6a                         | i32.add
+ 000ffd: 20 01                      | local.get 1
+ 000fff: 73                         | i32.xor
+ 001000: 20 02                      | local.get 2
+ 001002: 41 b7 f0 e2 da 07          | i32.const 2069411895
+ 001008: 6c                         | i32.mul
+ 001009: 6a                         | i32.add
+ 00100a: 22 01                      | local.tee 1
+ 00100c: 41 19                      | i32.const 25
+ 00100e: 76                         | i32.shr_u
+ 00100f: 20 01                      | local.get 1
+ 001011: 73                         | i32.xor
+ 001012: 0b                         | end
+001014 func[92]:
+ 001015: 20 01                      | local.get 1
+ 001017: 41 df c4 ac 93 7b          | i32.const 2993365599
+ 00101d: 6c                         | i32.mul
+ 00101e: 20 00                      | local.get 0
+ 001020: 6a                         | i32.add
+ 001021: 41 c1 a1 ee 91 7f          | i32.const 4063989953
+ 001027: 6c                         | i32.mul
+ 001028: 20 02                      | local.get 2
+ 00102a: 73                         | i32.xor
+ 00102b: 41 cd 95 d8 cc 7d          | i32.const 3650489037
+ 001031: 73                         | i32.xor
+ 001032: 20 01                      | local.get 1
+ 001034: 41 d1 8e 83 ab 07          | i32.const 1969276753
+ 00103a: 6c                         | i32.mul
+ 00103b: 6a                         | i32.add
+ 00103c: 0b                         | end
+00103e func[93]:
+ 00103f: 20 01                      | local.get 1
+ 001041: 41 02                      | i32.const 2
+ 001043: 74                         | i32.shl
+ 001044: 20 00                      | local.get 0
+ 001046: 41 c5 f2 8b ba 01          | i32.const 390265157
+ 00104c: 6a                         | i32.add
+ 00104d: 73                         | i32.xor
+ 00104e: 20 02                      | local.get 2
+ 001050: 41 8f c0 aa bf 02          | i32.const 669687823
+ 001056: 6c                         | i32.mul
+ 001057: 6a                         | i32.add
+ 001058: 20 02                      | local.get 2
+ 00105a: 73                         | i32.xor
+ 00105b: 20 01                      | local.get 1
+ 00105d: 41 8f c1 a1 9c 03          | i32.const 864575631
+ 001063: 6c                         | i32.mul
+ 001064: 6a                         | i32.add
+ 001065: 41 f6 a9 a8 8b 01          | i32.const 292164854
+ 00106b: 73                         | i32.xor
+ 00106c: 0b                         | end
+00106e func[94]:
+ 00106f: 20 01                      | local.get 1
+ 001071: 41 06                      | i32.const 6
+ 001073: 74                         | i32.shl
+ 001074: 20 01                      | local.get 1
+ 001076: 20 00                      | local.get 0
+ 001078: 73                         | i32.xor
+ 001079: 22 01                      | local.tee 1
+ 00107b: 41 0c                      | i32.const 12
+ 00107d: 76                         | i32.shr_u
+ 00107e: 20 01                      | local.get 1
+ 001080: 73                         | i32.xor
+ 001081: 22 01                      | local.tee 1
+ 001083: 41 0b                      | i32.const 11
+ 001085: 76                         | i32.shr_u
+ 001086: 20 01                      | local.get 1
+ 001088: 73                         | i32.xor
+ 001089: 41 a9 b9 a2 d9 7b          | i32.const 3140000937
+ 00108f: 6c                         | i32.mul
+ 001090: 22 01                      | local.tee 1
+ 001092: 41 0f                      | i32.const 15
+ 001094: 76                         | i32.shr_u
+ 001095: 73                         | i32.xor
+ 001096: 20 01                      | local.get 1
+ 001098: 73                         | i32.xor
+ 001099: 41 a2 8c 83 f2 00          | i32.const 239126050
+ 00109f: 6a                         | i32.add
+ 0010a0: 0b                         | end
+0010a2 func[95]:
+ 0010a3: 20 01                      | local.get 1
+ 0010a5: 41 db 99 9f b9 04          | i32.const 1193790683
+ 0010ab: 6c                         | i32.mul
+ 0010ac: 20 01                      | local.get 1
+ 0010ae: 41 03                      | i32.const 3
+ 0010b0: 74                         | i32.shl
+ 0010b1: 20 00                      | local.get 0
+ 0010b3: 73                         | i32.xor
+ 0010b4: 20 02                      | local.get 2
+ 0010b6: 41 e3 ea 9b fa 79          | i32.const 2672227683
+ 0010bc: 6c                         | i32.mul
+ 0010bd: 6a                         | i32.add
+ 0010be: 20 02                      | local.get 2
+ 0010c0: 73                         | i32.xor
+ 0010c1: 6a                         | i32.add
+ 0010c2: 41 a3 8a 8e 89 7f          | i32.const 4045636899
+ 0010c8: 6a                         | i32.add
+ 0010c9: 0b                         | end
+0010cb func[96]:
+ 0010cc: 20 01                      | local.get 1
+ 0010ce: 41 d9 d1 f0 aa 7f          | i32.const 4116457689
+ 0010d4: 6c                         | i32.mul
+ 0010d5: 20 02                      | local.get 2
+ 0010d7: 20 00                      | local.get 0
+ 0010d9: 73                         | i32.xor
+ 0010da: 22 00                      | local.tee 0
+ 0010dc: 41 06                      | i32.const 6
+ 0010de: 76                         | i32.shr_u
+ 0010df: 20 00                      | local.get 0
+ 0010e1: 73                         | i32.xor
+ 0010e2: 41 08                      | i32.const 8
+ 0010e4: 77                         | i32.rotl
+ 0010e5: 6a                         | i32.add
+ 0010e6: 41 ad 8e d4 95 78          | i32.const 2192901933
+ 0010ec: 6a                         | i32.add
+ 0010ed: 20 01                      | local.get 1
+ 0010ef: 73                         | i32.xor
+ 0010f0: 41 b3 ee dc 97 04          | i32.const 1123497779
+ 0010f6: 6c                         | i32.mul
+ 0010f7: 0b                         | end
+0010f9 func[97]:
+ 0010fa: 20 01                      | local.get 1
+ 0010fc: 41 05                      | i32.const 5
+ 0010fe: 74                         | i32.shl
+ 0010ff: 20 00                      | local.get 0
+ 001101: 73                         | i32.xor
+ 001102: 20 01                      | local.get 1
+ 001104: 41 14                      | i32.const 20
+ 001106: 74                         | i32.shl
+ 001107: 73                         | i32.xor
+ 001108: 20 01                      | local.get 1
+ 00110a: 73                         | i32.xor
+ 00110b: 20 02                      | local.get 2
+ 00110d: 41 fd 9a dd db 01          | i32.const 460803453
+ 001113: 6c                         | i32.mul
+ 001114: 6a                         | i32.add
+ 001115: 20 01                      | local.get 1
+ 001117: 41 15                      | i32.const 21
+ 001119: 74                         | i32.shl
+ 00111a: 73                         | i32.xor
+ 00111b: 0b                         | end
+00111d func[98]:
+ 00111e: 20 01                      | local.get 1
+ 001120: 41 c7 dd c0 be 04          | i32.const 1204825799
+ 001126: 6c                         | i32.mul
+ 001127: 20 00                      | local.get 0
+ 001129: 41 91 f1 b1 80 79          | i32.const 2416736401
+ 00112f: 6c                         | i32.mul
+ 001130: 6a                         | i32.add
+ 001131: 20 02                      | local.get 2
+ 001133: 41 c5 c7 8e ba 01          | i32.const 390308805
+ 001139: 6c                         | i32.mul
+ 00113a: 6a                         | i32.add
+ 00113b: 41 a9 ea dd f0 00          | i32.const 236418345
+ 001141: 6c                         | i32.mul
+ 001142: 41 94 bb 86 b9 04          | i32.const 1193385364
+ 001148: 73                         | i32.xor
+ 001149: 0b                         | end
+00114b func[99]:
+ 00114c: 20 02                      | local.get 2
+ 00114e: 41 a3 d1 a5 94 79          | i32.const 2458478755
+ 001154: 6c                         | i32.mul
+ 001155: 20 02                      | local.get 2
+ 001157: 41 a5 d6 90 f5 78          | i32.const 2393123621
+ 00115d: 6c                         | i32.mul
+ 00115e: 20 00                      | local.get 0
+ 001160: 6a                         | i32.add
+ 001161: 41 cf d0 89 db 05          | i32.const 1533175887
+ 001167: 6c                         | i32.mul
+ 001168: 20 01                      | local.get 1
+ 00116a: 41 04                      | i32.const 4
+ 00116c: 74                         | i32.shl
+ 00116d: 73                         | i32.xor
+ 00116e: 22 02                      | local.tee 2
+ 001170: 41 17                      | i32.const 23
+ 001172: 76                         | i32.shr_u
+ 001173: 20 02                      | local.get 2
+ 001175: 73                         | i32.xor
+ 001176: 6a                         | i32.add
+ 001177: 41 d4 e8 83 b6 79          | i32.const 2529227860
+ 00117d: 6a                         | i32.add
+ 00117e: 41 c2 da e6 8c 7f          | i32.const 4053380418
+ 001184: 73                         | i32.xor
+ 001185: 22 02                      | local.tee 2
+ 001187: 41 13                      | i32.const 19
+ 001189: 76                         | i32.shr_u
+ 00118a: 20 02                      | local.get 2
+ 00118c: 73                         | i32.xor
+ 00118d: 0b                         | end
+00118f func[100]:
+ 001190: 20 01                      | local.get 1
+ 001192: 41 01                      | i32.const 1
+ 001194: 74                         | i32.shl
+ 001195: 20 00                      | local.get 0
+ 001197: 73                         | i32.xor
+ 001198: 41 0c                      | i32.const 12
+ 00119a: 76                         | i32.shr_u
+ 00119b: 20 01                      | local.get 1
+ 00119d: 73                         | i32.xor
+ 00119e: 20 00                      | local.get 0
+ 0011a0: 73                         | i32.xor
+ 0011a1: 20 02                      | local.get 2
+ 0011a3: 73                         | i32.xor
+ 0011a4: 41 ab f5 cf 81 79          | i32.const 2419325611
+ 0011aa: 73                         | i32.xor
+ 0011ab: 41 dd d0 a2 d4 7c          | i32.const 3397953629
+ 0011b1: 6c                         | i32.mul
+ 0011b2: 20 02                      | local.get 2
+ 0011b4: 73                         | i32.xor
+ 0011b5: 0b                         | end
+0011b7 func[101]:
+ 0011b8: 20 01                      | local.get 1
+ 0011ba: 41 07                      | i32.const 7
+ 0011bc: 74                         | i32.shl
+ 0011bd: 20 00                      | local.get 0
+ 0011bf: 41 09                      | i32.const 9
+ 0011c1: 77                         | i32.rotl
+ 0011c2: 41 fd d6 84 8d 7d          | i32.const 3517000573
+ 0011c8: 6c                         | i32.mul
+ 0011c9: 41 e6 cd d8 ce 01          | i32.const 433465062
+ 0011cf: 6a                         | i32.add
+ 0011d0: 73                         | i32.xor
+ 0011d1: 20 01                      | local.get 1
+ 0011d3: 73                         | i32.xor
+ 0011d4: 41 cc a7 d7 9f 78          | i32.const 2213925836
+ 0011da: 6a                         | i32.add
+ 0011db: 0b                         | end
+0011dd func[102]:
+ 0011de: 20 01                      | local.get 1
+ 0011e0: 41 06                      | i32.const 6
+ 0011e2: 74                         | i32.shl
+ 0011e3: 20 01                      | local.get 1
+ 0011e5: 41 13                      | i32.const 19
+ 0011e7: 74                         | i32.shl
+ 0011e8: 73                         | i32.xor
+ 0011e9: 20 02                      | local.get 2
+ 0011eb: 41 f7 b3 b0 6e             | i32.const 4258011639
+ 0011f0: 6c                         | i32.mul
+ 0011f1: 20 00                      | local.get 0
+ 0011f3: 6a                         | i32.add
+ 0011f4: 73                         | i32.xor
+ 0011f5: 20 01                      | local.get 1
+ 0011f7: 73                         | i32.xor
+ 0011f8: 20 01                      | local.get 1
+ 0011fa: 41 b9 e9 8e d1 7a          | i32.const 2854466745
+ 001200: 6c                         | i32.mul
+ 001201: 6a                         | i32.add
+ 001202: 41 08                      | i32.const 8
+ 001204: 77                         | i32.rotl
+ 001205: 0b                         | end
+001207 func[103]:
+ 001208: 20 01                      | local.get 1
+ 00120a: 41 0b                      | i32.const 11
+ 00120c: 74                         | i32.shl
+ 00120d: 20 00                      | local.get 0
+ 00120f: 73                         | i32.xor
+ 001210: 20 01                      | local.get 1
+ 001212: 41 af bc e8 92 7e          | i32.const 3797556783
+ 001218: 6c                         | i32.mul
+ 001219: 6a                         | i32.add
+ 00121a: 20 01                      | local.get 1
+ 00121c: 41 0c                      | i32.const 12
+ 00121e: 74                         | i32.shl
+ 00121f: 73                         | i32.xor
+ 001220: 20 02                      | local.get 2
+ 001222: 41 f1 b8 94 e4 7e          | i32.const 3968146545
+ 001228: 6c                         | i32.mul
+ 001229: 6a                         | i32.add
+ 00122a: 41 04                      | i32.const 4
+ 00122c: 77                         | i32.rotl
+ 00122d: 20 01                      | local.get 1
+ 00122f: 41 83 e5 9d dd 79          | i32.const 2611442307
+ 001235: 6c                         | i32.mul
+ 001236: 6a                         | i32.add
+ 001237: 41 db d8 94 9d 7a          | i32.const 2745511003
+ 00123d: 73                         | i32.xor
+ 00123e: 0b                         | end

@@ -1,0 +1,40 @@
+{
+  "challenge_title": "Image Evidence Investigation",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the actual file format of the provided evidence?",
+      "answer": "jpeg"
+    },
+    {
+      "id": 2,
+      "question": "What is the resolution of the original image?",
+      "answer": "283 x 220"
+    },
+    {
+      "id": 3,
+      "question": "What camera model is recorded in the image metadata?",
+      "answer": "Canon EOS 80D"
+    },
+    {
+      "id": 4,
+      "question": "Which software is recorded as the image editing software?",
+      "answer": "Adobe Photoshop 2025"
+    },
+    {
+      "id": 5,
+      "question": "What is the image's original creation timestamp? (format: yyyy-mm-dd hh:mm:ss)",
+      "answer": "2024:08:17 14:32:10"
+    },
+    {
+      "id": 6,
+      "question": "At which byte offset does the embedded ZIP archive begin within the provided JPEG evidence?",
+      "answer": "0x3761"
+    },
+    {
+      "id": 7,
+      "question": "What is the password for the ZIP file?",
+      "answer": "aomsinaomsin"
+    }
+  ]
+}

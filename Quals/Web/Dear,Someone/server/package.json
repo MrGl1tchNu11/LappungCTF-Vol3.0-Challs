@@ -1,0 +1,16 @@
+{
+  "name": "sisakata",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Dear Someone / SisaKata — intentionally vulnerable Web CTF challenge",
+  "workspaces": ["apps/web", "apps/api"],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "dev:api": "npm run dev -w @sisakata/api",
+    "dev:web": "npm run dev -w @sisakata/web"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "vitest": "^2.1.8"
+  }
+}

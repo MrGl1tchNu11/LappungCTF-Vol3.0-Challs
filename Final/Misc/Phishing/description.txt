@@ -1,0 +1,7 @@
+Oh shit! You just received an email, but something seems off. Could it be a phishing attempt?
+
+Take a closer look at the email, investigate the suspicious details and follow the clues to find out who is behind it. Your job is to identify the threat actor and find the hidden flag.
+
+Let's see where this email takes you. Good luck!
+
+Author : Piplup

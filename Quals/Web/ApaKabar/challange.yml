@@ -1,0 +1,9 @@
+name: ApaKabar
+author: Mr.Gl1tchNu11
+description: |
+  Time really flies, it has been so long since we last heard from each other...
+flag: LappungCTF{1_m1ss_7h0s3_d4ys_wh3n_w3_74lk3d_4nd_lif73d_34ch_07h3r_up_:)}
+value: 1000
+files:
+  - dist.zip
+hints: []

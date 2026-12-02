@@ -1,0 +1,30 @@
+<main class="form-page wrap">
+  <h1><%= heading %></h1>
+
+  <% if (error) { %><div class="form-error" role="alert"><%= error %></div><% } %>
+
+  <form method="post" action="<%= action %>">
+    <div class="field name-field">
+      <label for="name">Collection name</label>
+      <input id="name" name="name" type="text" required maxlength="60"
+             value="<%= collection ? collection.name : "" %>" placeholder="e.g. Winter lineup">
+    </div>
+
+    <fieldset class="picker">
+      <legend>Choose characters</legend>
+      <div class="picker-grid">
+        <% characters.forEach(function (c) { %>
+          <label class="pick">
+            <input type="checkbox" name="characters" value="<%= c.id %>" <%- selected.has(c.id) ? "checked" : "" %>>
+            <%- include("../partials/character-card", { character: c }) %>
+          </label>
+        <% }); %>
+      </div>
+    </fieldset>
+
+    <div class="form-actions">
+      <button class="btn btn-solid" type="submit"><%= collection ? "Save changes" : "Create collection" %></button>
+      <a class="btn btn-outline" href="<%= collection ? "/collections/" + collection.id : "/dashboard" %>">Cancel</a>
+    </div>
+  </form>
+</main>

@@ -1,0 +1,22 @@
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="WaifuGlimpse home">
+      Waifu<svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 5 2.4 6.8 7.4 7.4-5 .6-6.8 2.4-7.4 7.4-.6-5-2.4-6.8-7.4-7.4C9.6 6.8 11.4 5 12 0z"/></svg>Glimpse
+    </a>
+    <nav class="main" aria-label="Primary">
+      <% if (user) { %>
+        <a href="/dashboard" <%- page === "dashboard" ? 'aria-current="page"' : "" %>>My Collections</a>
+      <% } else { %>
+        <a href="/#features">Features</a>
+        <a href="/#how">How it works</a>
+      <% } %>
+    </nav>
+    <% if (user) { %>
+      <form class="logout-form" method="post" action="/logout">
+        <button class="btn btn-solid" type="submit">Logout</button>
+      </form>
+    <% } else { %>
+      <a class="btn btn-solid" href="/login">Sign in</a>
+    <% } %>
+  </div>
+</header>

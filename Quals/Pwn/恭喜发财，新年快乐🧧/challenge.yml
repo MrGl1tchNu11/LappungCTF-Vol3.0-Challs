@@ -1,0 +1,14 @@
+name: 恭喜发财，新年快乐。
+author: 
+  - yunx1ao.
+category: Pwn
+difficulty: -
+description: |
+  ”九“ 是我的好运数字嘻嘻嘻嘻。啊对了，新年快乐大家。天天幸福，身体健康，万事如意，年年有余。🥳🎇🎇🧧🧧
+flag: [LEET]LappungCTF{wow good job nih hong bao buat kamu hehe [TEAM_HASH]}
+value: 1000
+files:
+  - dist.zip
+hints: [
+  "恭喜发财，新年快乐。"
+]

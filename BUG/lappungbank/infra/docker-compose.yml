@@ -1,0 +1,41 @@
+services:
+  app:
+    image: lappungbank:latest
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    environment:
+      - LAPP_COOKIE_DOMAIN=.lappungbank.my.id
+    volumes:
+      - ./teams/team${TEAM}/evidence.json:/app/data/evidence.json:ro
+      - appdata:/app/data
+    networks: [internal]
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:1.27-alpine
+    volumes:
+      - ./nginx/lappungbank.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./nginx/proxy_common.conf:/etc/nginx/snippets/proxy_common.conf:ro
+      - ./nginx/certs:/etc/nginx/certs:ro
+      - nginxlogs:/var/log/nginx
+    ports:
+      - "${HTTP_PORT}:80"
+      - "${HTTPS_PORT}:443"
+      - "${LEGACY_PORT}:8443"
+    networks:
+      internal: {}
+      edge: { ipv4_address: "10.208.${TEAM_NUM}.10" }
+    depends_on: [app]
+    restart: unless-stopped
+
+networks:
+  internal:                       # no egress: app can't phone home even via RCE/SSRF
+    internal: true
+    ipam: { config: [{ subnet: "10.209.${TEAM_NUM}.0/24" }] }
+  edge:
+    ipam: { config: [{ subnet: "10.208.${TEAM_NUM}.0/24" }] }
+
+volumes:
+  appdata: {}
+  nginxlogs: {}

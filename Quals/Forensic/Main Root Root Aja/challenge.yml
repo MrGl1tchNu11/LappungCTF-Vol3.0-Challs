@@ -1,0 +1,13 @@
+name: Main Root Root Aja
+author: Carv3dSoul
+category: Forensic
+difficulty: -
+description: |
+    di pc sebelah saya sedang terkena masalah coba kamu sebagai seorang soc coba membantuin pc sebelah saya ini
+flag: [LEET]LappungCTF{thank you doing my challenge great hehehehe [TEAM_HASH]}
+value: 1000
+files:
+  - challeneg.pcap
+hints: [
+ 
+]

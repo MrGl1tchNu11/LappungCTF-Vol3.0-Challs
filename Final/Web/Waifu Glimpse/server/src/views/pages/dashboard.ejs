@@ -1,0 +1,27 @@
+<main class="dash wrap">
+  <div class="dash-head">
+    <div>
+      <h1>Your collections</h1>
+      <p class="meta">Signed in as <b><%= user.username %></b></p>
+    </div>
+    <a class="btn btn-solid" href="/collections/new">New collection</a>
+  </div>
+
+  <% if (collections.length === 0) { %>
+    <div class="empty">
+      <p>You haven’t created any collections yet.</p>
+      <a class="btn btn-outline" href="/collections/new">Create your first collection</a>
+    </div>
+  <% } else { %>
+    <ul class="collection-list">
+      <% collections.forEach(function (c) { %>
+        <li>
+          <a class="collection-card" href="/collections/<%= c.id %>">
+            <span class="cc-name"><%= c.name %><% if (c.published) { %><span class="cc-badge">Published</span><% } %></span>
+            <span class="cc-meta"><%= c.character_count %> character<%= c.character_count === 1 ? "" : "s" %></span>
+          </a>
+        </li>
+      <% }); %>
+    </ul>
+  <% } %>
+</main>

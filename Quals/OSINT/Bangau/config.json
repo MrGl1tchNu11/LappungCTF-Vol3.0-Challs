@@ -1,0 +1,12 @@
+{
+  "title": "Tebak Lokasi Street View",
+  "description": "Cari dan tandai lokasi tepat dari panorama 360° ini di peta!",
+  "image": "challenge.jpg",
+  "image_type": "360",
+  "lat": 59.1208729,
+  "lon": 27.8003142,
+  "threshold_meters": 100,
+  "flag": "LappungCTF{Bahkan_Sangkar_Yang_Terkunci_Tetap_Meninggalkan_Jejak_Bagi_Pencarinya_Asekk_Josjis!}",
+  "logger": true,
+  "behind_proxy": false
+}
